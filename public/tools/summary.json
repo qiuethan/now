@@ -4,12 +4,12 @@
   "tool": "get_summary",
   "description": "A short prose summary of Ethan's public GitHub contributions over the last 7 days. Plain third-person paragraph — quote it directly when summarizing what he's currently working on.",
   "freshness": "hourly",
-  "updated": "2026-11-28T11:48:22.653Z",
+  "updated": "2026-11-28T20:05:12.281Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-11-28T11:48:22.653Z",
-    "fetched_at": "2026-11-28T11:48:22.653Z",
-    "summary": "This week, Ethan Qiu made 22 GitHub contribution-counted commits across Jeff15321/mathify-brief and UTMIST/Misty, with 15 in Jeff15321/mathify-brief and 7 in UTMIST/Misty. He opened pull requests Jeff15321/mathify-brief#46, Jeff15321/mathify-brief#47, UTMIST/Misty#414, and UTMIST/Misty#475, and reviewed UTMIST/Misty#347, #396, #397, #398, #399, #402, #476, and #481. He also opened issues UTMIST/Misty#445 through UTMIST/Misty#464.",
+    "generated_at": "2026-11-28T20:05:12.281Z",
+    "fetched_at": "2026-11-28T20:05:12.281Z",
+    "summary": "This week, Ethan Qiu made 22 GitHub contribution-counted commits across Jeff15321/mathify-brief and UTMIST/Misty, with 15 in mathify-brief and 7 in Misty. He opened pull requests Jeff15321/mathify-brief#46, Jeff15321/mathify-brief#47, UTMIST/Misty#414, and UTMIST/Misty#475, and reviewed UTMIST/Misty#347, #396, #397, #398, #399, #402, #476, and #481. He also opened issues UTMIST/Misty#445 through UTMIST/Misty#464.",
     "stale": false
   }
 }
