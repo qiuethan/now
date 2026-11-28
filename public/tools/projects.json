@@ -4,23 +4,9 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-11-28T02:42:18.776Z",
+  "updated": "2026-11-28T11:48:22.653Z",
   "data": {
     "projects": [
-      {
-        "private": false,
-        "name": "mathify-brief",
-        "full_name": "Jeff15321/mathify-brief",
-        "description": "",
-        "language": "TypeScript",
-        "url": "https://github.com/Jeff15321/mathify-brief",
-        "homepage": "",
-        "stars": 2,
-        "topics": [],
-        "pushed_at": "2026-11-26T16:33:52Z",
-        "last_activity_at": "2026-11-26T16:33:52Z",
-        "recently_active": true
-      },
       {
         "private": false,
         "name": "Misty",
@@ -31,8 +17,8 @@
         "homepage": "",
         "stars": 3,
         "topics": [],
-        "pushed_at": "2026-11-27T19:54:43Z",
-        "last_activity_at": "2026-11-26T04:06:20Z",
+        "pushed_at": "2026-11-28T06:42:16Z",
+        "last_activity_at": "2026-11-28T08:00:00Z",
         "recently_active": true
       },
       {
@@ -40,8 +26,22 @@
         "id": 1465185069,
         "summary": "Private software project",
         "recently_active": true,
-        "pushed_at": "2026-11-26",
-        "last_activity_at": "2026-11-26"
+        "pushed_at": "2026-11-28",
+        "last_activity_at": "2026-11-28"
+      },
+      {
+        "private": false,
+        "name": "mathify-brief",
+        "full_name": "Jeff15321/mathify-brief",
+        "description": "",
+        "language": "TypeScript",
+        "url": "https://github.com/Jeff15321/mathify-brief",
+        "homepage": "",
+        "stars": 2,
+        "topics": [],
+        "pushed_at": "2026-11-28T03:45:56Z",
+        "last_activity_at": "2026-11-26T16:33:53Z",
+        "recently_active": true
       },
       {
         "private": true,
@@ -82,7 +82,7 @@
         "recently_active": false
       }
     ],
-    "fetched_at": "2026-11-27T19:58:01.234Z",
-    "stale": true
+    "fetched_at": "2026-11-28T11:48:22.653Z",
+    "stale": false
   }
 }
