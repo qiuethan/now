@@ -199,6 +199,10 @@ reads only the local window and AFK buckets, accepts only the restricted tracker
 Orca/VS Code events, intersects them with active time, removes overlaps, and splits
 durations at UTC midnight. The VS Code extension's file and project records are
 never read or exported. Existing broad trial history is not published.
+The exporter discovers matching window/AFK bucket pairs from the local server,
+including older hostname aliases. A macOS hostname change does not interrupt
+sync or discard history; overlapping events are counted only once. Only the
+coding watcher's anonymous session events pass the existing aggregation filter.
 Before writing or publishing, the exporter requires an AFK heartbeat from the
 last two minutes (idle heartbeats count). If the watcher stops while the server
 stays up, the last good snapshot and its original sync time remain unchanged.

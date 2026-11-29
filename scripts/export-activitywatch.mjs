@@ -20,15 +20,29 @@ async function local(route) {
 try {
   const now = new Date().toISOString();
   const start = new Date(Date.parse(utcDay(now)) - 29 * DAY_MS).toISOString();
-  const { hostname } = await local("info");
-  if (typeof hostname !== "string") throw new Error("ActivityWatch hostname missing");
-  const events = async (prefix) => {
+  // macOS can rename the host while a running watcher keeps its original
+  // bucket IDs. Discover paired buckets, including history from older names,
+  // instead of constructing IDs from the server's current hostname.
+  const buckets = await local("buckets");
+  if (!buckets || typeof buckets !== "object" || Array.isArray(buckets)) throw new Error("Invalid ActivityWatch bucket list");
+  const codingBucket = (bucket, type, standardClient) => bucket?.type === type &&
+    ["aw-watcher-coding", standardClient].includes(bucket.client);
+  const pairs = Object.entries(buckets).flatMap(([id, bucket]) => {
+    if (!id.startsWith("aw-watcher-window_") || !codingBucket(bucket, "currentwindow", "aw-watcher-window")) return [];
+    const afk = `aw-watcher-afk_${id.slice("aw-watcher-window_".length)}`;
+    return codingBucket(buckets[afk], "afkstatus", "aw-watcher-afk") ? [[id, afk]] : [];
+  });
+  if (!pairs.length) throw new Error("No paired ActivityWatch coding buckets found; keeping the previous sync.");
+  const events = async (id) => {
     const query = new URLSearchParams({ start, end: now, limit: "100000" });
-    const data = await local(`buckets/${encodeURIComponent(`${prefix}_${hostname}`)}/events?${query}`);
+    const data = await local(`buckets/${encodeURIComponent(id)}/events?${query}`);
     if (!Array.isArray(data) || data.length >= 100000) throw new Error("ActivityWatch event limit reached; export cancelled");
     return data;
   };
-  const [windows, afk] = await Promise.all([events("aw-watcher-window"), events("aw-watcher-afk")]);
+  const histories = await Promise.all(pairs.map(async ([window, afk]) =>
+    Promise.all([events(window), events(afk)])));
+  const windows = histories.flatMap(([window]) => window);
+  const afk = histories.flatMap(([, afk]) => afk);
   assertTrackerHealthy(afk, now);
   const summary = aggregateCoding(windows, afk, now);
   if (!codingActivity(summary, now)) throw new Error("Aggregate validation failed; export cancelled");
