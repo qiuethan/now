@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-11-29T10:25:54.440Z",
+  "last_updated": "2026-11-29T19:14:59.088Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -17,6 +17,42 @@
   },
   "availability": "Always open to interesting opportunities and conversations.",
   "projects": [
+    {
+      "private": true,
+      "id": 1476799996,
+      "summary": "Private software project",
+      "recently_active": true,
+      "pushed_at": "2026-11-29",
+      "last_activity_at": "2026-11-29"
+    },
+    {
+      "private": false,
+      "name": "now",
+      "full_name": "qiuethan/now",
+      "description": "Self-updating now page + JSON API for ethanqiu.ca",
+      "language": "JavaScript",
+      "url": "https://github.com/qiuethan/now",
+      "homepage": "https://now-six-chi.vercel.app",
+      "stars": 1,
+      "topics": [],
+      "pushed_at": "2026-11-29T19:11:16Z",
+      "last_activity_at": "2026-11-29T08:00:00Z",
+      "recently_active": true
+    },
+    {
+      "private": false,
+      "name": "Portfolio",
+      "full_name": "qiuethan/Portfolio",
+      "description": "Personal portfolio site built with React to showcase my projects, experience, and technical skills.",
+      "language": "TypeScript",
+      "url": "https://github.com/qiuethan/Portfolio",
+      "homepage": "https://ethanqiu.ca",
+      "stars": 1,
+      "topics": [],
+      "pushed_at": "2026-11-29T17:08:55Z",
+      "last_activity_at": "2026-11-29T08:00:00Z",
+      "recently_active": true
+    },
     {
       "private": false,
       "name": "Misty",
@@ -52,36 +88,6 @@
       "pushed_at": "2026-11-28T03:45:56Z",
       "last_activity_at": "2026-11-26T16:33:53Z",
       "recently_active": true
-    },
-    {
-      "private": true,
-      "id": 1424065623,
-      "summary": "Private software project",
-      "recently_active": true,
-      "pushed_at": "2026-11-23",
-      "last_activity_at": "2026-11-23"
-    },
-    {
-      "private": false,
-      "name": "neetcode-submissions",
-      "full_name": "qiuethan/neetcode-submissions",
-      "description": "My NeetCode.io problem submissions",
-      "language": "Python",
-      "url": "https://github.com/qiuethan/neetcode-submissions",
-      "homepage": "",
-      "stars": 1,
-      "topics": [],
-      "pushed_at": "2026-11-04T04:17:41Z",
-      "last_activity_at": "2026-11-04T04:17:41Z",
-      "recently_active": false
-    },
-    {
-      "private": true,
-      "id": 1117921210,
-      "summary": "Private software project",
-      "recently_active": false,
-      "pushed_at": "2026-11-14",
-      "last_activity_at": "2026-10-18"
     }
   ],
   "stack": {
@@ -111,29 +117,29 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-11-29T10:25:54.440Z",
+    "fetched_at": "2026-11-29T19:14:59.088Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2057,
-    "last_7_days": 56,
-    "last_30_days": 183,
-    "current_streak": 6,
+    "total_past_year": 2059,
+    "last_7_days": 58,
+    "last_30_days": 185,
+    "current_streak": 7,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-11-29T10:25:54.440Z",
+    "fetched_at": "2026-11-29T19:14:59.088Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu made 24 GitHub contributions across Jeff15321/mathify-brief and UTMIST/Misty, with 15 in Jeff15321/mathify-brief and 9 in UTMIST/Misty. He opened pull requests Jeff15321/mathify-brief#46, Jeff15321/mathify-brief#47, UTMIST/Misty#414, and UTMIST/Misty#475, and reviewed UTMIST/Misty#347, #396, #397, #398, #399, #402, #476, and #481. He also opened issues UTMIST/Misty#445 through UTMIST/Misty#464.",
+  "summary": "This week, Ethan Qiu had 26 GitHub contribution counts across four repositories: Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, and qiuethan/Portfolio. He opened pull requests Jeff15321/mathify-brief#46, Jeff15321/mathify-brief#47, UTMIST/Misty#414, and UTMIST/Misty#475, and reviewed UTMIST/Misty#347, #396, #397, #398, #399, #402, #476, and #481. He also opened issues UTMIST/Misty#445 through UTMIST/Misty#464.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-11-29T10:25:54.440Z",
+    "generated_at": "2026-11-29T19:14:59.088Z",
     "github": {
       "source": "github_contributions_and_public_events",
-      "totalCommits": 24,
+      "totalCommits": 26,
       "totalPushes": 8,
       "repos": [
         {
@@ -145,6 +151,16 @@
           "name": "UTMIST/Misty",
           "commits": 9,
           "pushes": 2
+        },
+        {
+          "name": "qiuethan/now",
+          "commits": 1,
+          "pushes": 0
+        },
+        {
+          "name": "qiuethan/Portfolio",
+          "commits": 1,
+          "pushes": 0
         }
       ],
       "prsOpened": [
@@ -187,7 +203,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-11-29T10:25:54.440Z",
+      "fetched_at": "2026-11-29T19:14:59.088Z",
       "stale": false
     },
     "coding": {
@@ -212,7 +228,7 @@
       "fetched_at": "2026-11-13T00:42:02.281Z",
       "stale": true
     },
-    "summary": "This week, Ethan Qiu made 24 GitHub contributions across Jeff15321/mathify-brief and UTMIST/Misty, with 15 in Jeff15321/mathify-brief and 9 in UTMIST/Misty. He opened pull requests Jeff15321/mathify-brief#46, Jeff15321/mathify-brief#47, UTMIST/Misty#414, and UTMIST/Misty#475, and reviewed UTMIST/Misty#347, #396, #397, #398, #399, #402, #476, and #481. He also opened issues UTMIST/Misty#445 through UTMIST/Misty#464.",
+    "summary": "This week, Ethan Qiu had 26 GitHub contribution counts across four repositories: Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, and qiuethan/Portfolio. He opened pull requests Jeff15321/mathify-brief#46, Jeff15321/mathify-brief#47, UTMIST/Misty#414, and UTMIST/Misty#475, and reviewed UTMIST/Misty#347, #396, #397, #398, #399, #402, #476, and #481. He also opened issues UTMIST/Misty#445 through UTMIST/Misty#464.",
     "summary_stale": false
   },
   "writing": [

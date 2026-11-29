@@ -4,9 +4,45 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-11-29T10:25:54.440Z",
+  "updated": "2026-11-29T19:14:59.088Z",
   "data": {
     "projects": [
+      {
+        "private": true,
+        "id": 1476799996,
+        "summary": "Private software project",
+        "recently_active": true,
+        "pushed_at": "2026-11-29",
+        "last_activity_at": "2026-11-29"
+      },
+      {
+        "private": false,
+        "name": "now",
+        "full_name": "qiuethan/now",
+        "description": "Self-updating now page + JSON API for ethanqiu.ca",
+        "language": "JavaScript",
+        "url": "https://github.com/qiuethan/now",
+        "homepage": "https://now-six-chi.vercel.app",
+        "stars": 1,
+        "topics": [],
+        "pushed_at": "2026-11-29T19:11:16Z",
+        "last_activity_at": "2026-11-29T08:00:00Z",
+        "recently_active": true
+      },
+      {
+        "private": false,
+        "name": "Portfolio",
+        "full_name": "qiuethan/Portfolio",
+        "description": "Personal portfolio site built with React to showcase my projects, experience, and technical skills.",
+        "language": "TypeScript",
+        "url": "https://github.com/qiuethan/Portfolio",
+        "homepage": "https://ethanqiu.ca",
+        "stars": 1,
+        "topics": [],
+        "pushed_at": "2026-11-29T17:08:55Z",
+        "last_activity_at": "2026-11-29T08:00:00Z",
+        "recently_active": true
+      },
       {
         "private": false,
         "name": "Misty",
@@ -42,39 +78,9 @@
         "pushed_at": "2026-11-28T03:45:56Z",
         "last_activity_at": "2026-11-26T16:33:53Z",
         "recently_active": true
-      },
-      {
-        "private": true,
-        "id": 1424065623,
-        "summary": "Private software project",
-        "recently_active": true,
-        "pushed_at": "2026-11-23",
-        "last_activity_at": "2026-11-23"
-      },
-      {
-        "private": false,
-        "name": "neetcode-submissions",
-        "full_name": "qiuethan/neetcode-submissions",
-        "description": "My NeetCode.io problem submissions",
-        "language": "Python",
-        "url": "https://github.com/qiuethan/neetcode-submissions",
-        "homepage": "",
-        "stars": 1,
-        "topics": [],
-        "pushed_at": "2026-11-04T04:17:41Z",
-        "last_activity_at": "2026-11-04T04:17:41Z",
-        "recently_active": false
-      },
-      {
-        "private": true,
-        "id": 1117921210,
-        "summary": "Private software project",
-        "recently_active": false,
-        "pushed_at": "2026-11-14",
-        "last_activity_at": "2026-10-18"
       }
     ],
-    "fetched_at": "2026-11-29T10:25:54.440Z",
+    "fetched_at": "2026-11-29T19:14:59.088Z",
     "stale": false
   }
 }
