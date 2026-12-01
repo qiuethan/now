@@ -4,10 +4,22 @@
   "tool": "get_writing",
   "description": "Recent essays from Ethan's Substack, newest first, each with title, url, publish date, and a plain-text excerpt.",
   "freshness": "daily",
-  "updated": "2026-12-01T11:26:35.872Z",
+  "updated": "2026-12-01T11:29:19.253Z",
   "data": {
     "feed_url": "https://coherentboi.substack.com/feed",
     "posts": [
+      {
+        "title": "The one about misery",
+        "url": "https://coherentboi.substack.com/p/the-one-about-misery-747",
+        "published_at": "2026-12-01T11:24:24.000Z",
+        "excerpt": "The most recent advice I’ve been giving to some of my peers is this: “You must accept that you will be miserable, but you must not accept that you will be miserable.” Weird, right? It makes no sense, and at first they…"
+      },
+      {
+        "title": "The one about misery (subscribers-only version)",
+        "url": "https://coherentboi.substack.com/p/the-one-about-misery",
+        "published_at": "2026-12-01T11:18:10.000Z",
+        "excerpt": "The most recent advice I’ve been giving to some of my peers is this: “You must accept that you will be miserable, but you must not accept that you will be miserable.” Weird, right? It makes no sense, and at first they…"
+      },
       {
         "title": "The one about brand new day",
         "url": "https://coherentboi.substack.com/p/the-one-about-brand-new-day",
@@ -25,21 +37,9 @@
         "url": "https://coherentboi.substack.com/p/the-one-about-uniom-station",
         "published_at": "2026-06-22T14:50:35.000Z",
         "excerpt": "TLDR if you want to avoid the graphic content: People are incredibly kind and I want to thank Scott, the medic, security and the custodian :D So it’s Monday morning, 10:19 PM when I’m writing this. I’ve experienced…"
-      },
-      {
-        "title": "The one about Thea pt. the end?",
-        "url": "https://coherentboi.substack.com/p/the-one-about-thea-pt-the-end",
-        "published_at": "2026-06-14T23:15:07.000Z",
-        "excerpt": "So this email was sent to me about a month ago, when I was first experimenting with Thea (if you don’t know what that is, go look at some of my other articles). Basically, because Thea runs on the claude agents SDK…"
-      },
-      {
-        "title": "The one about Tomodachi Life",
-        "url": "https://coherentboi.substack.com/p/the-one-about-tomodachi-life",
-        "published_at": "2026-05-28T01:27:22.000Z",
-        "excerpt": "Yes, so I recently bought the Nintendo Switch 2 game called Tomodachi Life, which is the old game that used to be on the 3DS, but they've actually created a new version for the Switch. I've always really loved watching…"
       }
     ],
-    "fetched_at": "2026-11-30T02:59:20.786Z",
-    "stale": true
+    "fetched_at": "2026-12-01T11:29:19.253Z",
+    "stale": false
   }
 }
