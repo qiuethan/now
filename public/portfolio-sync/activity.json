@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-01T00:01:53.891Z",
+  "checkedAt": "2026-12-01T04:55:57.772Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-01T00:01:53.891Z",
+      "checkedAt": "2026-12-01T04:55:57.772Z",
       "lastActivity": "2026-11-28T22:27:22Z",
       "commitUrl": "https://github.com/UTMIST/Misty/commit/612bb7e6bedde672c061ca6c6514d575465278b3",
       "release": null,
@@ -90,9 +90,9 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-01T00:01:53.891Z",
-      "lastActivity": "2026-11-26T19:42:01Z",
-      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/bcf5512606cc84b1022b021fa0b453d43482a36e",
+      "checkedAt": "2026-12-01T04:55:57.772Z",
+      "lastActivity": "2026-12-01T00:32:02Z",
+      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/c7fe8cab6dab90e12b94e7cab63cfdfc605b8332",
       "release": null,
       "work": {
         "author": "qiuethan",
@@ -101,9 +101,9 @@
             "number": 518,
             "title": "feat: connect homepage to Payload CMS",
             "url": "https://github.com/UTMIST/UTMIST/pull/518",
-            "state": "open",
+            "state": "closed",
             "draft": false,
-            "updatedAt": "2026-11-14T18:53:42Z",
+            "updatedAt": "2026-12-01T00:32:03Z",
             "mergedAt": null
           },
           {
@@ -176,7 +176,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-01T00:01:53.891Z",
+      "checkedAt": "2026-12-01T04:55:57.772Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
