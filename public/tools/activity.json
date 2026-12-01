@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-01T02:07:30.090Z",
+  "updated": "2026-12-01T11:26:35.872Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-01T02:07:30.090Z",
+    "generated_at": "2026-12-01T11:26:35.872Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 24,
@@ -85,7 +85,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-01T02:07:30.090Z",
+      "fetched_at": "2026-12-01T11:26:35.872Z",
       "stale": false
     },
     "coding": {
@@ -95,11 +95,11 @@
       "window": "last_7_days",
       "window_start": "2026-11-25",
       "window_end": "2026-12-01",
-      "total_seconds": 27439,
+      "total_seconds": 28113,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 27069
+          "seconds": 27743
         },
         {
           "name": "VS Code",
@@ -139,14 +139,14 @@
         },
         {
           "date": "2026-12-01",
-          "orca_seconds": 1418,
+          "orca_seconds": 2092,
           "vscode_seconds": 333
         }
       ],
-      "fetched_at": "2026-12-01T02:05:49.063Z",
+      "fetched_at": "2026-12-01T11:24:07.557Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu recorded 24 GitHub contributions across Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests Jeff15321/mathify-brief#46, Jeff15321/mathify-brief#47, UTMIST/Misty#475, UTMIST/Misty#487, and UTMIST/Misty#488, and reviewed nine pull requests in UTMIST/Misty. He also opened 24 issues in UTMIST/Misty.",
+    "summary": "This week, Ethan Qiu recorded 24 GitHub contribution counts across five public repositories, led by Jeff15321/mathify-brief with 15 and UTMIST/Misty with 6. He opened pull requests on Jeff15321/mathify-brief (#46, #47) and UTMIST/Misty (#475, #487, #488). He also reviewed nine pull requests in UTMIST/Misty, including #396, #412, #413, #470, #472, #473, #476, #478, and #481.",
     "summary_stale": false
   }
 }

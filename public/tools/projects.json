@@ -4,9 +4,25 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-01T02:07:30.090Z",
+  "updated": "2026-12-01T11:26:35.872Z",
   "data": {
     "projects": [
+      {
+        "private": false,
+        "name": "UTMIST",
+        "full_name": "UTMIST/UTMIST",
+        "description": "UTMIST Website",
+        "language": "TypeScript",
+        "url": "https://github.com/UTMIST/UTMIST",
+        "homepage": "https://www.utmist.ca",
+        "stars": 4,
+        "topics": [
+          "website"
+        ],
+        "pushed_at": "2026-12-01T00:36:12Z",
+        "last_activity_at": "2026-12-01T08:00:00Z",
+        "recently_active": true
+      },
       {
         "private": false,
         "name": "Misty",
@@ -17,7 +33,7 @@
         "homepage": "",
         "stars": 3,
         "topics": [],
-        "pushed_at": "2026-12-01T01:34:31Z",
+        "pushed_at": "2026-12-01T08:49:00Z",
         "last_activity_at": "2026-12-01T01:36:00Z",
         "recently_active": true
       },
@@ -47,7 +63,7 @@
         "homepage": "https://now-six-chi.vercel.app",
         "stars": 1,
         "topics": [],
-        "pushed_at": "2026-12-01T00:02:19Z",
+        "pushed_at": "2026-12-01T04:56:06Z",
         "last_activity_at": "2026-11-29T08:00:00Z",
         "recently_active": true
       },
@@ -64,23 +80,9 @@
         "pushed_at": "2026-11-29T17:08:55Z",
         "last_activity_at": "2026-11-29T08:00:00Z",
         "recently_active": true
-      },
-      {
-        "private": false,
-        "name": "mathify-brief",
-        "full_name": "Jeff15321/mathify-brief",
-        "description": "",
-        "language": "TypeScript",
-        "url": "https://github.com/Jeff15321/mathify-brief",
-        "homepage": "",
-        "stars": 2,
-        "topics": [],
-        "pushed_at": "2026-11-28T03:45:56Z",
-        "last_activity_at": "2026-11-26T16:33:53Z",
-        "recently_active": true
       }
     ],
-    "fetched_at": "2026-12-01T02:07:30.090Z",
+    "fetched_at": "2026-12-01T11:26:35.872Z",
     "stale": false
   }
 }
