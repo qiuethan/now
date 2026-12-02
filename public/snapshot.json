@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-02T22:38:30.495Z",
+  "last_updated": "2026-12-02T23:38:40.148Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -27,7 +27,7 @@
       "homepage": "",
       "stars": 3,
       "topics": [],
-      "pushed_at": "2026-12-02T21:32:49Z",
+      "pushed_at": "2026-12-02T23:29:21Z",
       "last_activity_at": "2026-12-02T21:26:29Z",
       "recently_active": true
     },
@@ -49,8 +49,8 @@
       "homepage": "",
       "stars": 0,
       "topics": [],
-      "pushed_at": "2026-12-02T20:32:31Z",
-      "last_activity_at": "2026-12-02T16:35:36Z",
+      "pushed_at": "2026-12-02T23:38:47Z",
+      "last_activity_at": "2026-12-02T17:50:19Z",
       "recently_active": true
     },
     {
@@ -63,7 +63,7 @@
       "homepage": "https://now-six-chi.vercel.app",
       "stars": 1,
       "topics": [],
-      "pushed_at": "2026-12-02T21:57:28Z",
+      "pushed_at": "2026-12-02T22:38:57Z",
       "last_activity_at": "2026-12-02T04:40:27Z",
       "recently_active": true
     },
@@ -125,30 +125,30 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-02T22:38:30.495Z",
+    "fetched_at": "2026-12-02T23:38:40.148Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2075,
-    "last_7_days": 102,
-    "last_30_days": 220,
+    "total_past_year": 2099,
+    "last_7_days": 126,
+    "last_30_days": 244,
     "current_streak": 10,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-02T22:38:30.495Z",
+    "fetched_at": "2026-12-02T23:38:40.148Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu had 41 GitHub contribution counts across UTMIST/Misty, qiuethan/repository-quality, Jeff15321/mathify-brief, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in Jeff15321/mathify-brief, UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened 25 issues in UTMIST/Misty.",
+  "summary": "This week Ethan Qiu made 41 GitHub contribution-counted commits across UTMIST/Misty, qiuethan/repository-quality, Jeff15321/mathify-brief, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST, with 9 pushes recorded. He opened pull requests in Jeff15321/mathify-brief, UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-02T22:38:30.495Z",
+    "generated_at": "2026-12-02T23:38:40.148Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 41,
-      "totalPushes": 8,
+      "totalPushes": 9,
       "repos": [
         {
           "name": "UTMIST/Misty",
@@ -183,7 +183,7 @@
         {
           "name": "UTMIST/Rain",
           "commits": 0,
-          "pushes": 0
+          "pushes": 1
         }
       ],
       "prsOpened": [
@@ -252,7 +252,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-02T22:38:30.495Z",
+      "fetched_at": "2026-12-02T23:38:40.148Z",
       "stale": false
     },
     "coding": {
@@ -262,15 +262,15 @@
       "window": "last_7_days",
       "window_start": "2026-11-26",
       "window_end": "2026-12-02",
-      "total_seconds": 29776,
+      "total_seconds": 29886,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 26346
+          "seconds": 26427
         },
         {
           "name": "VS Code",
-          "seconds": 3430
+          "seconds": 3459
         }
       ],
       "days": [
@@ -306,14 +306,14 @@
         },
         {
           "date": "2026-12-02",
-          "orca_seconds": 2797,
-          "vscode_seconds": 3044
+          "orca_seconds": 2878,
+          "vscode_seconds": 3073
         }
       ],
-      "fetched_at": "2026-12-02T22:36:33.471Z",
+      "fetched_at": "2026-12-02T23:36:40.455Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu had 41 GitHub contribution counts across UTMIST/Misty, qiuethan/repository-quality, Jeff15321/mathify-brief, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in Jeff15321/mathify-brief, UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened 25 issues in UTMIST/Misty.",
+    "summary": "This week Ethan Qiu made 41 GitHub contribution-counted commits across UTMIST/Misty, qiuethan/repository-quality, Jeff15321/mathify-brief, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST, with 9 pushes recorded. He opened pull requests in Jeff15321/mathify-brief, UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
     "summary_stale": false
   },
   "writing": [
