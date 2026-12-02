@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-02T11:42:37.287Z",
+  "updated": "2026-12-02T12:42:57.227Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-02T11:42:37.287Z",
+    "generated_at": "2026-12-02T12:42:57.227Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 20,
@@ -87,7 +87,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-02T11:42:37.287Z",
+      "fetched_at": "2026-12-02T12:42:57.227Z",
       "stale": false
     },
     "coding": {
@@ -145,10 +145,10 @@
           "vscode_seconds": 8
         }
       ],
-      "fetched_at": "2026-12-02T11:41:43.996Z",
+      "fetched_at": "2026-12-02T12:41:50.429Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu recorded 20 GitHub contributions across Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in Jeff15321/mathify-brief (#46, #47), UTMIST/Misty (#475, #487, #488), and qiuethan/now (#4), and reviewed nine pull requests in UTMIST/Misty (#396, #412, #413, #470, #472, #473, #476, #478, #481). He also opened 25 issues in UTMIST/Misty, from #445 through #489 with several gaps.",
+    "summary": "This week, Ethan Qiu recorded 20 GitHub contributions across Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in Jeff15321/mathify-brief (#46, #47), UTMIST/Misty (#475, #487, #488), and qiuethan/now (#4), and reviewed nine pull requests in UTMIST/Misty. He also opened 25 issues in UTMIST/Misty.",
     "summary_stale": false
   }
 }
