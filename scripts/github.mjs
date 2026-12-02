@@ -257,15 +257,16 @@ export async function fetchGitHubRepos(username, includePrivate, recentRepos = n
   return [...repos.values()];
 }
 
+// A null result asks the caller to retry a smaller UTC date range.
 export function filteredContributionDays(collection, settings = {}) {
   const days = new Map();
   for (const [kind, groups] of Object.entries(collection)) {
-    if (groups.length >= 100) throw new Error("contribution repository limit reached");
+    if (groups.length >= 100) return null;
     for (const group of groups) {
       const repo = group.repository;
       if (!repo || isExcludedRepository(repo.nameWithOwner, settings)) continue;
       if (repo.visibility !== "PUBLIC" && !settings.include_private) continue;
-      if (group.contributions.pageInfo?.hasNextPage) throw new Error("contribution entry limit reached");
+      if (group.contributions.pageInfo?.hasNextPage) return null;
       for (const node of group.contributions.nodes ?? []) {
         const date = node.occurredAt.slice(0, 10);
         const count = kind === "commitContributionsByRepository" ? node.commitCount : 1;
@@ -285,25 +286,77 @@ export async function fetchFilteredContributionCalendar(username, now, settings 
     for (let at = firstDay; at <= end; at += DAY_MS) days.set(new Date(at).toISOString().slice(0, 10), 0);
     // The profile heatmap cannot exclude owners. Rebuild from attributed
     // contributions in 28-day windows, omitting inaccessible/restricted entries.
-    // Commit nodes are daily aggregates, so each window fits on one page.
-    for (let from = firstDay; from <= end; from += 28 * DAY_MS) {
-      const to = Math.min(from + 28 * DAY_MS - 1, end);
+    async function query(from, to, fields, after) {
+      const paged = after !== undefined;
+      const variables = { login: username, from: new Date(from).toISOString(), to: new Date(to).toISOString() };
+      if (paged) variables.after = after;
       const res = await request(`${API}/graphql`, {
         method: "POST",
         headers: { ...githubHeaders(), "Content-Type": "application/json" },
         body: JSON.stringify({
-          query: `query($login: String!, $from: DateTime!, $to: DateTime!) {
-            user(login: $login) { contributionsCollection(from: $from, to: $to) { ${contributionFields} } }
+          query: `query($login: String!, $from: DateTime!, $to: DateTime!${paged ? ", $after: String" : ""}) {
+            user(login: $login) { contributionsCollection(from: $from, to: $to) { ${fields} } }
           }`,
-          variables: { login: username, from: new Date(from).toISOString(), to: new Date(to).toISOString() },
+          variables,
         }),
       });
       const json = await res.json();
       const collection = json.data?.user?.contributionsCollection;
       if (json.errors?.length || !collection) throw new Error("filtered contribution query failed");
-      for (const [date, count] of filteredContributionDays(collection, settings)) {
-        if (days.has(date)) days.set(date, days.get(date) + count);
+      return collection;
+    }
+
+    // GitHub selects a range by contribution date, which may differ from the
+    // UTC date of occurredAt. Preserve that timestamp even at window boundaries.
+    function add(date, count) {
+      if (days.has(date)) days.set(date, days.get(date) + count);
+    }
+
+    async function collectBusyDay(from, to, collection) {
+      for (const [kind, groups] of Object.entries(collection)) {
+        const counts = filteredContributionDays({ [kind]: groups }, settings);
+        if (counts) {
+          for (const [date, count] of counts) add(date, count);
+          continue;
+        }
+        if (kind === "commitContributionsByRepository") throw new Error("single-day commit repository limit reached");
+        const field = kind.replace(/ByRepository$/, "");
+        const subject = field === "issueContributions" ? "issue" : "pullRequest";
+        const fields = `entries: ${field}(first: 100, after: $after) {
+          nodes { occurredAt subject: ${subject} { repository { nameWithOwner visibility } } }
+          pageInfo { hasNextPage endCursor }
+        }`;
+        let after = null;
+        for (;;) {
+          const { entries } = await query(from, to, fields, after);
+          for (const node of entries.nodes) {
+            const repo = node.subject?.repository;
+            if (repo && !isExcludedRepository(repo.nameWithOwner, settings) &&
+                (repo.visibility === "PUBLIC" || settings.include_private)) add(node.occurredAt.slice(0, 10), 1);
+          }
+          if (!entries.pageInfo.hasNextPage) break;
+          const next = entries.pageInfo.endCursor;
+          if (!next || next === after) throw new Error("contribution cursor did not advance");
+          after = next;
+        }
       }
+    }
+
+    async function collectWindow(from, to) {
+      const collection = await query(from, to, contributionFields);
+      const counts = filteredContributionDays(collection, settings);
+      if (counts) {
+        for (const [date, count] of counts) add(date, count);
+        return;
+      }
+      const dayCount = Math.floor((to - from) / DAY_MS) + 1;
+      if (dayCount === 1) return collectBusyDay(from, to, collection);
+      const split = from + Math.floor(dayCount / 2) * DAY_MS;
+      await collectWindow(from, split - 1);
+      await collectWindow(split, to);
+    }
+    for (let from = firstDay; from <= end; from += 28 * DAY_MS) {
+      await collectWindow(from, Math.min(from + 28 * DAY_MS - 1, end));
     }
     return {
       totalContributions: [...days.values()].reduce((sum, count) => sum + count, 0),
