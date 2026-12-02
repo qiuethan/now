@@ -4,12 +4,12 @@
   "tool": "get_stack",
   "description": "Languages in use across personal and contributed public GitHub repositories.",
   "freshness": "hourly",
-  "updated": "2026-12-02T19:18:05.190Z",
+  "updated": "2026-12-02T20:18:17.645Z",
   "data": {
     "languages": [
       {
         "name": "Python",
-        "repos": 9
+        "repos": 10
       },
       {
         "name": "TypeScript",
@@ -32,7 +32,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-02T19:18:05.190Z",
+    "fetched_at": "2026-12-02T20:18:17.645Z",
     "stale": false
   }
 }

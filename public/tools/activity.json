@@ -4,15 +4,20 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-02T19:18:05.190Z",
+  "updated": "2026-12-02T20:18:17.645Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-02T19:18:05.190Z",
+    "generated_at": "2026-12-02T20:18:17.645Z",
     "github": {
       "source": "github_contributions_and_public_events",
-      "totalCommits": 20,
+      "totalCommits": 30,
       "totalPushes": 8,
       "repos": [
+        {
+          "name": "qiuethan/repository-quality",
+          "commits": 10,
+          "pushes": 0
+        },
         {
           "name": "Jeff15321/mathify-brief",
           "commits": 9,
@@ -53,7 +58,13 @@
         "UTMIST/Rain#1",
         "UTMIST/Rain#2",
         "UTMIST/Rain#3",
-        "qiuethan/now#4"
+        "qiuethan/now#4",
+        "qiuethan/repository-quality#1",
+        "qiuethan/repository-quality#12",
+        "qiuethan/repository-quality#13",
+        "qiuethan/repository-quality#2",
+        "qiuethan/repository-quality#3",
+        "qiuethan/repository-quality#4"
       ],
       "prsReviewed": [
         "UTMIST/Misty#396",
@@ -64,7 +75,14 @@
         "UTMIST/Misty#473",
         "UTMIST/Misty#476",
         "UTMIST/Misty#478",
-        "UTMIST/Misty#481"
+        "UTMIST/Misty#481",
+        "qiuethan/repository-quality#10",
+        "qiuethan/repository-quality#11",
+        "qiuethan/repository-quality#5",
+        "qiuethan/repository-quality#6",
+        "qiuethan/repository-quality#7",
+        "qiuethan/repository-quality#8",
+        "qiuethan/repository-quality#9"
       ],
       "issuesOpened": [
         "UTMIST/Misty#445",
@@ -95,7 +113,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-02T19:18:05.190Z",
+      "fetched_at": "2026-12-02T20:18:17.645Z",
       "stale": false
     },
     "coding": {
@@ -105,15 +123,15 @@
       "window": "last_7_days",
       "window_start": "2026-11-26",
       "window_end": "2026-12-02",
-      "total_seconds": 28319,
+      "total_seconds": 29098,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 25553
+          "seconds": 25774
         },
         {
           "name": "VS Code",
-          "seconds": 2766
+          "seconds": 3324
         }
       ],
       "days": [
@@ -149,14 +167,14 @@
         },
         {
           "date": "2026-12-02",
-          "orca_seconds": 2004,
-          "vscode_seconds": 2380
+          "orca_seconds": 2225,
+          "vscode_seconds": 2938
         }
       ],
-      "fetched_at": "2026-12-02T19:16:27.590Z",
+      "fetched_at": "2026-12-02T20:16:36.037Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu had 20 GitHub contribution counts across 8 pushes, with activity in Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests Jeff15321/mathify-brief#46 and #47, UTMIST/Misty#475, #487, and #488, UTMIST/Rain#1, #2, and #3, and qiuethan/now#4. He also reviewed pull requests UTMIST/Misty#396, #412, #413, #470, #472, #473, #476, #478, and #481.",
+    "summary": "This week, Ethan Qiu made 30 GitHub contribution-count commits across qiuethan/repository-quality, Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in Jeff15321/mathify-brief, UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened 25 issues in UTMIST/Misty.",
     "summary_stale": false
   }
 }
