@@ -4,9 +4,23 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-02T16:07:25.809Z",
+  "updated": "2026-12-02T17:17:26.997Z",
   "data": {
     "projects": [
+      {
+        "private": false,
+        "name": "Rain",
+        "full_name": "UTMIST/Rain",
+        "description": "",
+        "language": "Python",
+        "url": "https://github.com/UTMIST/Rain",
+        "homepage": "",
+        "stars": 0,
+        "topics": [],
+        "pushed_at": "2026-12-02T16:35:33Z",
+        "last_activity_at": "2026-12-02T16:35:35Z",
+        "recently_active": true
+      },
       {
         "private": false,
         "name": "now",
@@ -17,7 +31,7 @@
         "homepage": "https://now-six-chi.vercel.app",
         "stars": 1,
         "topics": [],
-        "pushed_at": "2026-12-02T16:02:45Z",
+        "pushed_at": "2026-12-02T16:07:55Z",
         "last_activity_at": "2026-12-02T04:40:27Z",
         "recently_active": true
       },
@@ -66,23 +80,9 @@
         "recently_active": true,
         "pushed_at": "2026-11-30",
         "last_activity_at": "2026-11-30"
-      },
-      {
-        "private": false,
-        "name": "Portfolio",
-        "full_name": "qiuethan/Portfolio",
-        "description": "Personal portfolio site built with React to showcase my projects, experience, and technical skills.",
-        "language": "TypeScript",
-        "url": "https://github.com/qiuethan/Portfolio",
-        "homepage": "https://ethanqiu.ca",
-        "stars": 1,
-        "topics": [],
-        "pushed_at": "2026-11-29T17:08:55Z",
-        "last_activity_at": "2026-11-29T08:00:00Z",
-        "recently_active": true
       }
     ],
-    "fetched_at": "2026-12-02T16:07:25.809Z",
+    "fetched_at": "2026-12-02T17:17:26.997Z",
     "stale": false
   }
 }
