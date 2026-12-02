@@ -4,7 +4,7 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-01T19:19:22.334Z",
+  "updated": "2026-12-02T04:41:04.424Z",
   "data": {
     "projects": [
       {
@@ -17,8 +17,22 @@
         "homepage": "https://now-six-chi.vercel.app",
         "stars": 1,
         "topics": [],
-        "pushed_at": "2026-12-01T11:29:31Z",
-        "last_activity_at": "2026-12-01T08:00:00Z",
+        "pushed_at": "2026-12-02T04:40:27Z",
+        "last_activity_at": "2026-12-02T04:40:27Z",
+        "recently_active": true
+      },
+      {
+        "private": false,
+        "name": "Misty",
+        "full_name": "UTMIST/Misty",
+        "description": "UTMIST AI Internal Operations Platform",
+        "language": "Python",
+        "url": "https://github.com/UTMIST/Misty",
+        "homepage": "",
+        "stars": 3,
+        "topics": [],
+        "pushed_at": "2026-12-02T03:10:39Z",
+        "last_activity_at": "2026-12-02T03:05:54Z",
         "recently_active": true
       },
       {
@@ -33,22 +47,8 @@
         "topics": [
           "website"
         ],
-        "pushed_at": "2026-12-01T00:36:12Z",
+        "pushed_at": "2026-12-02T04:23:59Z",
         "last_activity_at": "2026-12-01T08:00:00Z",
-        "recently_active": true
-      },
-      {
-        "private": false,
-        "name": "Misty",
-        "full_name": "UTMIST/Misty",
-        "description": "UTMIST AI Internal Operations Platform",
-        "language": "Python",
-        "url": "https://github.com/UTMIST/Misty",
-        "homepage": "",
-        "stars": 3,
-        "topics": [],
-        "pushed_at": "2026-12-01T08:49:00Z",
-        "last_activity_at": "2026-12-01T01:36:00Z",
         "recently_active": true
       },
       {
@@ -82,7 +82,7 @@
         "recently_active": true
       }
     ],
-    "fetched_at": "2026-12-01T19:19:22.334Z",
+    "fetched_at": "2026-12-02T04:41:04.424Z",
     "stale": false
   }
 }

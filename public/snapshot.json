@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-01T19:19:22.334Z",
+  "last_updated": "2026-12-02T04:41:04.424Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -27,8 +27,22 @@
       "homepage": "https://now-six-chi.vercel.app",
       "stars": 1,
       "topics": [],
-      "pushed_at": "2026-12-01T11:29:31Z",
-      "last_activity_at": "2026-12-01T08:00:00Z",
+      "pushed_at": "2026-12-02T04:40:27Z",
+      "last_activity_at": "2026-12-02T04:40:27Z",
+      "recently_active": true
+    },
+    {
+      "private": false,
+      "name": "Misty",
+      "full_name": "UTMIST/Misty",
+      "description": "UTMIST AI Internal Operations Platform",
+      "language": "Python",
+      "url": "https://github.com/UTMIST/Misty",
+      "homepage": "",
+      "stars": 3,
+      "topics": [],
+      "pushed_at": "2026-12-02T03:10:39Z",
+      "last_activity_at": "2026-12-02T03:05:54Z",
       "recently_active": true
     },
     {
@@ -43,22 +57,8 @@
       "topics": [
         "website"
       ],
-      "pushed_at": "2026-12-01T00:36:12Z",
+      "pushed_at": "2026-12-02T04:23:59Z",
       "last_activity_at": "2026-12-01T08:00:00Z",
-      "recently_active": true
-    },
-    {
-      "private": false,
-      "name": "Misty",
-      "full_name": "UTMIST/Misty",
-      "description": "UTMIST AI Internal Operations Platform",
-      "language": "Python",
-      "url": "https://github.com/UTMIST/Misty",
-      "homepage": "",
-      "stars": 3,
-      "topics": [],
-      "pushed_at": "2026-12-01T08:49:00Z",
-      "last_activity_at": "2026-12-01T01:36:00Z",
       "recently_active": true
     },
     {
@@ -119,34 +119,34 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-01T19:19:22.334Z",
+    "fetched_at": "2026-12-02T04:41:04.424Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2041,
-    "last_7_days": 52,
-    "last_30_days": 182,
-    "current_streak": 8,
+    "total_past_year": 2033,
+    "last_7_days": 60,
+    "last_30_days": 178,
+    "current_streak": 10,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-11-30T11:37:29.844Z",
-    "stale": true
+    "fetched_at": "2026-12-02T04:41:04.424Z",
+    "stale": false
   },
-  "summary": "This week, Ethan Qiu made 25 GitHub contributions across Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests Jeff15321/mathify-brief#46, Jeff15321/mathify-brief#47, UTMIST/Misty#475, UTMIST/Misty#487, and UTMIST/Misty#488, and reviewed UTMIST/Misty#396, #412, #413, #470, #472, #473, #476, #478, and #481. He also opened issues UTMIST/Misty#445 through #464 and #483 through #486.",
+  "summary": "Ethan Qiu made 20 GitHub contribution-count commits across Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in Jeff15321/mathify-brief (#46, #47), UTMIST/Misty (#475, #487, #488), and qiuethan/now (#4), and reviewed pull requests in UTMIST/Misty (#396, #412, #413, #470, #472, #473, #476, #478, #481). He also opened 25 issues in UTMIST/Misty, including #445–#464 and #483–#489.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-01T19:19:22.334Z",
+    "generated_at": "2026-12-02T04:41:04.424Z",
     "github": {
       "source": "github_contributions_and_public_events",
-      "totalCommits": 25,
+      "totalCommits": 20,
       "totalPushes": 8,
       "repos": [
         {
           "name": "Jeff15321/mathify-brief",
-          "commits": 15,
+          "commits": 9,
           "pushes": 6
         },
         {
@@ -156,7 +156,7 @@
         },
         {
           "name": "qiuethan/now",
-          "commits": 2,
+          "commits": 3,
           "pushes": 0
         },
         {
@@ -175,7 +175,8 @@
         "Jeff15321/mathify-brief#47",
         "UTMIST/Misty#475",
         "UTMIST/Misty#487",
-        "UTMIST/Misty#488"
+        "UTMIST/Misty#488",
+        "qiuethan/now#4"
       ],
       "prsReviewed": [
         "UTMIST/Misty#396",
@@ -212,11 +213,12 @@
         "UTMIST/Misty#483",
         "UTMIST/Misty#484",
         "UTMIST/Misty#485",
-        "UTMIST/Misty#486"
+        "UTMIST/Misty#486",
+        "UTMIST/Misty#489"
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-01T19:19:22.334Z",
+      "fetched_at": "2026-12-02T04:41:04.424Z",
       "stale": false
     },
     "coding": {
@@ -224,25 +226,20 @@
       "scope": "orca-vscode",
       "timezone": "UTC",
       "window": "last_7_days",
-      "window_start": "2026-11-25",
-      "window_end": "2026-12-01",
-      "total_seconds": 28628,
+      "window_start": "2026-11-26",
+      "window_end": "2026-12-02",
+      "total_seconds": 24295,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 28258
+          "seconds": 23901
         },
         {
           "name": "VS Code",
-          "seconds": 370
+          "seconds": 394
         }
       ],
       "days": [
-        {
-          "date": "2026-11-25",
-          "orca_seconds": 4867,
-          "vscode_seconds": 0
-        },
         {
           "date": "2026-11-26",
           "orca_seconds": 4956,
@@ -270,14 +267,19 @@
         },
         {
           "date": "2026-12-01",
-          "orca_seconds": 2607,
-          "vscode_seconds": 333
+          "orca_seconds": 2765,
+          "vscode_seconds": 349
+        },
+        {
+          "date": "2026-12-02",
+          "orca_seconds": 352,
+          "vscode_seconds": 8
         }
       ],
-      "fetched_at": "2026-12-01T18:32:22.510Z",
+      "fetched_at": "2026-12-02T04:40:45.099Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 25 GitHub contributions across Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests Jeff15321/mathify-brief#46, Jeff15321/mathify-brief#47, UTMIST/Misty#475, UTMIST/Misty#487, and UTMIST/Misty#488, and reviewed UTMIST/Misty#396, #412, #413, #470, #472, #473, #476, #478, and #481. He also opened issues UTMIST/Misty#445 through #464 and #483 through #486.",
+    "summary": "Ethan Qiu made 20 GitHub contribution-count commits across Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in Jeff15321/mathify-brief (#46, #47), UTMIST/Misty (#475, #487, #488), and qiuethan/now (#4), and reviewed pull requests in UTMIST/Misty (#396, #412, #413, #470, #472, #473, #476, #478, #481). He also opened 25 issues in UTMIST/Misty, including #445–#464 and #483–#489.",
     "summary_stale": false
   },
   "writing": [
