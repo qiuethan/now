@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-02T20:18:17.645Z",
+  "last_updated": "2026-12-02T21:18:34.227Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -17,6 +17,20 @@
   },
   "availability": "Always open to interesting opportunities and conversations.",
   "projects": [
+    {
+      "private": false,
+      "name": "Misty",
+      "full_name": "UTMIST/Misty",
+      "description": "UTMIST AI Internal Operations Platform",
+      "language": "Python",
+      "url": "https://github.com/UTMIST/Misty",
+      "homepage": "",
+      "stars": 3,
+      "topics": [],
+      "pushed_at": "2026-12-02T21:18:45Z",
+      "last_activity_at": "2026-12-02T21:17:59Z",
+      "recently_active": true
+    },
     {
       "private": true,
       "id": 1465185069,
@@ -35,7 +49,7 @@
       "homepage": "",
       "stars": 0,
       "topics": [],
-      "pushed_at": "2026-12-02T20:16:41Z",
+      "pushed_at": "2026-12-02T20:32:31Z",
       "last_activity_at": "2026-12-02T16:35:36Z",
       "recently_active": true
     },
@@ -49,22 +63,8 @@
       "homepage": "https://now-six-chi.vercel.app",
       "stars": 1,
       "topics": [],
-      "pushed_at": "2026-12-02T19:18:44Z",
+      "pushed_at": "2026-12-02T20:18:47Z",
       "last_activity_at": "2026-12-02T04:40:27Z",
-      "recently_active": true
-    },
-    {
-      "private": false,
-      "name": "Misty",
-      "full_name": "UTMIST/Misty",
-      "description": "UTMIST AI Internal Operations Platform",
-      "language": "Python",
-      "url": "https://github.com/UTMIST/Misty",
-      "homepage": "",
-      "stars": 3,
-      "topics": [],
-      "pushed_at": "2026-12-02T19:22:54Z",
-      "last_activity_at": "2026-12-02T03:05:54Z",
       "recently_active": true
     },
     {
@@ -125,29 +125,29 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-02T20:18:17.645Z",
+    "fetched_at": "2026-12-02T21:18:34.227Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2059,
-    "last_7_days": 86,
-    "last_30_days": 204,
+    "total_past_year": 2065,
+    "last_7_days": 92,
+    "last_30_days": 210,
     "current_streak": 10,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-02T20:18:17.645Z",
+    "fetched_at": "2026-12-02T21:18:34.227Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu made 30 GitHub contribution-count commits across qiuethan/repository-quality, Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in Jeff15321/mathify-brief, UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened 25 issues in UTMIST/Misty.",
+  "summary": "This week Ethan Qiu made 32 commits across qiuethan/repository-quality, Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in Jeff15321/mathify-brief, UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened 25 issues in UTMIST/Misty.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-02T20:18:17.645Z",
+    "generated_at": "2026-12-02T21:18:34.227Z",
     "github": {
       "source": "github_contributions_and_public_events",
-      "totalCommits": 30,
+      "totalCommits": 32,
       "totalPushes": 8,
       "repos": [
         {
@@ -162,7 +162,7 @@
         },
         {
           "name": "UTMIST/Misty",
-          "commits": 6,
+          "commits": 8,
           "pushes": 2
         },
         {
@@ -204,12 +204,14 @@
         "qiuethan/repository-quality#4"
       ],
       "prsReviewed": [
+        "UTMIST/Misty#386",
         "UTMIST/Misty#396",
         "UTMIST/Misty#412",
         "UTMIST/Misty#413",
         "UTMIST/Misty#470",
         "UTMIST/Misty#472",
         "UTMIST/Misty#473",
+        "UTMIST/Misty#474",
         "UTMIST/Misty#476",
         "UTMIST/Misty#478",
         "UTMIST/Misty#481",
@@ -250,7 +252,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-02T20:18:17.645Z",
+      "fetched_at": "2026-12-02T21:18:34.227Z",
       "stale": false
     },
     "coding": {
@@ -260,15 +262,15 @@
       "window": "last_7_days",
       "window_start": "2026-11-26",
       "window_end": "2026-12-02",
-      "total_seconds": 29098,
+      "total_seconds": 29481,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 25774
+          "seconds": 26054
         },
         {
           "name": "VS Code",
-          "seconds": 3324
+          "seconds": 3427
         }
       ],
       "days": [
@@ -304,14 +306,14 @@
         },
         {
           "date": "2026-12-02",
-          "orca_seconds": 2225,
-          "vscode_seconds": 2938
+          "orca_seconds": 2505,
+          "vscode_seconds": 3041
         }
       ],
-      "fetched_at": "2026-12-02T20:16:36.037Z",
+      "fetched_at": "2026-12-02T21:16:44.684Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 30 GitHub contribution-count commits across qiuethan/repository-quality, Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in Jeff15321/mathify-brief, UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened 25 issues in UTMIST/Misty.",
+    "summary": "This week Ethan Qiu made 32 commits across qiuethan/repository-quality, Jeff15321/mathify-brief, UTMIST/Misty, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in Jeff15321/mathify-brief, UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened 25 issues in UTMIST/Misty.",
     "summary_stale": false
   },
   "writing": [
