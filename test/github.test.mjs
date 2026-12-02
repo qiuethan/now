@@ -1,6 +1,6 @@
 import { test, afterEach, mock } from "node:test";
 import assert from "node:assert/strict";
-import { deriveGitHubActivity, fetchPublicEvents, fetchRecentContributions, fetchGitHubRepos, filteredContributionDays, isExcludedRepository } from "../scripts/github.mjs";
+import { deriveGitHubActivity, fetchPublicEvents, fetchRecentContributions, fetchGitHubRepos, fetchFilteredContributionCalendar, filteredContributionDays, isExcludedRepository } from "../scripts/github.mjs";
 import { buildProjects, deriveStack, renderActivityBody, fallbackSummary } from "../scripts/generate.mjs";
 
 const NOW = "2026-10-02T18:00:00Z";
@@ -248,4 +248,46 @@ test("filtered heatmap includes eligible private counts and excludes Shopify com
   };
   assert.deepEqual([...filteredContributionDays(collection, POLICY)], [["2026-10-01", 6]]);
   assert.deepEqual([...filteredContributionDays(collection, { ...POLICY, include_private: false })], [["2026-10-01", 2]]);
+});
+
+test("busy calendar ranges split on UTC days without counting parent pages or excluded entries", async () => {
+  const oldToken = process.env.GH_PAT;
+  process.env.GH_PAT = "fixture";
+  const busyDay = AT.slice(0, 10);
+  const busyStart = Date.parse(busyDay);
+  let singleDayQueries = 0;
+  mock.method(globalThis, "fetch", async (_url, init) => {
+    const { from, to, after } = JSON.parse(init.body).variables;
+    if (after !== undefined) {
+      const node = (occurredAt, nameWithOwner) => ({ occurredAt, subject: { repository: { nameWithOwner, visibility: "PUBLIC" } } });
+      // A local contribution date can contain a timestamp after UTC midnight.
+      const nodes = after === null ? Array(100).fill(node(AT, "org/project")) :
+        [...Array(24).fill(node(AT, "org/project")), node("2026-10-02T02:10:00Z", "org/project"), node(AT, "Shopify/project")];
+      return response({ data: { user: { contributionsCollection: { entries: {
+        nodes, pageInfo: { hasNextPage: after === null, endCursor: "page-two" },
+      } } } } });
+    }
+    const entries = [];
+    if (Date.parse(from) <= busyStart && busyStart <= Date.parse(to)) {
+      const entry = group("org/project", [{ occurredAt: AT }], "PUBLIC", 125);
+      entry.contributions.pageInfo.hasNextPage = true;
+      entries.push(entry, group("Shopify/project", [{ occurredAt: AT }]));
+      if (from.slice(0, 10) === to.slice(0, 10)) singleDayQueries++;
+    }
+    if (to.slice(0, 10) === NOW.slice(0, 10)) {
+      entries.push(group("org/other", [{ occurredAt: NOW }]));
+    }
+    return response({ data: { user: { contributionsCollection: { issueContributionsByRepository: entries } } } });
+  });
+  try {
+    const calendar = await fetchFilteredContributionCalendar("person", NOW, POLICY);
+    const days = calendar.weeks[0].contributionDays;
+    assert.equal(singleDayQueries, 1);
+    assert.equal(days.length, 365);
+    assert.deepEqual(days.slice(-2), [{ date: busyDay, contributionCount: 124 }, { date: NOW.slice(0, 10), contributionCount: 2 }]);
+    assert.equal(calendar.totalContributions, 126);
+  } finally {
+    if (oldToken === undefined) delete process.env.GH_PAT;
+    else process.env.GH_PAT = oldToken;
+  }
 });

@@ -184,8 +184,8 @@ coding state without sending an event. To restore standard tracking, quit
 ActivityWatch, restore `aw-qt.toml.before-coding-only` over `aw-qt.toml` in
 `~/Library/Application Support/activitywatch/aw-qt/`, then reopen ActivityWatch.
 
-To connect the tracker to the public page, sign in with `gh auth login` (access to
-repository Actions variables), then run:
+To connect the tracker to the public page, sign in with `gh auth login` using an
+account that can update repository Actions variables and dispatch the workflow, then run:
 
 ```sh
 sh scripts/install-activitywatch-sync.sh qiuethan/now
@@ -193,8 +193,9 @@ npm run sync:activitywatch  # optional immediate sync
 ```
 
 The installer copies the exporter into `~/Library/Application Support/now-activitywatch/`
-and installs two per-user launch agents: ActivityWatch starts at login, and the
-exporter runs at login and every 15 minutes while the Mac is awake. The exporter
+and installs three per-user launch agents. ActivityWatch starts at login.
+The exporter and the independent page refresh check run at login and every
+15 minutes while the Mac is awake. The exporter
 reads only the local window and AFK buckets, accepts only the restricted tracker's
 Orca/VS Code events, intersects them with active time, removes overlaps, and splits
 durations at UTC midnight. The VS Code extension's file and project records are
@@ -216,10 +217,20 @@ preference; the Shopify exclusion continues to apply to GitHub repository data.
 The hourly Action reads the variable and publishes the most recent seven UTC
 dates to `/api/coding`, `/api/activity`, `/now.json`, and `/now.md`. Updates follow
 the Action schedule plus the existing one-hour CDN cache. GitHub can delay cron
-runs. The page preserves the original sync timestamp and flags data after two
+runs. The Mac checks the snapshot on `main` and requests a workflow run when
+the snapshot is at least 55 minutes old or the public writing feed changes.
+It skips dispatch while the page workflow is already running. The GitHub schedule
+continues when the Mac sleeps. The page preserves the original coding sync timestamp and flags data after two
 hours without a sync. Old dates roll out of the weekly window even while the Mac
 is offline, and snapshots expire after 30 days. Quitting ActivityWatch stops new
 recording; the sync job does not reopen it during the session.
+
+The independent check also reads the configured public Substack RSS feed and
+writes its post previews and fetch time to the `SUBSTACK_SUMMARY` repository
+variable. The generator uses a matching sync less than an hour old. Otherwise
+it tries RSS directly, retaining the newest matching snapshot with its original
+timestamp and a stale flag if the feed is unavailable. An RSS failure still lets
+the Mac request a page refresh.
 
 For a local preview, run `node scripts/export-activitywatch.mjs` followed by
 `npm run generate`. The generator reads the local summary automatically; CI reads
@@ -235,15 +246,15 @@ launchctl bootout "gui/$(id -u)" "$HOME/Library/LaunchAgents/ca.ethanqiu.now.act
 rm "$HOME/Library/LaunchAgents/ca.ethanqiu.now.activitywatch-sync.plist"
 ```
 
-To disable ActivityWatch's start-at-login as well, unload and remove
+To stop the independent page refresh check, unload and remove
+`ca.ethanqiu.now.page-refresh.plist` the same way. To disable ActivityWatch's start-at-login as well, unload and remove
 `ca.ethanqiu.now.activitywatch-start.plist` in the same directory. The installed
 scripts are independent of this checkout; rerun the installer after editing them.
 
 ### Generator behavior
 
 - Every data source fails soft (see stale-persistence above).
-- The hourly commit only happens when content changed; each push triggers a Vercel
-  deploy (well within free-tier limits at 24/day max).
+- Each generated commit on `main` triggers a Vercel production deployment.
 - GitHub contribution queries require authentication. If they fail, public events
   remain available and the activity section reports partial coverage.
 - Public organization contributions are included in projects, stack, activity,
@@ -253,8 +264,10 @@ scripts are independent of this checkout; rerun the installer after editing them
   issues in 28-day windows, applying the same exclusions before counting. It can
   include eligible private activity as daily counts. It omits inaccessible or
   unattributed contributions and repository creations, so totals can differ from
-  the GitHub profile. If a window exceeds API limits, the last valid filtered
-  calendar is used with a stale flag.
+  the GitHub profile. A truncated window is split into smaller UTC date ranges.
+  For a single busy day, the generator follows the remaining PR, review, or issue
+  pages and counts each event on its UTC date. If a range still cannot be counted completely, the generator uses
+  the last valid filtered calendar with a stale flag.
 
 
 ## Portfolio Sync

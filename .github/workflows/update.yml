@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-node@v4
         with:
@@ -34,6 +36,7 @@ jobs:
           GH_PAT: ${{ secrets.GH_PAT }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ACTIVITYWATCH_SUMMARY: ${{ vars.ACTIVITYWATCH_SUMMARY }}
+          SUBSTACK_SUMMARY: ${{ vars.SUBSTACK_SUMMARY }}
 
       - name: Commit if changed
         run: |

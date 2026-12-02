@@ -26,6 +26,7 @@ import { createHash } from "node:crypto";
 import path from "node:path";
 import os from "node:os";
 import { fileURLToPath } from "node:url";
+import { readWriting } from "./substack.mjs";
 import { codingActivity, durationLabel } from "./activitywatch.mjs";
 import { githubHeaders, fetchPublicEvents, fetchRecentContributions, deriveGitHubActivity, fetchGitHubRepos, fetchFilteredContributionCalendar, isExcludedRepository } from "./github.mjs";
 
@@ -83,84 +84,6 @@ function readJsonIfExists(file) {
 }
 
 // ── Auto sources (each returns data or null on failure) ─────────────────────
-
-// Pull recent essays from a public Substack RSS feed (no auth needed). We parse
-// the XML with small regexes rather than add a dependency, matching the zero-dep
-// style of loadDotenv. Paywalled posts surface only their public preview, which
-// is the right behavior for a public page.
-function decodeEntities(s) {
-  return s
-    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
-    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
-    .replace(/&nbsp;/g, " ")
-    .replace(/&hellip;/g, "…")
-    .replace(/&quot;/g, '"')
-    .replace(/&apos;|&#39;/g, "'")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&amp;/g, "&"); // last, so we never double-decode
-}
-
-// Pull one tag's text out of an <item> block, unwrapping CDATA if present.
-function rssTag(block, tag) {
-  const match = block.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`, "i"));
-  if (!match) return "";
-  const cdata = match[1].trim().match(/^<!\[CDATA\[([\s\S]*?)\]\]>$/);
-  return (cdata ? cdata[1] : match[1]).trim();
-}
-
-// Strip HTML to a plain-text excerpt, truncated on a word boundary.
-function excerptFrom(html, maxLen = 220) {
-  const text = decodeEntities(html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
-  if (text.length <= maxLen) return text;
-  const cut = text.slice(0, maxLen);
-  const lastSpace = cut.lastIndexOf(" ");
-  return (lastSpace > 0 ? cut.slice(0, lastSpace) : cut) + "…";
-}
-
-async function fetchSubstack(url, max) {
-  if (!url) {
-    console.warn("Substack skipped: substack_url not set");
-    return null;
-  }
-  const base = url.replace(/\/+$/, "");
-  const feedUrl = /\/feed$/.test(base) ? base : `${base}/feed`;
-  try {
-    // Substack sits behind Cloudflare, which 403s the bot-looking "now-page-generator"
-    // UA from datacenter IPs (e.g. GitHub Actions) while letting residential IPs through
-    // — so this fetch silently failed in CI and only ever refreshed on local runs. Send a
-    // real browser UA + browser-like headers (normal feed-reader behavior on a public feed).
-    const res = await fetch(feedUrl, {
-      signal: AbortSignal.timeout(30_000),
-      headers: {
-        "User-Agent":
-          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-        Accept: "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/html;q=0.8, */*;q=0.7",
-        "Accept-Language": "en-US,en;q=0.9",
-      },
-    });
-    if (!res.ok) throw new Error(`Substack feed returned ${res.status}`);
-    const xml = await res.text();
-    const posts = [];
-    for (const m of xml.matchAll(/<item\b[\s\S]*?<\/item>/gi)) {
-      const block = m[0];
-      const ts = Date.parse(rssTag(block, "pubDate"));
-      const body = rssTag(block, "content:encoded") || rssTag(block, "description");
-      posts.push({
-        title: decodeEntities(rssTag(block, "title")),
-        url: rssTag(block, "link"),
-        published_at: Number.isNaN(ts) ? null : new Date(ts).toISOString(),
-        excerpt: excerptFrom(body),
-      });
-    }
-    if (posts.length === 0) throw new Error("no items found in feed");
-    posts.sort((a, b) => (b.published_at ? Date.parse(b.published_at) : 0) - (a.published_at ? Date.parse(a.published_at) : 0));
-    return { feed_url: feedUrl, posts: posts.slice(0, max) };
-  } catch (err) {
-    console.warn(`Substack skipped: ${err.message}`);
-    return null;
-  }
-}
 
 async function writeWeeklySummary(github) {
   if (!process.env.OPENAI_API_KEY || !github || github.stale) return null;
@@ -511,11 +434,11 @@ export async function generate() {
   };
 
   const activeDays = config.settings?.active_within_days ?? 14;
-  const [events, recentContributions, contribRaw, substackRaw] = await Promise.all([
+  const [events, recentContributions, contribRaw, writingData] = await Promise.all([
     fetchPublicEvents(config.identity.github_username),
     fetchRecentContributions(config.identity.github_username, now, activeDays),
     fetchFilteredContributionCalendar(config.identity.github_username, now, config.settings),
-    fetchSubstack(config.substack_url, config.settings?.max_posts ?? 5),
+    readWriting(config.substack_url, config.settings?.max_posts ?? 5, process.env.SUBSTACK_SUMMARY, prev.writing, now, MAX_STALE_DAYS),
   ]);
   const collected = deriveGitHubActivity(events, recentContributions, now, activeDays, config.settings);
   // If discovery failed, keep the last project snapshot instead of replacing
@@ -544,7 +467,6 @@ export async function generate() {
   const cachedStack = prev.stack && { languages: prev.stack.languages, fetched_at: prev.stack.fetched_at };
   const stackData = withFreshness(deriveStack(repos, config.settings), cachedStack, now);
   const contributions = withFreshness(deriveContributions(contribRaw), prev.contributions, now);
-  const writingData = config.substack_url ? withFreshness(substackRaw, prev.writing, now) : null;
   const availability = config.availability || null;
 
   // Single source of truth for both the manifest and the per-tool files.

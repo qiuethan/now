@@ -17,7 +17,7 @@ logs = Path.home() / 'Library/Logs/now-activitywatch'
 agents = Path.home() / 'Library/LaunchAgents'
 for directory in (base, logs, agents):
     directory.mkdir(parents=True, exist_ok=True)
-for name in ('activitywatch.mjs', 'export-activitywatch.mjs'):
+for name in ('activitywatch.mjs', 'export-activitywatch.mjs', 'refresh-now.mjs', 'substack.mjs'):
     shutil.copy2(Path(source) / name, base / name)
 label = 'ca.ethanqiu.now.activitywatch-sync'
 plist = agents / (label + '.plist')
@@ -38,6 +38,18 @@ with plist.open('wb') as file:
     plistlib.dump(job, file)
 subprocess.run(['launchctl', 'bootstrap', domain, str(plist)], check=True)
 
+# Check the published snapshot and sync the public RSS feed independently.
+refresh_label = 'ca.ethanqiu.now.page-refresh'
+refresh = agents / (refresh_label + '.plist')
+if refresh.exists():
+    subprocess.run(['launchctl', 'bootout', domain, str(refresh)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+with refresh.open('wb') as file:
+    plistlib.dump({**job, 'Label': refresh_label,
+        'ProgramArguments': [node, str(base / 'refresh-now.mjs'), repo],
+        'StandardOutPath': str(logs / 'refresh.log'),
+        'StandardErrorPath': str(logs / 'refresh-error.log')}, file)
+subprocess.run(['launchctl', 'bootstrap', domain, str(refresh)], check=True)
+
 # Start ActivityWatch at login. A separate job avoids reopening it every sync
 # if the user deliberately quits or pauses collection during a session.
 startup = agents / 'ca.ethanqiu.now.activitywatch-start.plist'
@@ -46,6 +58,6 @@ if startup.exists():
 with startup.open('wb') as file:
     plistlib.dump({'Label': 'ca.ethanqiu.now.activitywatch-start', 'ProgramArguments': ['/usr/bin/open', '-g', '-a', 'ActivityWatch'], 'RunAtLoad': True}, file)
 subprocess.run(['launchctl', 'bootstrap', domain, str(startup)], check=True)
-print('Installed ActivityWatch sync every 15 minutes and start at login.')
+print('Installed ActivityWatch sync and page refresh checks every 15 minutes, and ActivityWatch start at login.')
 print('Sync logs:', logs)
 PY
