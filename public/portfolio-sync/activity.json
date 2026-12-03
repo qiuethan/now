@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-03T13:17:32.739Z",
+  "checkedAt": "2026-12-03T21:44:39.869Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-03T13:17:32.739Z",
-      "lastActivity": "2026-12-03T02:59:06Z",
-      "commitUrl": "https://github.com/UTMIST/Misty/commit/3440e46ce5a0276825bf8f5d389e4666bd61cb3d",
+      "checkedAt": "2026-12-03T21:44:39.869Z",
+      "lastActivity": "2026-12-03T19:08:31Z",
+      "commitUrl": "https://github.com/UTMIST/Misty/commit/fbab4d60dd885e6e92c134875c05ff652c2da7f0",
       "release": null,
       "work": {
         "author": "qiuethan",
@@ -15,9 +15,18 @@
             "number": 494,
             "title": "Fix project board PR triggers and authentication",
             "url": "https://github.com/UTMIST/Misty/pull/494",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-03T19:12:20Z",
+            "mergedAt": "2026-12-03T19:12:18Z"
+          },
+          {
+            "number": 386,
+            "title": "docs: fix setup, testing, and documentation drift",
+            "url": "https://github.com/UTMIST/Misty/pull/386",
             "state": "open",
             "draft": false,
-            "updatedAt": "2026-12-03T05:12:05Z",
+            "updatedAt": "2026-12-03T17:04:50Z",
             "mergedAt": null
           },
           {
@@ -37,15 +46,6 @@
             "draft": false,
             "updatedAt": "2026-12-02T23:54:34Z",
             "mergedAt": "2026-12-02T23:54:19Z"
-          },
-          {
-            "number": 386,
-            "title": "docs: fix setup, testing, and documentation drift",
-            "url": "https://github.com/UTMIST/Misty/pull/386",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-02T21:32:50Z",
-            "mergedAt": null
           },
           {
             "number": 488,
@@ -68,29 +68,29 @@
         ],
         "commits": [
           {
+            "sha": "fbab4d60dd885e6e92c134875c05ff652c2da7f0",
+            "title": "Fix project board PR triggers and authentication (#494)",
+            "url": "https://github.com/UTMIST/Misty/commit/fbab4d60dd885e6e92c134875c05ff652c2da7f0",
+            "date": "2026-12-03T19:08:31Z"
+          },
+          {
+            "sha": "5621c3eca919e81fd9b7c6f2dcd49c700b4cee93",
+            "title": "Restore PR issue advice and size and zone labeling under default Actions policy",
+            "url": "https://github.com/UTMIST/Misty/commit/5621c3eca919e81fd9b7c6f2dcd49c700b4cee93",
+            "date": "2026-12-03T15:02:29Z"
+          },
+          {
             "sha": "3440e46ce5a0276825bf8f5d389e4666bd61cb3d",
             "title": "feat: link Misty members to verified GitHub accounts (#413)",
             "url": "https://github.com/UTMIST/Misty/commit/3440e46ce5a0276825bf8f5d389e4666bd61cb3d",
             "date": "2026-12-03T02:59:06Z"
-          },
-          {
-            "sha": "cd832e2b4ec28164913c2434ea5307775781c4e2",
-            "title": "Repair board lifecycle automation and add operational reports (#344)",
-            "url": "https://github.com/UTMIST/Misty/commit/cd832e2b4ec28164913c2434ea5307775781c4e2",
-            "date": "2026-12-02T23:50:04Z"
-          },
-          {
-            "sha": "b717149af0fa94f6e3f907dd0fe6319332fa61d6",
-            "title": "Restore Ready when the last dependency reference is removed",
-            "url": "https://github.com/UTMIST/Misty/commit/b717149af0fa94f6e3f907dd0fe6319332fa61d6",
-            "date": "2026-12-02T23:39:09Z"
           }
         ]
       }
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-03T13:17:32.739Z",
+      "checkedAt": "2026-12-03T21:44:39.869Z",
       "lastActivity": "2026-12-01T00:32:02Z",
       "commitUrl": "https://github.com/UTMIST/UTMIST/commit/c7fe8cab6dab90e12b94e7cab63cfdfc605b8332",
       "release": null,
@@ -98,21 +98,12 @@
         "author": "qiuethan",
         "pullRequests": [
           {
-            "number": 518,
-            "title": "feat: connect homepage to Payload CMS",
-            "url": "https://github.com/UTMIST/UTMIST/pull/518",
-            "state": "closed",
-            "draft": false,
-            "updatedAt": "2026-12-01T00:32:03Z",
-            "mergedAt": null
-          },
-          {
             "number": 510,
             "title": "feat: build Academics redesign with local CMS editing",
             "url": "https://github.com/UTMIST/UTMIST/pull/510",
             "state": "open",
             "draft": true,
-            "updatedAt": "2026-11-14T11:57:03Z",
+            "updatedAt": "2026-12-03T15:18:46Z",
             "mergedAt": null
           },
           {
@@ -121,7 +112,16 @@
             "url": "https://github.com/UTMIST/UTMIST/pull/503",
             "state": "open",
             "draft": false,
-            "updatedAt": "2026-11-14T11:53:27Z",
+            "updatedAt": "2026-12-03T15:18:39Z",
+            "mergedAt": null
+          },
+          {
+            "number": 518,
+            "title": "feat: connect homepage to Payload CMS",
+            "url": "https://github.com/UTMIST/UTMIST/pull/518",
+            "state": "closed",
+            "draft": false,
+            "updatedAt": "2026-12-01T00:32:03Z",
             "mergedAt": null
           },
           {
@@ -176,7 +176,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-03T13:17:32.739Z",
+      "checkedAt": "2026-12-03T21:44:39.869Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
