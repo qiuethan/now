@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-03T16:37:18.378Z",
+  "updated": "2026-12-03T17:37:05.022Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-03T16:37:18.378Z",
+    "generated_at": "2026-12-03T17:37:05.022Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 81,
@@ -102,7 +102,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-03T16:37:18.378Z",
+      "fetched_at": "2026-12-03T17:37:05.022Z",
       "stale": false
     },
     "coding": {
@@ -112,11 +112,11 @@
       "window": "last_7_days",
       "window_start": "2026-11-27",
       "window_end": "2026-12-03",
-      "total_seconds": 30701,
+      "total_seconds": 30717,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 27242
+          "seconds": 27258
         },
         {
           "name": "VS Code",
@@ -156,14 +156,14 @@
         },
         {
           "date": "2026-12-03",
-          "orca_seconds": 5373,
+          "orca_seconds": 5389,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-03T16:34:42.214Z",
+      "fetched_at": "2026-12-03T17:32:52.523Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu contributed to UTMIST/Rain with 39 GitHub commits and to UTMIST/Misty with 27, and also made commits in qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, including UTMIST/Rain#1 through #18 and UTMIST/Misty#475, #487, #488, and #494. He reviewed pull requests in UTMIST/Misty, UTMIST/UTMIST, and qiuethan/repository-quality, and opened issues in UTMIST/Misty#483 through #489.",
+    "summary": "This week, Ethan Qiu contributed to UTMIST/Rain with 39 GitHub commits and to UTMIST/Misty with 27, and also made 10 commits to qiuethan/repository-quality and 3 to qiuethan/now. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
     "summary_stale": false
   }
 }
