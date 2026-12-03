@@ -1,24 +1,42 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-02T21:57:17.753Z",
+  "checkedAt": "2026-12-03T13:17:32.739Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-02T21:57:17.753Z",
-      "lastActivity": "2026-12-02T21:28:37Z",
-      "commitUrl": "https://github.com/UTMIST/Misty/commit/a31b182cf85730791e7b342615f8db21cb3c43b6",
+      "checkedAt": "2026-12-03T13:17:32.739Z",
+      "lastActivity": "2026-12-03T02:59:06Z",
+      "commitUrl": "https://github.com/UTMIST/Misty/commit/3440e46ce5a0276825bf8f5d389e4666bd61cb3d",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
           {
+            "number": 494,
+            "title": "Fix project board PR triggers and authentication",
+            "url": "https://github.com/UTMIST/Misty/pull/494",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-03T05:12:05Z",
+            "mergedAt": null
+          },
+          {
             "number": 403,
             "title": "Preserve individual document access when Google rejects a teammate",
             "url": "https://github.com/UTMIST/Misty/pull/403",
-            "state": "open",
+            "state": "merged",
             "draft": false,
-            "updatedAt": "2026-12-02T21:32:50Z",
-            "mergedAt": null
+            "updatedAt": "2026-12-03T02:59:12Z",
+            "mergedAt": "2026-12-03T02:54:29Z"
+          },
+          {
+            "number": 344,
+            "title": "Repair board lifecycle automation and add operational reports",
+            "url": "https://github.com/UTMIST/Misty/pull/344",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-02T23:54:34Z",
+            "mergedAt": "2026-12-02T23:54:19Z"
           },
           {
             "number": 386,
@@ -27,15 +45,6 @@
             "state": "open",
             "draft": false,
             "updatedAt": "2026-12-02T21:32:50Z",
-            "mergedAt": null
-          },
-          {
-            "number": 344,
-            "title": "Repair board lifecycle automation and add operational reports",
-            "url": "https://github.com/UTMIST/Misty/pull/344",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-02T21:21:18Z",
             "mergedAt": null
           },
           {
@@ -55,42 +64,33 @@
             "draft": false,
             "updatedAt": "2026-12-02T21:11:02Z",
             "mergedAt": null
-          },
-          {
-            "number": 400,
-            "title": "Fix team Drive sharing when Google refuses a secondary U of T mailbox",
-            "url": "https://github.com/UTMIST/Misty/pull/400",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-11-28T22:31:26Z",
-            "mergedAt": "2026-11-28T22:31:24Z"
           }
         ],
         "commits": [
           {
-            "sha": "a31b182cf85730791e7b342615f8db21cb3c43b6",
-            "title": "Trace recording failures, recovery and Discord delivery (#425) (#472)",
-            "url": "https://github.com/UTMIST/Misty/commit/a31b182cf85730791e7b342615f8db21cb3c43b6",
-            "date": "2026-12-02T21:28:37Z"
+            "sha": "3440e46ce5a0276825bf8f5d389e4666bd61cb3d",
+            "title": "feat: link Misty members to verified GitHub accounts (#413)",
+            "url": "https://github.com/UTMIST/Misty/commit/3440e46ce5a0276825bf8f5d389e4666bd61cb3d",
+            "date": "2026-12-03T02:59:06Z"
           },
           {
-            "sha": "6aaad18bf4604dc72094ed553b990aa8bdce482d",
-            "title": "Sync the staging merge of workflow health",
-            "url": "https://github.com/UTMIST/Misty/commit/6aaad18bf4604dc72094ed553b990aa8bdce482d",
-            "date": "2026-12-02T21:24:16Z"
+            "sha": "cd832e2b4ec28164913c2434ea5307775781c4e2",
+            "title": "Repair board lifecycle automation and add operational reports (#344)",
+            "url": "https://github.com/UTMIST/Misty/commit/cd832e2b4ec28164913c2434ea5307775781c4e2",
+            "date": "2026-12-02T23:50:04Z"
           },
           {
-            "sha": "76af9cbc152aad7f0e71e87009da61b7ab8953ce",
-            "title": "Use a complete catalog receipt in the stalled socket retry test",
-            "url": "https://github.com/UTMIST/Misty/commit/76af9cbc152aad7f0e71e87009da61b7ab8953ce",
-            "date": "2026-12-02T21:20:11Z"
+            "sha": "b717149af0fa94f6e3f907dd0fe6319332fa61d6",
+            "title": "Restore Ready when the last dependency reference is removed",
+            "url": "https://github.com/UTMIST/Misty/commit/b717149af0fa94f6e3f907dd0fe6319332fa61d6",
+            "date": "2026-12-02T23:39:09Z"
           }
         ]
       }
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-02T21:57:17.753Z",
+      "checkedAt": "2026-12-03T13:17:32.739Z",
       "lastActivity": "2026-12-01T00:32:02Z",
       "commitUrl": "https://github.com/UTMIST/UTMIST/commit/c7fe8cab6dab90e12b94e7cab63cfdfc605b8332",
       "release": null,
@@ -176,7 +176,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-02T21:57:17.753Z",
+      "checkedAt": "2026-12-03T13:17:32.739Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
