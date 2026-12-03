@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-03T14:36:53.695Z",
+  "last_updated": "2026-12-03T15:37:10.538Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -19,6 +19,22 @@
   "projects": [
     {
       "private": false,
+      "name": "UTMIST",
+      "full_name": "UTMIST/UTMIST",
+      "description": "UTMIST Website",
+      "language": "TypeScript",
+      "url": "https://github.com/UTMIST/UTMIST",
+      "homepage": "https://www.utmist.ca",
+      "stars": 4,
+      "topics": [
+        "website"
+      ],
+      "pushed_at": "2026-12-03T03:07:56Z",
+      "last_activity_at": "2026-12-03T15:18:46Z",
+      "recently_active": true
+    },
+    {
+      "private": false,
       "name": "Misty",
       "full_name": "UTMIST/Misty",
       "description": "UTMIST AI Internal Operations Platform",
@@ -27,8 +43,8 @@
       "homepage": "",
       "stars": 3,
       "topics": [],
-      "pushed_at": "2026-12-03T13:40:32Z",
-      "last_activity_at": "2026-12-03T08:00:00Z",
+      "pushed_at": "2026-12-03T15:02:30Z",
+      "last_activity_at": "2026-12-03T15:11:35Z",
       "recently_active": true
     },
     {
@@ -77,24 +93,8 @@
       "homepage": "https://now-six-chi.vercel.app",
       "stars": 1,
       "topics": [],
-      "pushed_at": "2026-12-03T13:18:04Z",
+      "pushed_at": "2026-12-03T14:37:22Z",
       "last_activity_at": "2026-12-02T04:40:27Z",
-      "recently_active": true
-    },
-    {
-      "private": false,
-      "name": "UTMIST",
-      "full_name": "UTMIST/UTMIST",
-      "description": "UTMIST Website",
-      "language": "TypeScript",
-      "url": "https://github.com/UTMIST/UTMIST",
-      "homepage": "https://www.utmist.ca",
-      "stars": 4,
-      "topics": [
-        "website"
-      ],
-      "pushed_at": "2026-12-03T03:07:56Z",
-      "last_activity_at": "2026-12-01T08:00:00Z",
       "recently_active": true
     }
   ],
@@ -125,35 +125,35 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-03T14:36:53.695Z",
+    "fetched_at": "2026-12-03T15:37:10.538Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2122,
-    "last_7_days": 123,
-    "last_30_days": 256,
+    "total_past_year": 2125,
+    "last_7_days": 126,
+    "last_30_days": 259,
     "current_streak": 11,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-03T14:36:53.695Z",
+    "fetched_at": "2026-12-03T15:37:10.538Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu contributed to UTMIST/Rain and UTMIST/Misty, with 39 and 27 GitHub contribution counts respectively, and also made contributions to qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
+  "summary": "This week Ethan Qiu contributed to UTMIST/Rain and UTMIST/Misty, with 39 and 27 GitHub contributions respectively, and also made contributions to qiuethan/repository-quality and qiuethan/now. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/repository-quality, and qiuethan/now. He also reviewed pull requests in UTMIST/Misty, UTMIST/UTMIST, and qiuethan/repository-quality, and opened issues in UTMIST/Misty.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-03T14:36:53.695Z",
+    "generated_at": "2026-12-03T15:37:10.538Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 81,
-      "totalPushes": 9,
+      "totalPushes": 10,
       "repos": [
         {
           "name": "UTMIST/Rain",
           "commits": 39,
-          "pushes": 4
+          "pushes": 5
         },
         {
           "name": "UTMIST/Misty",
@@ -220,6 +220,8 @@
         "UTMIST/Misty#476",
         "UTMIST/Misty#478",
         "UTMIST/Misty#481",
+        "UTMIST/Misty#495",
+        "UTMIST/UTMIST#442",
         "qiuethan/repository-quality#10",
         "qiuethan/repository-quality#11",
         "qiuethan/repository-quality#5",
@@ -237,7 +239,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-03T14:36:53.695Z",
+      "fetched_at": "2026-12-03T15:37:10.538Z",
       "stale": false
     },
     "coding": {
@@ -247,11 +249,11 @@
       "window": "last_7_days",
       "window_start": "2026-11-27",
       "window_end": "2026-12-03",
-      "total_seconds": 29531,
+      "total_seconds": 30356,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 26072
+          "seconds": 26897
         },
         {
           "name": "VS Code",
@@ -291,14 +293,14 @@
         },
         {
           "date": "2026-12-03",
-          "orca_seconds": 4203,
+          "orca_seconds": 5028,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-03T14:21:13.116Z",
+      "fetched_at": "2026-12-03T15:34:34.880Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu contributed to UTMIST/Rain and UTMIST/Misty, with 39 and 27 GitHub contribution counts respectively, and also made contributions to qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
+    "summary": "This week Ethan Qiu contributed to UTMIST/Rain and UTMIST/Misty, with 39 and 27 GitHub contributions respectively, and also made contributions to qiuethan/repository-quality and qiuethan/now. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/repository-quality, and qiuethan/now. He also reviewed pull requests in UTMIST/Misty, UTMIST/UTMIST, and qiuethan/repository-quality, and opened issues in UTMIST/Misty.",
     "summary_stale": false
   },
   "writing": [
