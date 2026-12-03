@@ -4,24 +4,24 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-03T03:39:27.069Z",
+  "updated": "2026-12-03T10:16:10.050Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-03T03:39:27.069Z",
+    "generated_at": "2026-12-03T10:16:10.050Z",
     "github": {
       "source": "github_contributions_and_public_events",
-      "totalCommits": 74,
-      "totalPushes": 6,
+      "totalCommits": 81,
+      "totalPushes": 9,
       "repos": [
         {
           "name": "UTMIST/Rain",
-          "commits": 32,
-          "pushes": 3
+          "commits": 39,
+          "pushes": 4
         },
         {
           "name": "UTMIST/Misty",
           "commits": 27,
-          "pushes": 2
+          "pushes": 4
         },
         {
           "name": "qiuethan/repository-quality",
@@ -42,6 +42,11 @@
           "name": "UTMIST/UTMIST",
           "commits": 1,
           "pushes": 0
+        },
+        {
+          "name": "Jeff15321/mathify-brief",
+          "commits": 0,
+          "pushes": 0
         }
       ],
       "prsOpened": [
@@ -54,6 +59,9 @@
         "UTMIST/Rain#13",
         "UTMIST/Rain#14",
         "UTMIST/Rain#15",
+        "UTMIST/Rain#16",
+        "UTMIST/Rain#17",
+        "UTMIST/Rain#18",
         "UTMIST/Rain#2",
         "UTMIST/Rain#3",
         "qiuethan/now#4",
@@ -92,7 +100,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-03T03:39:27.069Z",
+      "fetched_at": "2026-12-03T10:16:10.050Z",
       "stale": false
     },
     "coding": {
@@ -102,11 +110,11 @@
       "window": "last_7_days",
       "window_start": "2026-11-27",
       "window_end": "2026-12-03",
-      "total_seconds": 28060,
+      "total_seconds": 29531,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 24601
+          "seconds": 26072
         },
         {
           "name": "VS Code",
@@ -146,14 +154,14 @@
         },
         {
           "date": "2026-12-03",
-          "orca_seconds": 2732,
+          "orca_seconds": 4203,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-03T03:37:08.942Z",
+      "fetched_at": "2026-12-03T09:15:19.566Z",
       "stale": false
     },
-    "summary": "This week Ethan Qiu made 74 GitHub contribution counts across public repositories, with most activity in UTMIST/Rain, UTMIST/Misty, and qiuethan/repository-quality. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
+    "summary": "This week, Ethan Qiu made contributions across UTMIST/Rain and UTMIST/Misty, with 39 and 27 GitHub commits respectively, and also contributed to qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, including UTMIST/Misty#475, #487, #488, and #494, and UTMIST/Rain#1 through #18. He also reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality.",
     "summary_stale": false
   }
 }
