@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-03T02:39:22.052Z",
+  "last_updated": "2026-12-03T03:39:27.069Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -27,8 +27,8 @@
       "homepage": "https://compute-git-main-utmist-infrastructure.vercel.app",
       "stars": 0,
       "topics": [],
-      "pushed_at": "2026-12-03T02:27:51Z",
-      "last_activity_at": "2026-12-03T02:27:51Z",
+      "pushed_at": "2026-12-03T03:08:59Z",
+      "last_activity_at": "2026-12-03T03:08:59Z",
       "recently_active": true
     },
     {
@@ -41,8 +41,8 @@
       "homepage": "",
       "stars": 3,
       "topics": [],
-      "pushed_at": "2026-12-03T02:33:58Z",
-      "last_activity_at": "2026-12-03T02:26:22Z",
+      "pushed_at": "2026-12-03T03:03:42Z",
+      "last_activity_at": "2026-12-03T03:03:44Z",
       "recently_active": true
     },
     {
@@ -63,7 +63,7 @@
       "homepage": "https://now-six-chi.vercel.app",
       "stars": 1,
       "topics": [],
-      "pushed_at": "2026-12-03T01:39:27Z",
+      "pushed_at": "2026-12-03T02:39:48Z",
       "last_activity_at": "2026-12-02T04:40:27Z",
       "recently_active": true
     },
@@ -79,7 +79,7 @@
       "topics": [
         "website"
       ],
-      "pushed_at": "2026-12-02T04:23:59Z",
+      "pushed_at": "2026-12-03T03:07:56Z",
       "last_activity_at": "2026-12-01T08:00:00Z",
       "recently_active": true
     },
@@ -125,39 +125,39 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-03T02:39:22.052Z",
+    "fetched_at": "2026-12-03T03:39:27.069Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2095,
-    "last_7_days": 97,
-    "last_30_days": 229,
+    "total_past_year": 2112,
+    "last_7_days": 113,
+    "last_30_days": 246,
     "current_streak": 11,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-03T02:39:22.052Z",
+    "fetched_at": "2026-12-03T03:39:27.069Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu contributed 61 GitHub commits across UTMIST/Rain, UTMIST/Misty, qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST, with the most activity in UTMIST/Rain and UTMIST/Misty. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, including UTMIST/Misty#475, #487, #488, and #494. He also reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality, and opened issues in UTMIST/Misty.",
+  "summary": "This week Ethan Qiu made 74 GitHub contribution counts across public repositories, with most activity in UTMIST/Rain, UTMIST/Misty, and qiuethan/repository-quality. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-03T02:39:22.052Z",
+    "generated_at": "2026-12-03T03:39:27.069Z",
     "github": {
       "source": "github_contributions_and_public_events",
-      "totalCommits": 61,
-      "totalPushes": 5,
+      "totalCommits": 74,
+      "totalPushes": 6,
       "repos": [
         {
           "name": "UTMIST/Rain",
-          "commits": 26,
+          "commits": 32,
           "pushes": 3
         },
         {
           "name": "UTMIST/Misty",
-          "commits": 20,
+          "commits": 27,
           "pushes": 2
         },
         {
@@ -168,7 +168,7 @@
         {
           "name": "qiuethan/now",
           "commits": 3,
-          "pushes": 0
+          "pushes": 1
         },
         {
           "name": "qiuethan/Portfolio",
@@ -188,6 +188,9 @@
         "UTMIST/Misty#494",
         "UTMIST/Rain#1",
         "UTMIST/Rain#12",
+        "UTMIST/Rain#13",
+        "UTMIST/Rain#14",
+        "UTMIST/Rain#15",
         "UTMIST/Rain#2",
         "UTMIST/Rain#3",
         "qiuethan/now#4",
@@ -226,7 +229,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-03T02:39:22.052Z",
+      "fetched_at": "2026-12-03T03:39:27.069Z",
       "stale": false
     },
     "coding": {
@@ -236,11 +239,11 @@
       "window": "last_7_days",
       "window_start": "2026-11-27",
       "window_end": "2026-12-03",
-      "total_seconds": 27216,
+      "total_seconds": 28060,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 23757
+          "seconds": 24601
         },
         {
           "name": "VS Code",
@@ -280,14 +283,14 @@
         },
         {
           "date": "2026-12-03",
-          "orca_seconds": 1888,
+          "orca_seconds": 2732,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-03T02:37:02.116Z",
+      "fetched_at": "2026-12-03T03:37:08.942Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu contributed 61 GitHub commits across UTMIST/Rain, UTMIST/Misty, qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST, with the most activity in UTMIST/Rain and UTMIST/Misty. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, including UTMIST/Misty#475, #487, #488, and #494. He also reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality, and opened issues in UTMIST/Misty.",
+    "summary": "This week Ethan Qiu made 74 GitHub contribution counts across public repositories, with most activity in UTMIST/Rain, UTMIST/Misty, and qiuethan/repository-quality. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
     "summary_stale": false
   },
   "writing": [
