@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-03T18:10:26.606Z",
+  "last_updated": "2026-12-03T19:15:48.665Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -17,6 +17,20 @@
   },
   "availability": "Always open to interesting opportunities and conversations.",
   "projects": [
+    {
+      "private": false,
+      "name": "Misty",
+      "full_name": "UTMIST/Misty",
+      "description": "UTMIST AI Internal Operations Platform",
+      "language": "Python",
+      "url": "https://github.com/UTMIST/Misty",
+      "homepage": "",
+      "stars": 3,
+      "topics": [],
+      "pushed_at": "2026-12-03T19:12:20Z",
+      "last_activity_at": "2026-12-03T19:12:18Z",
+      "recently_active": true
+    },
     {
       "private": false,
       "name": "UTMIST",
@@ -35,20 +49,6 @@
     },
     {
       "private": false,
-      "name": "Misty",
-      "full_name": "UTMIST/Misty",
-      "description": "UTMIST AI Internal Operations Platform",
-      "language": "Python",
-      "url": "https://github.com/UTMIST/Misty",
-      "homepage": "",
-      "stars": 3,
-      "topics": [],
-      "pushed_at": "2026-12-03T15:02:30Z",
-      "last_activity_at": "2026-12-03T15:11:35Z",
-      "recently_active": true
-    },
-    {
-      "private": false,
       "name": "Rain",
       "full_name": "UTMIST/Rain",
       "description": "",
@@ -57,7 +57,7 @@
       "homepage": "https://compute-git-main-utmist-infrastructure.vercel.app",
       "stars": 0,
       "topics": [],
-      "pushed_at": "2026-12-03T03:58:08Z",
+      "pushed_at": "2026-12-03T19:16:04Z",
       "last_activity_at": "2026-12-03T03:58:08Z",
       "recently_active": true
     },
@@ -93,7 +93,7 @@
       "homepage": "https://now-six-chi.vercel.app",
       "stars": 1,
       "topics": [],
-      "pushed_at": "2026-12-03T17:37:32Z",
+      "pushed_at": "2026-12-03T18:10:54Z",
       "last_activity_at": "2026-12-02T04:40:27Z",
       "recently_active": true
     }
@@ -125,30 +125,30 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-03T18:10:26.606Z",
+    "fetched_at": "2026-12-03T19:15:48.665Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2125,
-    "last_7_days": 126,
-    "last_30_days": 259,
+    "total_past_year": 2129,
+    "last_7_days": 130,
+    "last_30_days": 263,
     "current_streak": 11,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-03T18:10:26.606Z",
+    "fetched_at": "2026-12-03T19:15:48.665Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu had GitHub activity in UTMIST/Rain, UTMIST/Misty, qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST, with the most contribution counts in UTMIST/Rain and UTMIST/Misty. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
+  "summary": "This week, Ethan Qiu made 85 GitHub contribution-count commits across UTMIST/Rain, UTMIST/Misty, qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-03T18:10:26.606Z",
+    "generated_at": "2026-12-03T19:15:48.665Z",
     "github": {
       "source": "github_contributions_and_public_events",
-      "totalCommits": 81,
-      "totalPushes": 10,
+      "totalCommits": 85,
+      "totalPushes": 11,
       "repos": [
         {
           "name": "UTMIST/Rain",
@@ -157,8 +157,8 @@
         },
         {
           "name": "UTMIST/Misty",
-          "commits": 27,
-          "pushes": 4
+          "commits": 31,
+          "pushes": 5
         },
         {
           "name": "qiuethan/repository-quality",
@@ -239,7 +239,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-03T18:10:26.606Z",
+      "fetched_at": "2026-12-03T19:15:48.665Z",
       "stale": false
     },
     "coding": {
@@ -249,15 +249,15 @@
       "window": "last_7_days",
       "window_start": "2026-11-27",
       "window_end": "2026-12-03",
-      "total_seconds": 30717,
+      "total_seconds": 30999,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 27258
+          "seconds": 27535
         },
         {
           "name": "VS Code",
-          "seconds": 3459
+          "seconds": 3464
         }
       ],
       "days": [
@@ -293,14 +293,14 @@
         },
         {
           "date": "2026-12-03",
-          "orca_seconds": 5389,
-          "vscode_seconds": 0
+          "orca_seconds": 5666,
+          "vscode_seconds": 5
         }
       ],
-      "fetched_at": "2026-12-03T17:57:51.407Z",
+      "fetched_at": "2026-12-03T19:12:59.875Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu had GitHub activity in UTMIST/Rain, UTMIST/Misty, qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST, with the most contribution counts in UTMIST/Rain and UTMIST/Misty. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
+    "summary": "This week, Ethan Qiu made 85 GitHub contribution-count commits across UTMIST/Rain, UTMIST/Misty, qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
     "summary_stale": false
   },
   "writing": [

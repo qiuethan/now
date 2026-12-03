@@ -4,9 +4,23 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-03T18:10:26.606Z",
+  "updated": "2026-12-03T19:15:48.665Z",
   "data": {
     "projects": [
+      {
+        "private": false,
+        "name": "Misty",
+        "full_name": "UTMIST/Misty",
+        "description": "UTMIST AI Internal Operations Platform",
+        "language": "Python",
+        "url": "https://github.com/UTMIST/Misty",
+        "homepage": "",
+        "stars": 3,
+        "topics": [],
+        "pushed_at": "2026-12-03T19:12:20Z",
+        "last_activity_at": "2026-12-03T19:12:18Z",
+        "recently_active": true
+      },
       {
         "private": false,
         "name": "UTMIST",
@@ -25,20 +39,6 @@
       },
       {
         "private": false,
-        "name": "Misty",
-        "full_name": "UTMIST/Misty",
-        "description": "UTMIST AI Internal Operations Platform",
-        "language": "Python",
-        "url": "https://github.com/UTMIST/Misty",
-        "homepage": "",
-        "stars": 3,
-        "topics": [],
-        "pushed_at": "2026-12-03T15:02:30Z",
-        "last_activity_at": "2026-12-03T15:11:35Z",
-        "recently_active": true
-      },
-      {
-        "private": false,
         "name": "Rain",
         "full_name": "UTMIST/Rain",
         "description": "",
@@ -47,7 +47,7 @@
         "homepage": "https://compute-git-main-utmist-infrastructure.vercel.app",
         "stars": 0,
         "topics": [],
-        "pushed_at": "2026-12-03T03:58:08Z",
+        "pushed_at": "2026-12-03T19:16:04Z",
         "last_activity_at": "2026-12-03T03:58:08Z",
         "recently_active": true
       },
@@ -83,12 +83,12 @@
         "homepage": "https://now-six-chi.vercel.app",
         "stars": 1,
         "topics": [],
-        "pushed_at": "2026-12-03T17:37:32Z",
+        "pushed_at": "2026-12-03T18:10:54Z",
         "last_activity_at": "2026-12-02T04:40:27Z",
         "recently_active": true
       }
     ],
-    "fetched_at": "2026-12-03T18:10:26.606Z",
+    "fetched_at": "2026-12-03T19:15:48.665Z",
     "stale": false
   }
 }
