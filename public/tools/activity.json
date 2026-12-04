@@ -4,24 +4,24 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-04T09:41:28.888Z",
+  "updated": "2026-12-04T14:58:37.646Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-04T09:41:28.888Z",
+    "generated_at": "2026-12-04T14:58:37.646Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 88,
-      "totalPushes": 20,
+      "totalPushes": 27,
       "repos": [
         {
           "name": "UTMIST/Rain",
           "commits": 45,
-          "pushes": 11
+          "pushes": 14
         },
         {
           "name": "UTMIST/Misty",
           "commits": 28,
-          "pushes": 8
+          "pushes": 12
         },
         {
           "name": "qiuethan/repository-quality",
@@ -105,7 +105,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-04T09:41:28.888Z",
+      "fetched_at": "2026-12-04T14:58:37.646Z",
       "stale": false
     },
     "coding": {
@@ -163,10 +163,10 @@
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-04T05:48:47.583Z",
-      "stale": true
+      "fetched_at": "2026-12-04T14:24:59.300Z",
+      "stale": false
     },
-    "summary": "This week, Ethan Qiu contributed 45 GitHub commits to UTMIST/Rain, 28 to UTMIST/Misty, 10 to qiuethan/repository-quality, and 3 to qiuethan/now, along with 1 commit each to qiuethan/Portfolio and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened five issues in UTMIST/Misty.",
+    "summary": "This week, Ethan Qiu committed 45 times to UTMIST/Rain and 28 times to UTMIST/Misty, with additional activity in qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened five issues in UTMIST/Misty.",
     "summary_stale": false
   }
 }
