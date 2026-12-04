@@ -1,16 +1,34 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-04T11:13:03.863Z",
+  "checkedAt": "2026-12-04T19:41:35.516Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-04T11:13:03.863Z",
-      "lastActivity": "2026-12-03T19:08:31Z",
-      "commitUrl": "https://github.com/UTMIST/Misty/commit/fbab4d60dd885e6e92c134875c05ff652c2da7f0",
+      "checkedAt": "2026-12-04T19:41:35.516Z",
+      "lastActivity": "2026-12-04T16:15:36Z",
+      "commitUrl": "https://github.com/UTMIST/Misty/commit/3c67f9dfb38bfa520e28aeac60b92d9055e2d4b5",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 386,
+            "title": "docs: fix setup, testing, and documentation drift",
+            "url": "https://github.com/UTMIST/Misty/pull/386",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-04T16:23:45Z",
+            "mergedAt": "2026-12-04T16:19:46Z"
+          },
+          {
+            "number": 403,
+            "title": "Preserve individual document access when Google rejects a teammate",
+            "url": "https://github.com/UTMIST/Misty/pull/403",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-04T16:23:43Z",
+            "mergedAt": "2026-12-03T02:54:29Z"
+          },
           {
             "number": 494,
             "title": "Fix project board PR triggers and authentication",
@@ -19,24 +37,6 @@
             "draft": false,
             "updatedAt": "2026-12-03T19:12:20Z",
             "mergedAt": "2026-12-03T19:12:18Z"
-          },
-          {
-            "number": 386,
-            "title": "docs: fix setup, testing, and documentation drift",
-            "url": "https://github.com/UTMIST/Misty/pull/386",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-03T17:04:50Z",
-            "mergedAt": null
-          },
-          {
-            "number": 403,
-            "title": "Preserve individual document access when Google rejects a teammate",
-            "url": "https://github.com/UTMIST/Misty/pull/403",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-12-03T02:59:12Z",
-            "mergedAt": "2026-12-03T02:54:29Z"
           },
           {
             "number": 344,
@@ -68,6 +68,12 @@
         ],
         "commits": [
           {
+            "sha": "3c67f9dfb38bfa520e28aeac60b92d9055e2d4b5",
+            "title": "docs: fix setup, testing, and documentation drift (#386)",
+            "url": "https://github.com/UTMIST/Misty/commit/3c67f9dfb38bfa520e28aeac60b92d9055e2d4b5",
+            "date": "2026-12-04T16:15:36Z"
+          },
+          {
             "sha": "fbab4d60dd885e6e92c134875c05ff652c2da7f0",
             "title": "Fix project board PR triggers and authentication (#494)",
             "url": "https://github.com/UTMIST/Misty/commit/fbab4d60dd885e6e92c134875c05ff652c2da7f0",
@@ -78,19 +84,13 @@
             "title": "Restore PR issue advice and size and zone labeling under default Actions policy",
             "url": "https://github.com/UTMIST/Misty/commit/5621c3eca919e81fd9b7c6f2dcd49c700b4cee93",
             "date": "2026-12-03T15:02:29Z"
-          },
-          {
-            "sha": "3440e46ce5a0276825bf8f5d389e4666bd61cb3d",
-            "title": "feat: link Misty members to verified GitHub accounts (#413)",
-            "url": "https://github.com/UTMIST/Misty/commit/3440e46ce5a0276825bf8f5d389e4666bd61cb3d",
-            "date": "2026-12-03T02:59:06Z"
           }
         ]
       }
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-04T11:13:03.863Z",
+      "checkedAt": "2026-12-04T19:41:35.516Z",
       "lastActivity": "2026-12-01T00:32:02Z",
       "commitUrl": "https://github.com/UTMIST/UTMIST/commit/c7fe8cab6dab90e12b94e7cab63cfdfc605b8332",
       "release": null,
@@ -176,7 +176,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-04T11:13:03.863Z",
+      "checkedAt": "2026-12-04T19:41:35.516Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
