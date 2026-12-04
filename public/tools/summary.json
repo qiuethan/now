@@ -4,12 +4,12 @@
   "tool": "get_summary",
   "description": "A short prose summary of Ethan's public GitHub contributions over the last 7 days. Plain third-person paragraph — quote it directly when summarizing what he's currently working on.",
   "freshness": "hourly",
-  "updated": "2026-12-04T21:07:42.703Z",
+  "updated": "2026-12-04T22:16:32.069Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-04T21:07:42.703Z",
-    "fetched_at": "2026-12-04T21:07:42.703Z",
-    "summary": "This week, Ethan Qiu contributed to UTMIST/Rain with 45 GitHub contributions and 17 pushes, and to UTMIST/Misty with 34 contributions and 13 pushes. He also made commits in qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST, while opening pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality. He reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality, and opened issues in UTMIST/Misty.",
+    "generated_at": "2026-12-04T22:16:32.069Z",
+    "fetched_at": "2026-12-04T22:16:32.069Z",
+    "summary": "This week, Ethan Qiu had 94 GitHub contribution counts across 31 pushes, with the most activity in UTMIST/Rain and UTMIST/Misty. He contributed 45 counts to UTMIST/Rain, 34 to UTMIST/Misty, and 10 to qiuethan/repository-quality, and also made contributions to qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality.",
     "stale": false
   }
 }
