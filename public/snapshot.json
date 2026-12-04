@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-04T19:05:09.794Z",
+  "last_updated": "2026-12-04T20:07:32.026Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -93,7 +93,7 @@
       "homepage": "https://now-six-chi.vercel.app",
       "stars": 1,
       "topics": [],
-      "pushed_at": "2026-12-04T18:07:48Z",
+      "pushed_at": "2026-12-04T19:51:42Z",
       "last_activity_at": "2026-12-02T04:40:27Z",
       "recently_active": true
     }
@@ -125,7 +125,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-04T19:05:09.794Z",
+    "fetched_at": "2026-12-04T20:07:32.026Z",
     "stale": false
   },
   "contributions": {
@@ -138,22 +138,22 @@
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-04T19:05:09.794Z",
+    "fetched_at": "2026-12-04T20:07:32.026Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu contributed to UTMIST/Rain and UTMIST/Misty, with 45 and 34 GitHub contribution counts respectively, and also made contributions to qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, including UTMIST/Misty#475, #487, #488, and #494, and UTMIST/Rain#1 through #22 as listed. He reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality, including UTMIST/Misty#386, #412, #413, and #470 through #495, along with UTMIST/Rain#21 and UTMIST/UTMIST#442.",
+  "summary": "This week, Ethan Qiu recorded 94 GitHub contributions and 30 pushes across public repositories. Most activity was in UTMIST/Rain and UTMIST/Misty, with 45 contributions to Rain and 34 to Misty, and he opened pull requests in both repos including UTMIST/Rain#1 through #22 and UTMIST/Misty#475, #487, #488, and #494. He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain#21, UTMIST/UTMIST#442, and several pull requests in qiuethan/repository-quality.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-04T19:05:09.794Z",
+    "generated_at": "2026-12-04T20:07:32.026Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 94,
-      "totalPushes": 29,
+      "totalPushes": 30,
       "repos": [
         {
           "name": "UTMIST/Rain",
           "commits": 45,
-          "pushes": 15
+          "pushes": 16
         },
         {
           "name": "UTMIST/Misty",
@@ -242,7 +242,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-04T19:05:09.794Z",
+      "fetched_at": "2026-12-04T20:07:32.026Z",
       "stale": false
     },
     "coding": {
@@ -300,10 +300,10 @@
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-04T19:03:38.409Z",
+      "fetched_at": "2026-12-04T20:03:45.166Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu contributed to UTMIST/Rain and UTMIST/Misty, with 45 and 34 GitHub contribution counts respectively, and also made contributions to qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, including UTMIST/Misty#475, #487, #488, and #494, and UTMIST/Rain#1 through #22 as listed. He reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality, including UTMIST/Misty#386, #412, #413, and #470 through #495, along with UTMIST/Rain#21 and UTMIST/UTMIST#442.",
+    "summary": "This week, Ethan Qiu recorded 94 GitHub contributions and 30 pushes across public repositories. Most activity was in UTMIST/Rain and UTMIST/Misty, with 45 contributions to Rain and 34 to Misty, and he opened pull requests in both repos including UTMIST/Rain#1 through #22 and UTMIST/Misty#475, #487, #488, and #494. He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain#21, UTMIST/UTMIST#442, and several pull requests in qiuethan/repository-quality.",
     "summary_stale": false
   },
   "writing": [
