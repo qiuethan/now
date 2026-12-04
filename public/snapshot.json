@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-04T17:07:06.185Z",
+  "last_updated": "2026-12-04T18:07:20.775Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -27,7 +27,7 @@
       "homepage": "",
       "stars": 3,
       "topics": [],
-      "pushed_at": "2026-12-04T16:32:04Z",
+      "pushed_at": "2026-12-04T17:25:53Z",
       "last_activity_at": "2026-12-04T16:20:23Z",
       "recently_active": true
     },
@@ -93,7 +93,7 @@
       "homepage": "https://now-six-chi.vercel.app",
       "stars": 1,
       "topics": [],
-      "pushed_at": "2026-12-04T16:07:09Z",
+      "pushed_at": "2026-12-04T17:07:32Z",
       "last_activity_at": "2026-12-02T04:40:27Z",
       "recently_active": true
     }
@@ -125,7 +125,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-04T17:07:06.185Z",
+    "fetched_at": "2026-12-04T18:07:20.775Z",
     "stale": false
   },
   "contributions": {
@@ -138,17 +138,17 @@
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-04T17:07:06.185Z",
+    "fetched_at": "2026-12-04T18:07:20.775Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu committed 45 times to UTMIST/Rain and 34 times to UTMIST/Misty, with additional commits to qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
+  "summary": "This week, Ethan Qiu contributed to UTMIST/Rain and UTMIST/Misty, with 45 and 34 GitHub contribution counts respectively, and also made contributions to qiuethan/repository-quality and qiuethan/now. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/repository-quality, and qiuethan/now, including UTMIST/Misty#475, UTMIST/Rain#22, and qiuethan/now#4. He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-04T17:07:06.185Z",
+    "generated_at": "2026-12-04T18:07:20.775Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 94,
-      "totalPushes": 27,
+      "totalPushes": 28,
       "repos": [
         {
           "name": "UTMIST/Rain",
@@ -158,7 +158,7 @@
         {
           "name": "UTMIST/Misty",
           "commits": 34,
-          "pushes": 12
+          "pushes": 13
         },
         {
           "name": "qiuethan/repository-quality",
@@ -242,7 +242,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-04T17:07:06.185Z",
+      "fetched_at": "2026-12-04T18:07:20.775Z",
       "stale": false
     },
     "coding": {
@@ -252,11 +252,11 @@
       "window": "last_7_days",
       "window_start": "2026-11-28",
       "window_end": "2026-12-04",
-      "total_seconds": 32165,
+      "total_seconds": 32951,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 28701
+          "seconds": 29487
         },
         {
           "name": "VS Code",
@@ -296,14 +296,14 @@
         },
         {
           "date": "2026-12-04",
-          "orca_seconds": 259,
+          "orca_seconds": 1045,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-04T17:03:24.464Z",
+      "fetched_at": "2026-12-04T18:03:31.751Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu committed 45 times to UTMIST/Rain and 34 times to UTMIST/Misty, with additional commits to qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
+    "summary": "This week, Ethan Qiu contributed to UTMIST/Rain and UTMIST/Misty, with 45 and 34 GitHub contribution counts respectively, and also made contributions to qiuethan/repository-quality and qiuethan/now. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/repository-quality, and qiuethan/now, including UTMIST/Misty#475, UTMIST/Rain#22, and qiuethan/now#4. He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality.",
     "summary_stale": false
   },
   "writing": [
