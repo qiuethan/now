@@ -4,7 +4,7 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-05T10:43:34.727Z",
+  "updated": "2026-12-05T15:06:56.934Z",
   "data": {
     "projects": [
       {
@@ -46,7 +46,7 @@
         "stars": 2,
         "topics": [],
         "pushed_at": "2026-12-03T16:47:03Z",
-        "last_activity_at": "2026-12-03T16:37:37Z",
+        "last_activity_at": "2026-12-03T16:47:04Z",
         "recently_active": true
       },
       {
@@ -83,12 +83,12 @@
         "homepage": "https://now-six-chi.vercel.app",
         "stars": 1,
         "topics": [],
-        "pushed_at": "2026-12-05T02:37:35Z",
+        "pushed_at": "2026-12-05T12:31:09Z",
         "last_activity_at": "2026-12-02T04:40:27Z",
         "recently_active": true
       }
     ],
-    "fetched_at": "2026-12-05T10:43:34.727Z",
+    "fetched_at": "2026-12-05T15:06:56.934Z",
     "stale": false
   }
 }
