@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-05T00:37:11.049Z",
+  "updated": "2026-12-05T01:48:25.603Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-05T00:37:11.049Z",
+    "generated_at": "2026-12-05T01:48:25.603Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 91,
@@ -103,7 +103,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-05T00:37:11.049Z",
+      "fetched_at": "2026-12-05T01:48:25.603Z",
       "stale": false
     },
     "coding": {
@@ -113,11 +113,11 @@
       "window": "last_7_days",
       "window_start": "2026-11-29",
       "window_end": "2026-12-05",
-      "total_seconds": 26845,
+      "total_seconds": 26891,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 23381
+          "seconds": 23427
         },
         {
           "name": "VS Code",
@@ -154,12 +154,17 @@
           "date": "2026-12-04",
           "orca_seconds": 1228,
           "vscode_seconds": 0
+        },
+        {
+          "date": "2026-12-05",
+          "orca_seconds": 46,
+          "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-05T00:07:11.040Z",
+      "fetched_at": "2026-12-05T00:50:59.868Z",
       "stale": false
     },
-    "summary": "This week Ethan Qiu made 91 GitHub contribution-count commits across UTMIST/Rain, UTMIST/Misty, qiuethan/repository-quality, qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/repository-quality, and qiuethan/now, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
+    "summary": "This week, Ethan Qiu contributed to UTMIST/Rain with 45 GitHub commits and 17 pushes, and to UTMIST/Misty with 31 commits and 11 pushes. He also made 10 commits to qiuethan/repository-quality, 3 to qiuethan/now, 1 to qiuethan/Portfolio, and 1 to UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality.",
     "summary_stale": false
   }
 }
