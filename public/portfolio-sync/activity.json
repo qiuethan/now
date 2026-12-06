@@ -1,16 +1,34 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T20:49:48.204Z",
+  "checkedAt": "2026-12-06T02:39:41.570Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-05T20:49:48.204Z",
+      "checkedAt": "2026-12-06T02:39:41.570Z",
       "lastActivity": "2026-12-05T06:43:30Z",
       "commitUrl": "https://github.com/UTMIST/Misty/commit/93e63caa47dd8b7472c96f6017c87bfa53e00ba4",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 487,
+            "title": "Prevent trailing-slash redirects on gateway API routes",
+            "url": "https://github.com/UTMIST/Misty/pull/487",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-05T22:52:34Z",
+            "mergedAt": null
+          },
+          {
+            "number": 488,
+            "title": "Verify the gateway ingress before trusting forwarded client IPs",
+            "url": "https://github.com/UTMIST/Misty/pull/488",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-05T21:55:53Z",
+            "mergedAt": null
+          },
           {
             "number": 386,
             "title": "docs: fix setup, testing, and documentation drift",
@@ -46,24 +64,6 @@
             "draft": false,
             "updatedAt": "2026-12-02T23:54:34Z",
             "mergedAt": "2026-12-02T23:54:19Z"
-          },
-          {
-            "number": 488,
-            "title": "Verify the gateway ingress before trusting forwarded client IPs",
-            "url": "https://github.com/UTMIST/Misty/pull/488",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-02T21:13:38Z",
-            "mergedAt": null
-          },
-          {
-            "number": 487,
-            "title": "Prevent trailing-slash redirects on gateway API routes",
-            "url": "https://github.com/UTMIST/Misty/pull/487",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-02T21:11:02Z",
-            "mergedAt": null
           }
         ],
         "commits": [
@@ -90,7 +90,7 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-05T20:49:48.204Z",
+      "checkedAt": "2026-12-06T02:39:41.570Z",
       "lastActivity": "2026-12-01T00:32:02Z",
       "commitUrl": "https://github.com/UTMIST/UTMIST/commit/c7fe8cab6dab90e12b94e7cab63cfdfc605b8332",
       "release": null,
@@ -176,7 +176,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-05T20:49:48.204Z",
+      "checkedAt": "2026-12-06T02:39:41.570Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
