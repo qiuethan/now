@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-06T19:14:15.703Z",
+  "checkedAt": "2026-12-06T20:17:22.477Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-06T19:14:15.703Z",
+      "checkedAt": "2026-12-06T20:17:22.477Z",
       "lastActivity": "2026-12-05T06:43:30Z",
       "commitUrl": "https://github.com/UTMIST/Misty/commit/93e63caa47dd8b7472c96f6017c87bfa53e00ba4",
       "release": null,
@@ -88,9 +88,95 @@
         ]
       }
     },
+    "rain": {
+      "repo": "UTMIST/Rain",
+      "checkedAt": "2026-12-06T20:17:22.477Z",
+      "lastActivity": "2026-12-06T02:52:11Z",
+      "commitUrl": "https://github.com/UTMIST/Rain/commit/c296a1333be7c00b9466c7915345a221efef2c26",
+      "release": null,
+      "work": {
+        "author": "qiuethan",
+        "pullRequests": [
+          {
+            "number": 22,
+            "title": "Deploy tested compute PR previews with a Vercel key",
+            "url": "https://github.com/UTMIST/Rain/pull/22",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-04T06:01:21Z",
+            "mergedAt": "2026-12-04T06:01:21Z"
+          },
+          {
+            "number": 20,
+            "title": "Use your own SSH key name and share the key guide across registration",
+            "url": "https://github.com/UTMIST/Rain/pull/20",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-03T20:18:59Z",
+            "mergedAt": "2026-12-03T20:18:51Z"
+          },
+          {
+            "number": 18,
+            "title": "Reconcile legacy Slurm associations during member offboarding",
+            "url": "https://github.com/UTMIST/Rain/pull/18",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-03T03:58:08Z",
+            "mergedAt": "2026-12-03T03:58:08Z"
+          },
+          {
+            "number": 17,
+            "title": "Enforce CPU, memory and GPU isolation for compute jobs and logins",
+            "url": "https://github.com/UTMIST/Rain/pull/17",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-03T03:50:11Z",
+            "mergedAt": "2026-12-03T03:50:11Z"
+          },
+          {
+            "number": 16,
+            "title": "Isolate the registration portal and revoke inactive compute access",
+            "url": "https://github.com/UTMIST/Rain/pull/16",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-03T03:45:37Z",
+            "mergedAt": "2026-12-03T03:45:37Z"
+          },
+          {
+            "number": 15,
+            "title": "Retire the split-DNS setup and verify the machine-share deployment",
+            "url": "https://github.com/UTMIST/Rain/pull/15",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-03T03:12:52Z",
+            "mergedAt": "2026-12-03T03:08:59Z"
+          }
+        ],
+        "commits": [
+          {
+            "sha": "ddd47a755fdd48241a7cd4da3988f4b5fb8afc51",
+            "title": "Create compute previews from tested PR commits using a Vercel key",
+            "url": "https://github.com/UTMIST/Rain/commit/ddd47a755fdd48241a7cd4da3988f4b5fb8afc51",
+            "date": "2026-12-04T05:09:31Z"
+          },
+          {
+            "sha": "bb8fbc6cbbe7f51f0098b3a0b41b5e45c3ac3af1",
+            "title": "Reserve automatic Vercel deployments for main",
+            "url": "https://github.com/UTMIST/Rain/commit/bb8fbc6cbbe7f51f0098b3a0b41b5e45c3ac3af1",
+            "date": "2026-12-04T05:00:00Z"
+          },
+          {
+            "sha": "b14de1d19aa4a081448da5f5981b147490a7ef0d",
+            "title": "Attach the built public guide to pull request checks",
+            "url": "https://github.com/UTMIST/Rain/commit/b14de1d19aa4a081448da5f5981b147490a7ef0d",
+            "date": "2026-12-04T04:57:07Z"
+          }
+        ]
+      }
+    },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-06T19:14:15.703Z",
+      "checkedAt": "2026-12-06T20:17:22.477Z",
       "lastActivity": "2026-12-01T00:32:02Z",
       "commitUrl": "https://github.com/UTMIST/UTMIST/commit/c7fe8cab6dab90e12b94e7cab63cfdfc605b8332",
       "release": null,
@@ -176,7 +262,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-06T19:14:15.703Z",
+      "checkedAt": "2026-12-06T20:17:22.477Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
