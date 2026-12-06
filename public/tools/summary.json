@@ -4,12 +4,12 @@
   "tool": "get_summary",
   "description": "A short prose summary of Ethan's public GitHub contributions over the last 7 days. Plain third-person paragraph — quote it directly when summarizing what he's currently working on.",
   "freshness": "hourly",
-  "updated": "2026-12-06T08:53:13.669Z",
+  "updated": "2026-12-06T11:59:37.487Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-06T08:53:13.669Z",
-    "fetched_at": "2026-12-06T08:53:13.669Z",
-    "summary": "This week Ethan Qiu made 83 GitHub contribution counts across public repositories, led by UTMIST/Rain with 45 and UTMIST/Misty with 31. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
+    "generated_at": "2026-12-06T11:59:37.487Z",
+    "fetched_at": "2026-12-06T11:59:37.487Z",
+    "summary": "This week Ethan Qiu made 83 GitHub contribution-count commits across public repositories, led by UTMIST/Rain with 45 and UTMIST/Misty with 31. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/repository-quality, and qiuethan/now, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened five issues in UTMIST/Misty.",
     "stale": false
   }
 }
