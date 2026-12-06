@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-06T01:56:18.246Z",
+  "updated": "2026-12-06T03:01:45.692Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-06T01:56:18.246Z",
+    "generated_at": "2026-12-06T03:01:45.692Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 83,
@@ -99,7 +99,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-06T01:56:18.246Z",
+      "fetched_at": "2026-12-06T03:01:45.692Z",
       "stale": false
     },
     "coding": {
@@ -152,10 +152,10 @@
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-06T01:51:41.826Z",
+      "fetched_at": "2026-12-06T02:51:46.942Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 83 GitHub contributions across UTMIST/Rain, UTMIST/Misty, qiuethan/repository-quality, qiuethan/now, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty (#487, #488, #494), UTMIST/Rain (#1, #2, #3, #12–#18, #20, #22), qiuethan/now (#4), and qiuethan/repository-quality (#12, #13), and reviewed pull requests in UTMIST/Misty (#386, #412, #413, #470, #472–#474, #478, #482, #487, #488, #490–#491, #495, #497–#501), UTMIST/Rain (#21), UTMIST/UTMIST (#442), and qiuethan/repository-quality (#9–#11). He also opened issues in UTMIST/Misty (#483–#489).",
+    "summary": "This week, Ethan Qiu contributed to UTMIST/Rain with 45 GitHub contribution commits and to UTMIST/Misty with 31, and also made contributions to qiuethan/repository-quality, qiuethan/now, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty, UTMIST/Rain, qiuethan/now, and qiuethan/repository-quality, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/repository-quality. He also opened issues in UTMIST/Misty.",
     "summary_stale": false
   }
 }
