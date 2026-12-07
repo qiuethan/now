@@ -4,7 +4,7 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-07T22:53:27.951Z",
+  "updated": "2026-12-07T23:50:45.915Z",
   "data": {
     "projects": [
       {
@@ -20,7 +20,7 @@
           "website"
         ],
         "pushed_at": "2026-12-07T16:46:12Z",
-        "last_activity_at": "2026-12-07T16:46:31Z",
+        "last_activity_at": "2026-12-07T23:04:07Z",
         "recently_active": true
       },
       {
@@ -88,7 +88,7 @@
         "last_activity_at": "2026-12-02"
       }
     ],
-    "fetched_at": "2026-12-07T22:53:27.951Z",
+    "fetched_at": "2026-12-07T23:50:45.915Z",
     "stale": false
   }
 }
