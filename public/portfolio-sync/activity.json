@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-07T02:48:51.986Z",
+  "checkedAt": "2026-12-07T14:05:32.188Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-07T02:48:51.986Z",
+      "checkedAt": "2026-12-07T14:05:32.188Z",
       "lastActivity": "2026-12-05T06:43:30Z",
       "commitUrl": "https://github.com/UTMIST/Misty/commit/93e63caa47dd8b7472c96f6017c87bfa53e00ba4",
       "release": null,
@@ -90,7 +90,7 @@
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-07T02:48:51.986Z",
+      "checkedAt": "2026-12-07T14:05:32.188Z",
       "lastActivity": "2026-12-06T02:52:11Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/c296a1333be7c00b9466c7915345a221efef2c26",
       "release": null,
@@ -176,13 +176,58 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-07T02:48:51.986Z",
+      "checkedAt": "2026-12-07T14:05:32.188Z",
       "lastActivity": "2026-12-01T00:32:02Z",
       "commitUrl": "https://github.com/UTMIST/UTMIST/commit/c7fe8cab6dab90e12b94e7cab63cfdfc605b8332",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 473,
+            "title": "feat: add EigenAI metadata, glass outline, and mobile orbs",
+            "url": "https://github.com/UTMIST/UTMIST/pull/473",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-07T05:00:35Z",
+            "mergedAt": "2026-09-30T21:16:05Z"
+          },
+          {
+            "number": 258,
+            "title": "fix: fall back for the Maps key too, so dependabot builds pass",
+            "url": "https://github.com/UTMIST/UTMIST/pull/258",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-07T04:58:55Z",
+            "mergedAt": "2026-08-16T23:45:31Z"
+          },
+          {
+            "number": 245,
+            "title": "chore: configure dependabot version updates",
+            "url": "https://github.com/UTMIST/UTMIST/pull/245",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-07T04:58:54Z",
+            "mergedAt": "2026-08-16T23:21:49Z"
+          },
+          {
+            "number": 244,
+            "title": "ci: sync blocked/ready labels from native issue dependencies",
+            "url": "https://github.com/UTMIST/UTMIST/pull/244",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-07T04:58:51Z",
+            "mergedAt": "2026-08-16T23:22:39Z"
+          },
+          {
+            "number": 243,
+            "title": "Zone ownership restructure: features/ + shared/ layout, boundary lint, ownership plumbing",
+            "url": "https://github.com/UTMIST/UTMIST/pull/243",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-07T04:58:49Z",
+            "mergedAt": "2026-08-14T02:44:00Z"
+          },
           {
             "number": 510,
             "title": "feat: build Academics redesign with local CMS editing",
@@ -191,51 +236,6 @@
             "draft": true,
             "updatedAt": "2026-12-03T15:18:46Z",
             "mergedAt": null
-          },
-          {
-            "number": 503,
-            "title": "feat: port Misty board and operational automations to web",
-            "url": "https://github.com/UTMIST/UTMIST/pull/503",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-03T15:18:39Z",
-            "mergedAt": null
-          },
-          {
-            "number": 518,
-            "title": "feat: connect homepage to Payload CMS",
-            "url": "https://github.com/UTMIST/UTMIST/pull/518",
-            "state": "closed",
-            "draft": false,
-            "updatedAt": "2026-12-01T00:32:03Z",
-            "mergedAt": null
-          },
-          {
-            "number": 519,
-            "title": "docs: define the CMS content structure",
-            "url": "https://github.com/UTMIST/UTMIST/pull/519",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-11-12T17:26:35Z",
-            "mergedAt": "2026-11-12T17:26:34Z"
-          },
-          {
-            "number": 507,
-            "title": "feat: connect Payload CMS to the existing Supabase database",
-            "url": "https://github.com/UTMIST/UTMIST/pull/507",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-11-07T01:37:13Z",
-            "mergedAt": "2026-11-07T01:37:13Z"
-          },
-          {
-            "number": 505,
-            "title": "feat: redesign the homepage and navigation behind Web-Redesign",
-            "url": "https://github.com/UTMIST/UTMIST/pull/505",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-11-06T06:01:14Z",
-            "mergedAt": "2026-11-06T06:01:14Z"
           }
         ],
         "commits": [
@@ -262,7 +262,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-07T02:48:51.986Z",
+      "checkedAt": "2026-12-07T14:05:32.188Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
