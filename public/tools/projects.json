@@ -4,9 +4,25 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-07T16:01:32.229Z",
+  "updated": "2026-12-07T17:01:45.049Z",
   "data": {
     "projects": [
+      {
+        "private": false,
+        "name": "UTMIST",
+        "full_name": "UTMIST/UTMIST",
+        "description": "UTMIST Website",
+        "language": "TypeScript",
+        "url": "https://github.com/UTMIST/UTMIST",
+        "homepage": "https://www.utmist.ca",
+        "stars": 4,
+        "topics": [
+          "website"
+        ],
+        "pushed_at": "2026-12-07T16:46:12Z",
+        "last_activity_at": "2026-12-07T16:46:31Z",
+        "recently_active": true
+      },
       {
         "private": false,
         "name": "Portfolio",
@@ -64,22 +80,6 @@
         "recently_active": true
       },
       {
-        "private": false,
-        "name": "UTMIST",
-        "full_name": "UTMIST/UTMIST",
-        "description": "UTMIST Website",
-        "language": "TypeScript",
-        "url": "https://github.com/UTMIST/UTMIST",
-        "homepage": "https://www.utmist.ca",
-        "stars": 4,
-        "topics": [
-          "website"
-        ],
-        "pushed_at": "2026-12-07T14:10:56Z",
-        "last_activity_at": "2026-12-03T15:18:46Z",
-        "recently_active": true
-      },
-      {
         "private": true,
         "id": 1465185069,
         "summary": "Private software project",
@@ -88,7 +88,7 @@
         "last_activity_at": "2026-12-02"
       }
     ],
-    "fetched_at": "2026-12-07T16:01:32.229Z",
+    "fetched_at": "2026-12-07T17:01:45.049Z",
     "stale": false
   }
 }
