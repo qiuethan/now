@@ -4,12 +4,12 @@
   "tool": "get_summary",
   "description": "A short prose summary of Ethan's public GitHub contributions over the last 7 days. Plain third-person paragraph — quote it directly when summarizing what he's currently working on.",
   "freshness": "hourly",
-  "updated": "2026-12-07T17:01:45.049Z",
+  "updated": "2026-12-07T18:01:52.688Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-07T17:01:45.049Z",
-    "fetched_at": "2026-12-07T17:01:45.049Z",
-    "summary": "This week Ethan Qiu contributed to UTMIST/Rain with 45 GitHub commits and to UTMIST/Misty with 31, with smaller activity in qiuethan/now, qiuethan/Portfolio, and UTMIST/UTMIST. He opened pull requests in UTMIST/Misty#494, multiple UTMIST/Rain pull requests including #1, #2, #3, #12-18, #20, and #22, and qiuethan/now#4. He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain#21, and UTMIST/UTMIST#442 and #536, and opened issue UTMIST/Misty#489.",
+    "generated_at": "2026-12-07T18:01:52.688Z",
+    "fetched_at": "2026-12-07T18:01:52.688Z",
+    "summary": "This week, Ethan Qiu had 80 GitHub contribution counts across public repositories, led by UTMIST/Rain with 45 and UTMIST/Misty with 31. He opened pull requests in UTMIST/Misty#494, many in UTMIST/Rain including #1, #2, #3, #12 through #18, #20, and #22, and qiuethan/now#4. He reviewed pull requests in UTMIST/Misty, including #386, #412, #413, #470, #472 through #473, #474, #478, #482, and #487 through #501, plus UTMIST/Rain#21 and UTMIST/UTMIST#442 and #536.",
     "stale": false
   }
 }
