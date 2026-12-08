@@ -1,16 +1,25 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-07T14:05:32.188Z",
+  "checkedAt": "2026-12-08T00:28:20.060Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-07T14:05:32.188Z",
-      "lastActivity": "2026-12-05T06:43:30Z",
-      "commitUrl": "https://github.com/UTMIST/Misty/commit/93e63caa47dd8b7472c96f6017c87bfa53e00ba4",
+      "checkedAt": "2026-12-08T00:28:20.060Z",
+      "lastActivity": "2026-12-08T00:16:15Z",
+      "commitUrl": "https://github.com/UTMIST/Misty/commit/bb63a1f01bd10eedf91c3c6639917c3eb785ceeb",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 488,
+            "title": "Verify the gateway ingress before trusting forwarded client IPs",
+            "url": "https://github.com/UTMIST/Misty/pull/488",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-08T00:13:19Z",
+            "mergedAt": null
+          },
           {
             "number": 487,
             "title": "Prevent trailing-slash redirects on gateway API routes",
@@ -18,15 +27,6 @@
             "state": "open",
             "draft": false,
             "updatedAt": "2026-12-05T22:52:34Z",
-            "mergedAt": null
-          },
-          {
-            "number": 488,
-            "title": "Verify the gateway ingress before trusting forwarded client IPs",
-            "url": "https://github.com/UTMIST/Misty/pull/488",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-05T21:55:53Z",
             "mergedAt": null
           },
           {
@@ -68,29 +68,29 @@
         ],
         "commits": [
           {
-            "sha": "3c67f9dfb38bfa520e28aeac60b92d9055e2d4b5",
-            "title": "docs: fix setup, testing, and documentation drift (#386)",
-            "url": "https://github.com/UTMIST/Misty/commit/3c67f9dfb38bfa520e28aeac60b92d9055e2d4b5",
-            "date": "2026-12-04T16:15:36Z"
+            "sha": "bb63a1f01bd10eedf91c3c6639917c3eb785ceeb",
+            "title": "build(deps): bump minimatch from 11.0.9 to 11.0.10 in /discord-bot (#502)",
+            "url": "https://github.com/UTMIST/Misty/commit/bb63a1f01bd10eedf91c3c6639917c3eb785ceeb",
+            "date": "2026-12-08T00:16:15Z"
           },
           {
-            "sha": "fbab4d60dd885e6e92c134875c05ff652c2da7f0",
-            "title": "Fix project board PR triggers and authentication (#494)",
-            "url": "https://github.com/UTMIST/Misty/commit/fbab4d60dd885e6e92c134875c05ff652c2da7f0",
-            "date": "2026-12-03T19:08:31Z"
+            "sha": "809bf6de807f949ece9749eb2ff1b809c23c888a",
+            "title": "build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /discord-bot (#491)",
+            "url": "https://github.com/UTMIST/Misty/commit/809bf6de807f949ece9749eb2ff1b809c23c888a",
+            "date": "2026-12-08T00:10:41Z"
           },
           {
-            "sha": "5621c3eca919e81fd9b7c6f2dcd49c700b4cee93",
-            "title": "Restore PR issue advice and size and zone labeling under default Actions policy",
-            "url": "https://github.com/UTMIST/Misty/commit/5621c3eca919e81fd9b7c6f2dcd49c700b4cee93",
-            "date": "2026-12-03T15:02:29Z"
+            "sha": "5bdda65e6e0724c3441c3dc5d91e6ebb6d2a1d6f",
+            "title": "build(deps): bump ws from 8.21.1 to 8.23.1 in /discord-bot (#490)",
+            "url": "https://github.com/UTMIST/Misty/commit/5bdda65e6e0724c3441c3dc5d91e6ebb6d2a1d6f",
+            "date": "2026-12-08T00:10:26Z"
           }
         ]
       }
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-07T14:05:32.188Z",
+      "checkedAt": "2026-12-08T00:28:20.060Z",
       "lastActivity": "2026-12-06T02:52:11Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/c296a1333be7c00b9466c7915345a221efef2c26",
       "release": null,
@@ -176,9 +176,9 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-07T14:05:32.188Z",
-      "lastActivity": "2026-12-01T00:32:02Z",
-      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/c7fe8cab6dab90e12b94e7cab63cfdfc605b8332",
+      "checkedAt": "2026-12-08T00:28:20.060Z",
+      "lastActivity": "2026-12-08T00:18:47Z",
+      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/111b7495802b970410260648a5ddb302511aed3e",
       "release": null,
       "work": {
         "author": "qiuethan",
@@ -262,7 +262,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-07T14:05:32.188Z",
+      "checkedAt": "2026-12-08T00:28:20.060Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
