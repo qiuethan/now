@@ -2,7 +2,7 @@
   "schema_version": 2,
   "subject": "Ethan Qiu",
   "description": "Machine-readable gateway to Ethan Qiu's current activity. Each tool resolves to a typed JSON payload at its url.",
-  "updated": "2026-12-08T16:37:01.880Z",
+  "updated": "2026-12-08T20:13:37.145Z",
   "tools": [
     {
       "name": "get_identity",
