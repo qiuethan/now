@@ -4,14 +4,14 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-08T14:27:04.427Z",
+  "updated": "2026-12-08T16:37:01.880Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-08T14:27:04.427Z",
+    "generated_at": "2026-12-08T16:37:01.880Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 81,
-      "totalPushes": 36,
+      "totalPushes": 37,
       "repos": [
         {
           "name": "UTMIST/Rain",
@@ -26,7 +26,7 @@
         {
           "name": "UTMIST/UTMIST",
           "commits": 1,
-          "pushes": 2
+          "pushes": 3
         },
         {
           "name": "qiuethan/Portfolio",
@@ -95,7 +95,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-08T14:27:04.427Z",
+      "fetched_at": "2026-12-08T16:37:01.880Z",
       "stale": false
     },
     "coding": {
@@ -153,10 +153,10 @@
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-08T13:53:32.777Z",
+      "fetched_at": "2026-12-08T15:59:02.968Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 81 GitHub contribution-count commits across UTMIST/Rain, UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio. He opened pull requests in UTMIST/Misty, UTMIST/Rain, and qiuethan/now, including UTMIST/Misty#494 and UTMIST/Rain#1, #2, #3, #12–#18, #20, and #22. He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain, and UTMIST/UTMIST, and opened issue UTMIST/Misty#489.",
+    "summary": "This week, Ethan Qiu contributed 45 GitHub commits to UTMIST/Rain and 34 to UTMIST/Misty, with additional activity in UTMIST/UTMIST and qiuethan/Portfolio. He opened pull requests in UTMIST/Misty#494, multiple UTMIST/Rain PRs, and qiuethan/now#4, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain#21, and several UTMIST/UTMIST PRs. He also opened issue UTMIST/Misty#489.",
     "summary_stale": false
   }
 }
