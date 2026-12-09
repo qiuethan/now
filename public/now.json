@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-08T22:53:52.814Z",
+  "last_updated": "2026-12-09T01:33:33.071Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -125,40 +125,40 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-08T22:53:52.814Z",
+    "fetched_at": "2026-12-09T01:33:33.071Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2157,
-    "last_7_days": 124,
-    "last_30_days": 267,
-    "current_streak": 16,
+    "total_past_year": 2154,
+    "last_7_days": 50,
+    "last_30_days": 247,
+    "current_streak": 1,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-08T22:53:52.814Z",
+    "fetched_at": "2026-12-09T01:33:33.071Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu made 81 GitHub contribution-counted commits across UTMIST/Rain, UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio, with the most activity in UTMIST/Rain and UTMIST/Misty. He opened pull requests in UTMIST/Misty#494, many in UTMIST/Rain, and qiuethan/now#4, and opened issue UTMIST/Misty#489. He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain#21, and several UTMIST/UTMIST pull requests.",
+  "summary": "This week, Ethan Qiu made 16 GitHub contribution-counted commits across UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/Portfolio, with the most in UTMIST/Misty and UTMIST/Rain. He opened pull requests in UTMIST/Misty#494 and UTMIST/Rain#12, #13, #14, #15, #16, #17, #18, #20, and #22. He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain#21, and multiple UTMIST/UTMIST PRs, including #442, #490, #494, #496, #497, #511, #520, #523, and #536.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-08T22:53:52.814Z",
+    "generated_at": "2026-12-09T01:33:33.071Z",
     "github": {
       "source": "github_contributions_and_public_events",
-      "totalCommits": 81,
-      "totalPushes": 37,
+      "totalCommits": 16,
+      "totalPushes": 17,
       "repos": [
         {
-          "name": "UTMIST/Rain",
-          "commits": 45,
-          "pushes": 19
+          "name": "UTMIST/Misty",
+          "commits": 8,
+          "pushes": 4
         },
         {
-          "name": "UTMIST/Misty",
-          "commits": 34,
-          "pushes": 13
+          "name": "UTMIST/Rain",
+          "commits": 6,
+          "pushes": 8
         },
         {
           "name": "UTMIST/UTMIST",
@@ -174,16 +174,10 @@
           "name": "Jeff15321/mathify-brief",
           "commits": 0,
           "pushes": 1
-        },
-        {
-          "name": "qiuethan/now",
-          "commits": 0,
-          "pushes": 0
         }
       ],
       "prsOpened": [
         "UTMIST/Misty#494",
-        "UTMIST/Rain#1",
         "UTMIST/Rain#12",
         "UTMIST/Rain#13",
         "UTMIST/Rain#14",
@@ -191,18 +185,11 @@
         "UTMIST/Rain#16",
         "UTMIST/Rain#17",
         "UTMIST/Rain#18",
-        "UTMIST/Rain#2",
         "UTMIST/Rain#20",
-        "UTMIST/Rain#22",
-        "UTMIST/Rain#3",
-        "qiuethan/now#4"
+        "UTMIST/Rain#22"
       ],
       "prsReviewed": [
-        "UTMIST/Misty#386",
-        "UTMIST/Misty#412",
         "UTMIST/Misty#413",
-        "UTMIST/Misty#472",
-        "UTMIST/Misty#473",
         "UTMIST/Misty#474",
         "UTMIST/Misty#482",
         "UTMIST/Misty#487",
@@ -227,12 +214,10 @@
         "UTMIST/UTMIST#523",
         "UTMIST/UTMIST#536"
       ],
-      "issuesOpened": [
-        "UTMIST/Misty#489"
-      ],
+      "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-08T22:53:52.814Z",
+      "fetched_at": "2026-12-09T01:33:33.071Z",
       "stale": false
     },
     "coding": {
@@ -240,25 +225,20 @@
       "scope": "orca-vscode",
       "timezone": "UTC",
       "window": "last_7_days",
-      "window_start": "2026-12-02",
-      "window_end": "2026-12-08",
-      "total_seconds": 19212,
+      "window_start": "2026-12-03",
+      "window_end": "2026-12-09",
+      "total_seconds": 12863,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 16134
+          "seconds": 12858
         },
         {
           "name": "VS Code",
-          "seconds": 3078
+          "seconds": 5
         }
       ],
       "days": [
-        {
-          "date": "2026-12-02",
-          "orca_seconds": 3276,
-          "vscode_seconds": 3073
-        },
         {
           "date": "2026-12-03",
           "orca_seconds": 6653,
@@ -290,10 +270,10 @@
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-08T21:32:36.114Z",
+      "fetched_at": "2026-12-09T00:26:10.478Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 81 GitHub contribution-counted commits across UTMIST/Rain, UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio, with the most activity in UTMIST/Rain and UTMIST/Misty. He opened pull requests in UTMIST/Misty#494, many in UTMIST/Rain, and qiuethan/now#4, and opened issue UTMIST/Misty#489. He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain#21, and several UTMIST/UTMIST pull requests.",
+    "summary": "This week, Ethan Qiu made 16 GitHub contribution-counted commits across UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/Portfolio, with the most in UTMIST/Misty and UTMIST/Rain. He opened pull requests in UTMIST/Misty#494 and UTMIST/Rain#12, #13, #14, #15, #16, #17, #18, #20, and #22. He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain#21, and multiple UTMIST/UTMIST PRs, including #442, #490, #494, #496, #497, #511, #520, #523, and #536.",
     "summary_stale": false
   },
   "writing": [
