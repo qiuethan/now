@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-09T19:38:39.277Z",
+  "updated": "2026-12-09T20:36:08.057Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-09T19:38:39.277Z",
+    "generated_at": "2026-12-09T20:36:08.057Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 16,
@@ -80,7 +80,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-09T19:38:39.277Z",
+      "fetched_at": "2026-12-09T20:36:08.057Z",
       "stale": false
     },
     "coding": {
@@ -90,11 +90,11 @@
       "window": "last_7_days",
       "window_start": "2026-12-03",
       "window_end": "2026-12-09",
-      "total_seconds": 12898,
+      "total_seconds": 14159,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 12893
+          "seconds": 14154
         },
         {
           "name": "VS Code",
@@ -134,14 +134,14 @@
         },
         {
           "date": "2026-12-09",
-          "orca_seconds": 35,
+          "orca_seconds": 1296,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-09T18:48:50.321Z",
+      "fetched_at": "2026-12-09T20:25:59.397Z",
       "stale": false
     },
-    "summary": "This week Ethan Qiu made 16 GitHub contributions and 17 pushes across public repositories, led by UTMIST/Misty with 8 commits and UTMIST/Rain with 6 commits. He opened pull requests in UTMIST/Misty (#494) and UTMIST/Rain (#12, #13, #14, #15, #16, #17, #18, #20, #22). He also reviewed pull requests in UTMIST/Misty (#413, #474, #482, #487, #488, #490, #491, #495, #497, #498, #499, #500, #501, #502), UTMIST/Rain (#21), and UTMIST/UTMIST (#442, #490, #494, #496, #497, #511, #520, #523, #536).",
+    "summary": "This week, Ethan Qiu made 16 GitHub contribution-counted commits across UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/Portfolio. He opened pull requests in UTMIST/Misty#494 and UTMIST/Rain#12, #13, #14, #15, #16, #17, #18, #20, and #22. He also reviewed pull requests in UTMIST/Misty#413, #474, #482, #487, #488, #490, #491, #495, #497, #498, #499, #500, #501, and #502, plus UTMIST/Rain#21 and several UTMIST/UTMIST pull requests.",
     "summary_stale": false
   }
 }
