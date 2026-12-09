@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-09T06:56:27.567Z",
+  "updated": "2026-12-09T08:44:03.026Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-09T06:56:27.567Z",
+    "generated_at": "2026-12-09T08:44:03.026Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 16,
@@ -80,7 +80,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-09T06:56:27.567Z",
+      "fetched_at": "2026-12-09T08:44:03.026Z",
       "stale": false
     },
     "coding": {
@@ -138,10 +138,10 @@
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-09T06:47:51.507Z",
+      "fetched_at": "2026-12-09T07:18:19.257Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu had 16 GitHub contribution counts across UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, and qiuethan/Portfolio. He opened pull requests including UTMIST/Misty#494 and UTMIST/Rain#12, #13, #14, #15, #16, #17, #18, #20, and #22, and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, and UTMIST/UTMIST. His contribution counts by repository were 8 in UTMIST/Misty, 6 in UTMIST/Rain, 1 in UTMIST/UTMIST, and 1 in qiuethan/Portfolio.",
+    "summary": "This week, Ethan Qiu made 16 GitHub contributions across UTMIST/Misty, UTMIST/Rain, UTMIST/UTMIST, qiuethan/Portfolio, and Jeff15321/mathify-brief. He opened pull requests in UTMIST/Misty#494 and UTMIST/Rain#12, #13, #14, #15, #16, #17, #18, #20, and #22, and reviewed pull requests in UTMIST/Misty#413, #474, #482, #487, #488, #490, #491, #495, #497, #498, #499, #500, #501, and #502, plus UTMIST/Rain#21 and UTMIST/UTMIST#442, #490, #494, #496, #497, #511, #520, #523, and #536. The contribution counts show 8 in UTMIST/Misty, 6 in UTMIST/Rain, 1 in UTMIST/UTMIST, and 1 in qiuethan/Portfolio; push counts are separate GitHub push counts and are not all commits.",
     "summary_stale": false
   }
 }
