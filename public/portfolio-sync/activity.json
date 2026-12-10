@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-09T15:22:44.518Z",
+  "checkedAt": "2026-12-10T01:26:45.397Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-09T15:22:44.518Z",
-      "lastActivity": "2026-12-08T00:16:15Z",
-      "commitUrl": "https://github.com/UTMIST/Misty/commit/bb63a1f01bd10eedf91c3c6639917c3eb785ceeb",
+      "checkedAt": "2026-12-10T01:26:45.397Z",
+      "lastActivity": "2026-12-09T21:39:30Z",
+      "commitUrl": "https://github.com/UTMIST/Misty/commit/cc50cda06fb22393adedc9303d72dddf3cc86edc",
       "release": null,
       "work": {
         "author": "qiuethan",
@@ -68,6 +68,12 @@
         ],
         "commits": [
           {
+            "sha": "cc50cda06fb22393adedc9303d72dddf3cc86edc",
+            "title": "chore: retire the Misty web playground in favour of Misty Dev (#505)",
+            "url": "https://github.com/UTMIST/Misty/commit/cc50cda06fb22393adedc9303d72dddf3cc86edc",
+            "date": "2026-12-09T21:39:30Z"
+          },
+          {
             "sha": "bb63a1f01bd10eedf91c3c6639917c3eb785ceeb",
             "title": "build(deps): bump minimatch from 11.0.9 to 11.0.10 in /discord-bot (#502)",
             "url": "https://github.com/UTMIST/Misty/commit/bb63a1f01bd10eedf91c3c6639917c3eb785ceeb",
@@ -78,19 +84,13 @@
             "title": "build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /discord-bot (#491)",
             "url": "https://github.com/UTMIST/Misty/commit/809bf6de807f949ece9749eb2ff1b809c23c888a",
             "date": "2026-12-08T00:10:41Z"
-          },
-          {
-            "sha": "5bdda65e6e0724c3441c3dc5d91e6ebb6d2a1d6f",
-            "title": "build(deps): bump ws from 8.21.1 to 8.23.1 in /discord-bot (#490)",
-            "url": "https://github.com/UTMIST/Misty/commit/5bdda65e6e0724c3441c3dc5d91e6ebb6d2a1d6f",
-            "date": "2026-12-08T00:10:26Z"
           }
         ]
       }
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-09T15:22:44.518Z",
+      "checkedAt": "2026-12-10T01:26:45.397Z",
       "lastActivity": "2026-12-06T02:52:11Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/c296a1333be7c00b9466c7915345a221efef2c26",
       "release": null,
@@ -176,9 +176,9 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-09T15:22:44.518Z",
-      "lastActivity": "2026-12-08T00:56:43Z",
-      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/1a182238f57dbf6117e7b6e27ba9f49221e371fc",
+      "checkedAt": "2026-12-10T01:26:45.397Z",
+      "lastActivity": "2026-12-10T00:55:42Z",
+      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/5ee0c42048359c3b35ce981572b33dd64ac9727a",
       "release": null,
       "work": {
         "author": "qiuethan",
@@ -262,7 +262,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-09T15:22:44.518Z",
+      "checkedAt": "2026-12-10T01:26:45.397Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
