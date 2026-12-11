@@ -4,12 +4,12 @@
   "tool": "get_summary",
   "description": "A short prose summary of Ethan's public GitHub contributions over the last 7 days. Plain third-person paragraph — quote it directly when summarizing what he's currently working on.",
   "freshness": "hourly",
-  "updated": "2026-12-11T00:36:32.808Z",
+  "updated": "2026-12-11T01:38:59.386Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-11T00:36:32.808Z",
-    "fetched_at": "2026-12-11T00:36:32.808Z",
-    "summary": "This week Ethan Qiu recorded 7 GitHub contribution counts across UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio. He made 4 contribution counts in UTMIST/Misty, 2 in UTMIST/UTMIST, and 1 in qiuethan/Portfolio, and he reviewed pull requests including UTMIST/Misty#474, UTMIST/Misty#502, UTMIST/Misty#505, UTMIST/UTMIST#490, and UTMIST/UTMIST#542. No pull requests were opened.",
+    "generated_at": "2026-12-11T01:38:59.386Z",
+    "fetched_at": "2026-12-11T01:38:59.386Z",
+    "summary": "This week, Ethan Qiu made 7 GitHub contribution-counted commits across UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio, with the most in UTMIST/Misty. He also reviewed 26 pull requests, including UTMIST/Misty#474, UTMIST/Misty#505, and UTMIST/UTMIST#542.",
     "stale": false
   }
 }
