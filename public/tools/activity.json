@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-11T19:20:59.484Z",
+  "updated": "2026-12-11T20:21:06.820Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-11T19:20:59.484Z",
+    "generated_at": "2026-12-11T20:21:06.820Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 7,
@@ -61,7 +61,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-11T19:20:59.484Z",
+      "fetched_at": "2026-12-11T20:21:06.820Z",
       "stale": false
     },
     "coding": {
@@ -71,11 +71,11 @@
       "window": "last_7_days",
       "window_start": "2026-12-05",
       "window_end": "2026-12-11",
-      "total_seconds": 9939,
+      "total_seconds": 9968,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 8325
+          "seconds": 8354
         },
         {
           "name": "VS Code",
@@ -115,14 +115,14 @@
         },
         {
           "date": "2026-12-11",
-          "orca_seconds": 1427,
+          "orca_seconds": 1456,
           "vscode_seconds": 1614
         }
       ],
-      "fetched_at": "2026-12-11T19:10:04.072Z",
+      "fetched_at": "2026-12-11T20:10:08.552Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu recorded 7 GitHub contributions across UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio, with 4 contributions in UTMIST/Misty, 2 in UTMIST/UTMIST, and 1 in qiuethan/Portfolio. He reviewed 26 pull requests, including UTMIST/Misty#474, UTMIST/Misty#502, UTMIST/UTMIST#490, and UTMIST/UTMIST#542. No pull requests were opened or issues created.",
+    "summary": "This week, Ethan Qiu made 7 GitHub contribution-counted commits across UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio, with the most activity in UTMIST/Misty. He also reviewed pull requests in UTMIST/Misty, including #474, #482, #487, #488, #490, #491, #497, #498, #499, #500, #501, #502, #504, and #505, and in UTMIST/UTMIST, including #490, #494, #496, #497, #511, #520, #523, #536, #538, #539, #540, and #542.",
     "summary_stale": false
   }
 }
