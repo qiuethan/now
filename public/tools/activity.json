@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-11T03:30:17.325Z",
+  "updated": "2026-12-11T09:47:31.815Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-11T03:30:17.325Z",
+    "generated_at": "2026-12-11T09:47:31.815Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 7,
@@ -61,7 +61,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-11T03:30:17.325Z",
+      "fetched_at": "2026-12-11T09:47:31.815Z",
       "stale": false
     },
     "coding": {
@@ -71,15 +71,15 @@
       "window": "last_7_days",
       "window_start": "2026-12-05",
       "window_end": "2026-12-11",
-      "total_seconds": 8994,
+      "total_seconds": 9483,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 8319
+          "seconds": 8321
         },
         {
           "name": "VS Code",
-          "seconds": 675
+          "seconds": 1162
         }
       ],
       "days": [
@@ -115,14 +115,14 @@
         },
         {
           "date": "2026-12-11",
-          "orca_seconds": 1421,
-          "vscode_seconds": 675
+          "orca_seconds": 1423,
+          "vscode_seconds": 1162
         }
       ],
-      "fetched_at": "2026-12-11T03:13:55.959Z",
-      "stale": false
+      "fetched_at": "2026-12-11T05:26:35.142Z",
+      "stale": true
     },
-    "summary": "This week, Ethan Qiu recorded 7 GitHub contribution counts across UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio, with 4 counted contributions to UTMIST/Misty, 2 to UTMIST/UTMIST, and 1 to qiuethan/Portfolio. He did not open any pull requests, and he reviewed 26 pull requests, including UTMIST/Misty#474, #482, #497, #504, #505, and #542, as well as UTMIST/UTMIST#490, #496, #520, #538, and #542.",
+    "summary": "This week, Ethan Qiu made 7 GitHub contributions across UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio. He contributed 4 commits to UTMIST/Misty, 2 commits to UTMIST/UTMIST, and 1 commit to qiuethan/Portfolio, and he reviewed pull requests in UTMIST/Misty and UTMIST/UTMIST, including UTMIST/Misty#474, UTMIST/Misty#502, and UTMIST/UTMIST#540.",
     "summary_stale": false
   }
 }
