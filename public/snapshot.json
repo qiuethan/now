@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-11T02:39:17.709Z",
+  "last_updated": "2026-12-11T03:30:17.325Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -125,7 +125,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-11T02:39:17.709Z",
+    "fetched_at": "2026-12-11T03:30:17.325Z",
     "stale": false
   },
   "contributions": {
@@ -138,13 +138,13 @@
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-11T02:39:17.709Z",
+    "fetched_at": "2026-12-11T03:30:17.325Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu made 7 GitHub contributions across UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio, with 4, 2, and 1 contributions respectively. He also reviewed pull requests in UTMIST/Misty (#474, #482, #487, #488, #490, #491, #497, #498, #499, #500, #501, #502, #504, #505) and UTMIST/UTMIST (#490, #494, #496, #497, #511, #520, #523, #536, #538, #539, #540, #542).",
+  "summary": "This week, Ethan Qiu recorded 7 GitHub contribution counts across UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio, with 4 counted contributions to UTMIST/Misty, 2 to UTMIST/UTMIST, and 1 to qiuethan/Portfolio. He did not open any pull requests, and he reviewed 26 pull requests, including UTMIST/Misty#474, #482, #497, #504, #505, and #542, as well as UTMIST/UTMIST#490, #496, #520, #538, and #542.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-11T02:39:17.709Z",
+    "generated_at": "2026-12-11T03:30:17.325Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 7,
@@ -198,7 +198,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-11T02:39:17.709Z",
+      "fetched_at": "2026-12-11T03:30:17.325Z",
       "stale": false
     },
     "coding": {
@@ -208,15 +208,15 @@
       "window": "last_7_days",
       "window_start": "2026-12-05",
       "window_end": "2026-12-11",
-      "total_seconds": 8085,
+      "total_seconds": 8994,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 8059
+          "seconds": 8319
         },
         {
           "name": "VS Code",
-          "seconds": 26
+          "seconds": 675
         }
       ],
       "days": [
@@ -252,14 +252,14 @@
         },
         {
           "date": "2026-12-11",
-          "orca_seconds": 1161,
-          "vscode_seconds": 26
+          "orca_seconds": 1421,
+          "vscode_seconds": 675
         }
       ],
-      "fetched_at": "2026-12-11T02:28:52.800Z",
+      "fetched_at": "2026-12-11T03:13:55.959Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 7 GitHub contributions across UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio, with 4, 2, and 1 contributions respectively. He also reviewed pull requests in UTMIST/Misty (#474, #482, #487, #488, #490, #491, #497, #498, #499, #500, #501, #502, #504, #505) and UTMIST/UTMIST (#490, #494, #496, #497, #511, #520, #523, #536, #538, #539, #540, #542).",
+    "summary": "This week, Ethan Qiu recorded 7 GitHub contribution counts across UTMIST/Misty, UTMIST/UTMIST, and qiuethan/Portfolio, with 4 counted contributions to UTMIST/Misty, 2 to UTMIST/UTMIST, and 1 to qiuethan/Portfolio. He did not open any pull requests, and he reviewed 26 pull requests, including UTMIST/Misty#474, #482, #497, #504, #505, and #542, as well as UTMIST/UTMIST#490, #496, #520, #538, and #542.",
     "summary_stale": false
   },
   "writing": [
