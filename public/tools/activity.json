@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-12T11:10:00.403Z",
+  "updated": "2026-12-12T12:58:05.075Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-12T11:10:00.403Z",
+    "generated_at": "2026-12-12T12:58:05.075Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 8,
@@ -68,7 +68,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-12T11:10:00.403Z",
+      "fetched_at": "2026-12-12T12:58:05.075Z",
       "stale": false
     },
     "coding": {
@@ -129,7 +129,7 @@
       "fetched_at": "2026-12-12T08:27:14.676Z",
       "stale": true
     },
-    "summary": "This week, Ethan Qiu made 8 GitHub contribution-count commits across UTMIST/Misty, UTMIST/UTMIST, qiuethan/Portfolio, and UTMIST/Lighthouse. He also reviewed 28 pull requests, including UTMIST/Misty#488, #497, #498, #499, #500, #502, #504, and #505, as well as UTMIST/UTMIST#442, #490, #492, #494, #496, #497, #503, #510, #511, #520, #523, #536, #538, #539, #540, #542, #543, #544, #545, and #546.",
+    "summary": "Ethan Qiu made 8 GitHub contribution-counted commits across UTMIST/Misty, UTMIST/UTMIST, qiuethan/Portfolio, and UTMIST/Lighthouse, with the most in UTMIST/Misty. He also reviewed pull requests in UTMIST/Misty, including #488 and #497 through #505, and in UTMIST/UTMIST, including #442 and #490 through #546. No pull requests or issues were opened, and no new repositories were added.",
     "summary_stale": false
   }
 }
