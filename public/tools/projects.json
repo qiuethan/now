@@ -4,9 +4,23 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-11T23:01:08.755Z",
+  "updated": "2026-12-12T00:12:58.172Z",
   "data": {
     "projects": [
+      {
+        "private": false,
+        "name": "Lighthouse",
+        "full_name": "UTMIST/Lighthouse",
+        "description": "",
+        "language": "Python",
+        "url": "https://github.com/UTMIST/Lighthouse",
+        "homepage": "",
+        "stars": 0,
+        "topics": [],
+        "pushed_at": "2026-12-12T00:11:42Z",
+        "last_activity_at": "2026-12-11T08:00:00Z",
+        "recently_active": true
+      },
       {
         "private": false,
         "name": "UTMIST",
@@ -78,17 +92,9 @@
         "pushed_at": "2026-12-03T16:47:03Z",
         "last_activity_at": "2026-12-03T16:47:04Z",
         "recently_active": true
-      },
-      {
-        "private": true,
-        "id": 1465185069,
-        "summary": "Private software project",
-        "recently_active": true,
-        "pushed_at": "2026-12-11",
-        "last_activity_at": "2026-12-02"
       }
     ],
-    "fetched_at": "2026-12-11T23:01:08.755Z",
+    "fetched_at": "2026-12-12T00:12:58.172Z",
     "stale": false
   }
 }
