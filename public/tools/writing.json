@@ -4,7 +4,7 @@
   "tool": "get_writing",
   "description": "Recent essays from Ethan's Substack, newest first, each with title, url, publish date, and a plain-text excerpt.",
   "freshness": "daily",
-  "updated": "2026-12-12T02:01:49.743Z",
+  "updated": "2026-12-12T03:03:08.719Z",
   "data": {
     "feed_url": "https://coherentboi.substack.com/feed",
     "posts": [
@@ -39,7 +39,7 @@
         "excerpt": "TLDR if you want to avoid the graphic content: People are incredibly kind and I want to thank Scott, the medic, security and the custodian :D So it’s Monday morning, 10:19 PM when I’m writing this. I’ve experienced…"
       }
     ],
-    "fetched_at": "2026-12-12T02:01:32.397Z",
+    "fetched_at": "2026-12-12T03:01:46.578Z",
     "stale": false
   }
 }
