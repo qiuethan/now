@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-12T04:08:09.201Z",
+  "updated": "2026-12-12T05:05:48.941Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-12T04:08:09.201Z",
+    "generated_at": "2026-12-12T05:05:48.941Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 8,
@@ -68,7 +68,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-12T04:08:09.201Z",
+      "fetched_at": "2026-12-12T05:05:48.941Z",
       "stale": false
     },
     "coding": {
@@ -78,11 +78,11 @@
       "window": "last_7_days",
       "window_start": "2026-12-06",
       "window_end": "2026-12-12",
-      "total_seconds": 10619,
+      "total_seconds": 10825,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 9003
+          "seconds": 9209
         },
         {
           "name": "VS Code",
@@ -122,14 +122,14 @@
         },
         {
           "date": "2026-12-12",
-          "orca_seconds": 663,
+          "orca_seconds": 869,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-12T02:50:32.961Z",
+      "fetched_at": "2026-12-12T04:50:18.675Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 8 GitHub contributions across UTMIST/Misty, UTMIST/UTMIST, qiuethan/Portfolio, and UTMIST/Lighthouse. He had 4 contributions to UTMIST/Misty, 2 to UTMIST/UTMIST, and 1 each to qiuethan/Portfolio and UTMIST/Lighthouse, and he reviewed pull requests in UTMIST/Misty and UTMIST/UTMIST, including UTMIST/Misty#488 and UTMIST/UTMIST#442.",
+    "summary": "This week, Ethan Qiu made 8 GitHub contributions across UTMIST/Misty, UTMIST/UTMIST, qiuethan/Portfolio, and UTMIST/Lighthouse. He had 4 contribution-counted commits in UTMIST/Misty, 2 in UTMIST/UTMIST, 1 in qiuethan/Portfolio, and 1 in UTMIST/Lighthouse. He also reviewed 28 pull requests, including UTMIST/Misty#488, UTMIST/Misty#497, and UTMIST/UTMIST#546.",
     "summary_stale": false
   }
 }
