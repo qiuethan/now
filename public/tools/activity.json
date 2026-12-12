@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-12T00:12:58.172Z",
+  "updated": "2026-12-12T02:01:49.743Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-12T00:12:58.172Z",
+    "generated_at": "2026-12-12T02:01:49.743Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 8,
@@ -60,7 +60,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-12T00:12:58.172Z",
+      "fetched_at": "2026-12-12T02:01:49.743Z",
       "stale": false
     },
     "coding": {
@@ -70,11 +70,11 @@
       "window": "last_7_days",
       "window_start": "2026-12-06",
       "window_end": "2026-12-12",
-      "total_seconds": 9957,
+      "total_seconds": 10126,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 8341
+          "seconds": 8510
         },
         {
           "name": "VS Code",
@@ -114,14 +114,14 @@
         },
         {
           "date": "2026-12-12",
-          "orca_seconds": 1,
+          "orca_seconds": 170,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-12T00:01:41.997Z",
+      "fetched_at": "2026-12-12T01:50:28.639Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 8 GitHub contributions across UTMIST/Misty, UTMIST/UTMIST, qiuethan/Portfolio, and UTMIST/Lighthouse. He also reviewed pull requests in UTMIST/Misty (#488, #497, #498, #499, #500, #502, #504, #505) and UTMIST/UTMIST (#490, #494, #496, #497, #511, #520, #523, #536, #538, #539, #540, #542).",
+    "summary": "This week, Ethan Qiu made 8 GitHub contributions across UTMIST/Misty, UTMIST/UTMIST, UTMIST/Lighthouse, and qiuethan/Portfolio. He had 4 contributions in UTMIST/Misty, 2 in UTMIST/UTMIST, and 1 each in UTMIST/Lighthouse and qiuethan/Portfolio. He also reviewed pull requests in UTMIST/Misty (#488, #497, #498, #499, #500, #502, #504, #505) and UTMIST/UTMIST (#490, #494, #496, #497, #511, #520, #523, #536, #538, #539, #540, #542).",
     "summary_stale": false
   }
 }
