@@ -4,7 +4,7 @@
   "tool": "get_identity",
   "description": "Name, headline, location, and canonical links.",
   "freshness": "static",
-  "updated": "2026-12-13T09:48:30.642Z",
+  "updated": "2026-12-13T10:48:40.171Z",
   "data": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
