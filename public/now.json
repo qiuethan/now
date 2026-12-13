@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-13T06:22:38.901Z",
+  "last_updated": "2026-12-13T07:48:15.517Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -131,7 +131,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-13T06:22:38.901Z",
+    "fetched_at": "2026-12-13T07:48:15.517Z",
     "stale": false
   },
   "contributions": {
@@ -144,13 +144,13 @@
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-13T06:22:38.901Z",
+    "fetched_at": "2026-12-13T07:48:15.517Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu had 9 GitHub contribution-count commits across UTMIST/UTMIST, UTMIST/Misty, and UTMIST/Lighthouse, with 3 pushes recorded on UTMIST/UTMIST. They opened one pull request, UTMIST/UTMIST#548, and reviewed pull requests in UTMIST/Misty and UTMIST/UTMIST, including UTMIST/Misty#347 and UTMIST/UTMIST#442 through UTMIST/UTMIST#547.",
+  "summary": "This week, Ethan Qiu made 9 GitHub contribution counts across UTMIST/UTMIST, UTMIST/Misty, and UTMIST/Lighthouse, with 3 pushes recorded. He opened UTMIST/UTMIST#548 and reviewed pull requests in UTMIST/Misty and UTMIST/UTMIST, including UTMIST/Misty#347 and UTMIST/UTMIST#442.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-13T06:22:38.901Z",
+    "generated_at": "2026-12-13T07:48:15.517Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 9,
@@ -212,7 +212,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-13T06:22:38.901Z",
+      "fetched_at": "2026-12-13T07:48:15.517Z",
       "stale": false
     },
     "coding": {
@@ -270,10 +270,10 @@
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-13T06:00:22.643Z",
+      "fetched_at": "2026-12-13T07:08:05.641Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu had 9 GitHub contribution-count commits across UTMIST/UTMIST, UTMIST/Misty, and UTMIST/Lighthouse, with 3 pushes recorded on UTMIST/UTMIST. They opened one pull request, UTMIST/UTMIST#548, and reviewed pull requests in UTMIST/Misty and UTMIST/UTMIST, including UTMIST/Misty#347 and UTMIST/UTMIST#442 through UTMIST/UTMIST#547.",
+    "summary": "This week, Ethan Qiu made 9 GitHub contribution counts across UTMIST/UTMIST, UTMIST/Misty, and UTMIST/Lighthouse, with 3 pushes recorded. He opened UTMIST/UTMIST#548 and reviewed pull requests in UTMIST/Misty and UTMIST/UTMIST, including UTMIST/Misty#347 and UTMIST/UTMIST#442.",
     "summary_stale": false
   },
   "writing": [
