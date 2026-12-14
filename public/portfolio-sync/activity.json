@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-13T10:12:40.300Z",
+  "checkedAt": "2026-12-14T02:08:37.428Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-13T10:12:40.300Z",
-      "lastActivity": "2026-12-09T21:39:30Z",
-      "commitUrl": "https://github.com/UTMIST/Misty/commit/cc50cda06fb22393adedc9303d72dddf3cc86edc",
+      "checkedAt": "2026-12-14T02:08:37.428Z",
+      "lastActivity": "2026-12-13T21:27:20Z",
+      "commitUrl": "https://github.com/UTMIST/Misty/commit/bd85cf8317d2a5229f7bd7d2fca162dab3cccf00",
       "release": null,
       "work": {
         "author": "qiuethan",
@@ -68,6 +68,12 @@
         ],
         "commits": [
           {
+            "sha": "bd85cf8317d2a5229f7bd7d2fca162dab3cccf00",
+            "title": "feat: add Misty CMS access management for web (#506)",
+            "url": "https://github.com/UTMIST/Misty/commit/bd85cf8317d2a5229f7bd7d2fca162dab3cccf00",
+            "date": "2026-12-13T21:27:20Z"
+          },
+          {
             "sha": "cc50cda06fb22393adedc9303d72dddf3cc86edc",
             "title": "chore: retire the Misty web playground in favour of Misty Dev (#505)",
             "url": "https://github.com/UTMIST/Misty/commit/cc50cda06fb22393adedc9303d72dddf3cc86edc",
@@ -78,19 +84,13 @@
             "title": "build(deps): bump minimatch from 11.0.9 to 11.0.10 in /discord-bot (#502)",
             "url": "https://github.com/UTMIST/Misty/commit/bb63a1f01bd10eedf91c3c6639917c3eb785ceeb",
             "date": "2026-12-08T00:16:15Z"
-          },
-          {
-            "sha": "809bf6de807f949ece9749eb2ff1b809c23c888a",
-            "title": "build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /discord-bot (#491)",
-            "url": "https://github.com/UTMIST/Misty/commit/809bf6de807f949ece9749eb2ff1b809c23c888a",
-            "date": "2026-12-08T00:10:41Z"
           }
         ]
       }
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-13T10:12:40.300Z",
+      "checkedAt": "2026-12-14T02:08:37.428Z",
       "lastActivity": "2026-12-06T02:52:11Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/c296a1333be7c00b9466c7915345a221efef2c26",
       "release": null,
@@ -176,20 +176,29 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-13T10:12:40.300Z",
-      "lastActivity": "2026-12-12T22:38:44Z",
-      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/b8310ee3b7f59980c87c6d9ebd983fb2c3abe528",
+      "checkedAt": "2026-12-14T02:08:37.428Z",
+      "lastActivity": "2026-12-13T17:48:04Z",
+      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/4d115b661f7a1733378b40affc9de263b2404e6f",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 503,
+            "title": "feat: port Misty board and operational automations to web",
+            "url": "https://github.com/UTMIST/UTMIST/pull/503",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-13T22:40:53Z",
+            "mergedAt": null
+          },
           {
             "number": 548,
             "title": "feat: add candidate profile and recruitment posting access",
             "url": "https://github.com/UTMIST/UTMIST/pull/548",
             "state": "open",
             "draft": true,
-            "updatedAt": "2026-12-13T04:35:25Z",
+            "updatedAt": "2026-12-13T22:40:47Z",
             "mergedAt": null
           },
           {
@@ -199,15 +208,6 @@
             "state": "open",
             "draft": true,
             "updatedAt": "2026-12-12T02:24:21Z",
-            "mergedAt": null
-          },
-          {
-            "number": 503,
-            "title": "feat: port Misty board and operational automations to web",
-            "url": "https://github.com/UTMIST/UTMIST/pull/503",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-12T02:24:18Z",
             "mergedAt": null
           },
           {
@@ -262,7 +262,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-13T10:12:40.300Z",
+      "checkedAt": "2026-12-14T02:08:37.428Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
