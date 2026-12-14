@@ -4,9 +4,23 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-14T20:57:35.297Z",
+  "updated": "2026-12-14T22:09:20.063Z",
   "data": {
     "projects": [
+      {
+        "private": false,
+        "name": "Rain",
+        "full_name": "UTMIST/Rain",
+        "description": "",
+        "language": "Python",
+        "url": "https://github.com/UTMIST/Rain",
+        "homepage": "https://compute.utmist.ca",
+        "stars": 0,
+        "topics": [],
+        "pushed_at": "2026-12-14T21:43:18Z",
+        "last_activity_at": "2026-12-14T21:16:20Z",
+        "recently_active": true
+      },
       {
         "private": false,
         "name": "Misty",
@@ -72,23 +86,9 @@
         "pushed_at": "2026-12-06T20:16:54Z",
         "last_activity_at": "2026-12-06T20:16:55Z",
         "recently_active": true
-      },
-      {
-        "private": false,
-        "name": "Rain",
-        "full_name": "UTMIST/Rain",
-        "description": "",
-        "language": "Python",
-        "url": "https://github.com/UTMIST/Rain",
-        "homepage": "https://compute.utmist.ca",
-        "stars": 0,
-        "topics": [],
-        "pushed_at": "2026-12-12T04:11:09Z",
-        "last_activity_at": "2026-12-04T08:00:00Z",
-        "recently_active": true
       }
     ],
-    "fetched_at": "2026-12-14T20:57:35.297Z",
+    "fetched_at": "2026-12-14T22:09:20.063Z",
     "stale": false
   }
 }
