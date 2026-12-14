@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-14T06:00:40.915Z",
+  "updated": "2026-12-14T07:56:22.454Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-14T06:00:40.915Z",
+    "generated_at": "2026-12-14T07:56:22.454Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 13,
@@ -74,7 +74,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-14T06:00:40.915Z",
+      "fetched_at": "2026-12-14T07:56:22.454Z",
       "stale": false
     },
     "coding": {
@@ -84,11 +84,11 @@
       "window": "last_7_days",
       "window_start": "2026-12-08",
       "window_end": "2026-12-14",
-      "total_seconds": 20077,
+      "total_seconds": 20835,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 18461
+          "seconds": 19219
         },
         {
           "name": "VS Code",
@@ -128,14 +128,14 @@
         },
         {
           "date": "2026-12-14",
-          "orca_seconds": 5009,
+          "orca_seconds": 5767,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-14T05:46:07.077Z",
+      "fetched_at": "2026-12-14T06:34:22.307Z",
       "stale": false
     },
-    "summary": "This week Ethan Qiu made 13 GitHub contributions across UTMIST/Misty, UTMIST/UTMIST, and UTMIST/Lighthouse, with 7 commits in Misty, 5 in UTMIST, and 1 in Lighthouse. He opened pull requests UTMIST/Misty#508, UTMIST/UTMIST#548, and UTMIST/UTMIST#550. He also reviewed pull requests in UTMIST/Misty and UTMIST/UTMIST, including UTMIST/Misty#347 and UTMIST/UTMIST#549.",
+    "summary": "This week, Ethan Qiu made 13 GitHub contribution counts across UTMIST/Misty, UTMIST/UTMIST, and UTMIST/Lighthouse, with 7 in Misty, 5 in UTMIST, and 1 in Lighthouse. They opened pull requests UTMIST/Misty#508, UTMIST/UTMIST#548, and UTMIST/UTMIST#550, and reviewed pull requests in both UTMIST/Misty and UTMIST/UTMIST, including UTMIST/Misty#347 and UTMIST/UTMIST#549.",
     "summary_stale": false
   }
 }
