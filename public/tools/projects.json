@@ -4,7 +4,7 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-14T04:59:02.372Z",
+  "updated": "2026-12-14T06:00:40.915Z",
   "data": {
     "projects": [
       {
@@ -17,17 +17,9 @@
         "homepage": "",
         "stars": 4,
         "topics": [],
-        "pushed_at": "2026-12-14T04:25:50Z",
-        "last_activity_at": "2026-12-14T04:13:19Z",
+        "pushed_at": "2026-12-14T05:49:06Z",
+        "last_activity_at": "2026-12-14T05:49:43Z",
         "recently_active": true
-      },
-      {
-        "private": true,
-        "id": 1465185069,
-        "summary": "Private software project",
-        "recently_active": true,
-        "pushed_at": "2026-12-14",
-        "last_activity_at": "2026-12-14"
       },
       {
         "private": false,
@@ -41,9 +33,17 @@
         "topics": [
           "website"
         ],
-        "pushed_at": "2026-12-13T19:30:39Z",
-        "last_activity_at": "2026-12-13T22:40:57Z",
+        "pushed_at": "2026-12-14T05:49:08Z",
+        "last_activity_at": "2026-12-14T05:49:43Z",
         "recently_active": true
+      },
+      {
+        "private": true,
+        "id": 1465185069,
+        "summary": "Private software project",
+        "recently_active": true,
+        "pushed_at": "2026-12-14",
+        "last_activity_at": "2026-12-14"
       },
       {
         "private": false,
@@ -88,7 +88,7 @@
         "recently_active": true
       }
     ],
-    "fetched_at": "2026-12-14T04:59:02.372Z",
+    "fetched_at": "2026-12-14T06:00:40.915Z",
     "stale": false
   }
 }
