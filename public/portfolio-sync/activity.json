@@ -1,16 +1,25 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-14T02:26:38.836Z",
+  "checkedAt": "2026-12-14T17:55:03.508Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-14T02:26:38.836Z",
-      "lastActivity": "2026-12-13T21:27:20Z",
-      "commitUrl": "https://github.com/UTMIST/Misty/commit/bd85cf8317d2a5229f7bd7d2fca162dab3cccf00",
+      "checkedAt": "2026-12-14T17:55:03.508Z",
+      "lastActivity": "2026-12-14T04:22:00Z",
+      "commitUrl": "https://github.com/UTMIST/Misty/commit/479db299e432198fb70d07396881ebdab86e5690",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 508,
+            "title": "fix: allow superusers to manage CMS grants across teams",
+            "url": "https://github.com/UTMIST/Misty/pull/508",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-14T05:55:27Z",
+            "mergedAt": null
+          },
           {
             "number": 488,
             "title": "Verify the gateway ingress before trusting forwarded client IPs",
@@ -55,42 +64,33 @@
             "draft": false,
             "updatedAt": "2026-12-03T19:12:20Z",
             "mergedAt": "2026-12-03T19:12:18Z"
-          },
-          {
-            "number": 344,
-            "title": "Repair board lifecycle automation and add operational reports",
-            "url": "https://github.com/UTMIST/Misty/pull/344",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-12-02T23:54:34Z",
-            "mergedAt": "2026-12-02T23:54:19Z"
           }
         ],
         "commits": [
+          {
+            "sha": "479db299e432198fb70d07396881ebdab86e5690",
+            "title": "fix: manage CMS role ownership through Discord (#507)",
+            "url": "https://github.com/UTMIST/Misty/commit/479db299e432198fb70d07396881ebdab86e5690",
+            "date": "2026-12-14T04:22:00Z"
+          },
+          {
+            "sha": "3edd8564d85571dbc04fbe6aab1d7842a6214464",
+            "title": "fix: use the UTC date for new team memberships",
+            "url": "https://github.com/UTMIST/Misty/commit/3edd8564d85571dbc04fbe6aab1d7842a6214464",
+            "date": "2026-12-14T04:07:37Z"
+          },
           {
             "sha": "bd85cf8317d2a5229f7bd7d2fca162dab3cccf00",
             "title": "feat: add Misty CMS access management for web (#506)",
             "url": "https://github.com/UTMIST/Misty/commit/bd85cf8317d2a5229f7bd7d2fca162dab3cccf00",
             "date": "2026-12-13T21:27:20Z"
-          },
-          {
-            "sha": "cc50cda06fb22393adedc9303d72dddf3cc86edc",
-            "title": "chore: retire the Misty web playground in favour of Misty Dev (#505)",
-            "url": "https://github.com/UTMIST/Misty/commit/cc50cda06fb22393adedc9303d72dddf3cc86edc",
-            "date": "2026-12-09T21:39:30Z"
-          },
-          {
-            "sha": "bb63a1f01bd10eedf91c3c6639917c3eb785ceeb",
-            "title": "build(deps): bump minimatch from 11.0.9 to 11.0.10 in /discord-bot (#502)",
-            "url": "https://github.com/UTMIST/Misty/commit/bb63a1f01bd10eedf91c3c6639917c3eb785ceeb",
-            "date": "2026-12-08T00:16:15Z"
           }
         ]
       }
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-14T02:26:38.836Z",
+      "checkedAt": "2026-12-14T17:55:03.508Z",
       "lastActivity": "2026-12-06T02:52:11Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/c296a1333be7c00b9466c7915345a221efef2c26",
       "release": null,
@@ -176,13 +176,22 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-14T02:26:38.836Z",
+      "checkedAt": "2026-12-14T17:55:03.508Z",
       "lastActivity": "2026-12-13T17:48:04Z",
       "commitUrl": "https://github.com/UTMIST/UTMIST/commit/4d115b661f7a1733378b40affc9de263b2404e6f",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 550,
+            "title": "fix: enable Misty account linking for CMS editors",
+            "url": "https://github.com/UTMIST/UTMIST/pull/550",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-14T05:54:02Z",
+            "mergedAt": null
+          },
           {
             "number": 503,
             "title": "feat: port Misty board and operational automations to web",
@@ -227,15 +236,6 @@
             "draft": false,
             "updatedAt": "2026-12-07T04:58:55Z",
             "mergedAt": "2026-08-16T23:45:31Z"
-          },
-          {
-            "number": 245,
-            "title": "chore: configure dependabot version updates",
-            "url": "https://github.com/UTMIST/UTMIST/pull/245",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-12-07T04:58:54Z",
-            "mergedAt": "2026-08-16T23:21:49Z"
           }
         ],
         "commits": [
@@ -262,7 +262,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-14T02:26:38.836Z",
+      "checkedAt": "2026-12-14T17:55:03.508Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
