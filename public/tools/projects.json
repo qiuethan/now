@@ -4,9 +4,25 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-14T22:09:20.063Z",
+  "updated": "2026-12-14T23:09:25.768Z",
   "data": {
     "projects": [
+      {
+        "private": true,
+        "id": 1465185069,
+        "summary": "Private software project",
+        "recently_active": true,
+        "pushed_at": "2026-12-14",
+        "last_activity_at": "2026-12-14"
+      },
+      {
+        "private": true,
+        "id": 1496926833,
+        "summary": "Private software project",
+        "recently_active": true,
+        "pushed_at": "2026-12-14",
+        "last_activity_at": "2026-12-14"
+      },
       {
         "private": false,
         "name": "Rain",
@@ -52,14 +68,6 @@
         "recently_active": true
       },
       {
-        "private": true,
-        "id": 1465185069,
-        "summary": "Private software project",
-        "recently_active": true,
-        "pushed_at": "2026-12-14",
-        "last_activity_at": "2026-12-14"
-      },
-      {
         "private": false,
         "name": "Lighthouse",
         "full_name": "UTMIST/Lighthouse",
@@ -72,23 +80,9 @@
         "pushed_at": "2026-12-12T00:11:42Z",
         "last_activity_at": "2026-12-12T00:11:43Z",
         "recently_active": true
-      },
-      {
-        "private": false,
-        "name": "Portfolio",
-        "full_name": "qiuethan/Portfolio",
-        "description": "Personal portfolio site built with React to showcase my projects, experience, and technical skills.",
-        "language": "TypeScript",
-        "url": "https://github.com/qiuethan/Portfolio",
-        "homepage": "https://ethanqiu.ca",
-        "stars": 1,
-        "topics": [],
-        "pushed_at": "2026-12-06T20:16:54Z",
-        "last_activity_at": "2026-12-06T20:16:55Z",
-        "recently_active": true
       }
     ],
-    "fetched_at": "2026-12-14T22:09:20.063Z",
+    "fetched_at": "2026-12-14T23:09:25.768Z",
     "stale": false
   }
 }
