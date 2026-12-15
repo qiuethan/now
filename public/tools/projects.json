@@ -4,7 +4,7 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-15T17:27:31.044Z",
+  "updated": "2026-12-15T18:27:41.354Z",
   "data": {
     "projects": [
       {
@@ -19,9 +19,33 @@
         "topics": [
           "website"
         ],
-        "pushed_at": "2026-12-15T17:25:34Z",
-        "last_activity_at": "2026-12-15T17:25:36Z",
+        "pushed_at": "2026-12-15T18:27:05Z",
+        "last_activity_at": "2026-12-15T18:27:34Z",
         "recently_active": true
+      },
+      {
+        "private": true,
+        "id": 1465185069,
+        "summary": "Private software project",
+        "recently_active": true,
+        "pushed_at": "2026-12-15",
+        "last_activity_at": "2026-12-15"
+      },
+      {
+        "private": true,
+        "id": 1424065623,
+        "summary": "Private software project",
+        "recently_active": true,
+        "pushed_at": "2026-12-15",
+        "last_activity_at": "2026-12-15"
+      },
+      {
+        "private": true,
+        "id": 1496926833,
+        "summary": "Private software project",
+        "recently_active": true,
+        "pushed_at": "2026-12-15",
+        "last_activity_at": "2026-12-15"
       },
       {
         "private": false,
@@ -39,30 +63,6 @@
       },
       {
         "private": true,
-        "id": 1424065623,
-        "summary": "Private software project",
-        "recently_active": true,
-        "pushed_at": "2026-12-15",
-        "last_activity_at": "2026-12-15"
-      },
-      {
-        "private": true,
-        "id": 1465185069,
-        "summary": "Private software project",
-        "recently_active": true,
-        "pushed_at": "2026-12-15",
-        "last_activity_at": "2026-12-15"
-      },
-      {
-        "private": true,
-        "id": 1496926833,
-        "summary": "Private software project",
-        "recently_active": true,
-        "pushed_at": "2026-12-15",
-        "last_activity_at": "2026-12-15"
-      },
-      {
-        "private": true,
         "id": 1496964957,
         "summary": "Private software project",
         "recently_active": true,
@@ -70,7 +70,7 @@
         "last_activity_at": "2026-12-14"
       }
     ],
-    "fetched_at": "2026-12-15T17:27:31.044Z",
+    "fetched_at": "2026-12-15T18:27:41.354Z",
     "stale": false
   }
 }
