@@ -1,24 +1,33 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-14T17:55:03.508Z",
+  "checkedAt": "2026-12-15T08:33:28.116Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-14T17:55:03.508Z",
-      "lastActivity": "2026-12-14T04:22:00Z",
-      "commitUrl": "https://github.com/UTMIST/Misty/commit/479db299e432198fb70d07396881ebdab86e5690",
+      "checkedAt": "2026-12-15T08:33:28.116Z",
+      "lastActivity": "2026-12-14T23:20:07Z",
+      "commitUrl": "https://github.com/UTMIST/Misty/commit/f576502cea0f0c929dce33edbaada8fbaba2a6cf",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
           {
+            "number": 509,
+            "title": "feat: manage website recruitment and analytics access in Misty",
+            "url": "https://github.com/UTMIST/Misty/pull/509",
+            "state": "open",
+            "draft": true,
+            "updatedAt": "2026-12-15T01:03:38Z",
+            "mergedAt": null
+          },
+          {
             "number": 508,
             "title": "fix: allow superusers to manage CMS grants across teams",
             "url": "https://github.com/UTMIST/Misty/pull/508",
-            "state": "open",
+            "state": "merged",
             "draft": false,
-            "updatedAt": "2026-12-14T05:55:27Z",
-            "mergedAt": null
+            "updatedAt": "2026-12-14T23:29:12Z",
+            "mergedAt": "2026-12-14T23:24:34Z"
           },
           {
             "number": 488,
@@ -55,18 +64,15 @@
             "draft": false,
             "updatedAt": "2026-12-04T16:23:43Z",
             "mergedAt": "2026-12-03T02:54:29Z"
-          },
-          {
-            "number": 494,
-            "title": "Fix project board PR triggers and authentication",
-            "url": "https://github.com/UTMIST/Misty/pull/494",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-12-03T19:12:20Z",
-            "mergedAt": "2026-12-03T19:12:18Z"
           }
         ],
         "commits": [
+          {
+            "sha": "f774dfe8b8c69c86adf3de4f24aa85403f6f225d",
+            "title": "fix: allow superusers to manage CMS grants across teams",
+            "url": "https://github.com/UTMIST/Misty/commit/f774dfe8b8c69c86adf3de4f24aa85403f6f225d",
+            "date": "2026-12-14T05:48:57Z"
+          },
           {
             "sha": "479db299e432198fb70d07396881ebdab86e5690",
             "title": "fix: manage CMS role ownership through Discord (#507)",
@@ -78,21 +84,15 @@
             "title": "fix: use the UTC date for new team memberships",
             "url": "https://github.com/UTMIST/Misty/commit/3edd8564d85571dbc04fbe6aab1d7842a6214464",
             "date": "2026-12-14T04:07:37Z"
-          },
-          {
-            "sha": "bd85cf8317d2a5229f7bd7d2fca162dab3cccf00",
-            "title": "feat: add Misty CMS access management for web (#506)",
-            "url": "https://github.com/UTMIST/Misty/commit/bd85cf8317d2a5229f7bd7d2fca162dab3cccf00",
-            "date": "2026-12-13T21:27:20Z"
           }
         ]
       }
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-14T17:55:03.508Z",
-      "lastActivity": "2026-12-06T02:52:11Z",
-      "commitUrl": "https://github.com/UTMIST/Rain/commit/c296a1333be7c00b9466c7915345a221efef2c26",
+      "checkedAt": "2026-12-15T08:33:28.116Z",
+      "lastActivity": "2026-12-14T21:43:17Z",
+      "commitUrl": "https://github.com/UTMIST/Rain/commit/ed15fc4f204cc4f7dd43cdbd98749d4fd8428660",
       "release": null,
       "work": {
         "author": "qiuethan",
@@ -154,6 +154,12 @@
         ],
         "commits": [
           {
+            "sha": "c9c3db698907cf4e40386c9e83086d91190f4c62",
+            "title": "Merge branch 'main' into feature/animated-guide",
+            "url": "https://github.com/UTMIST/Rain/commit/c9c3db698907cf4e40386c9e83086d91190f4c62",
+            "date": "2026-12-07T01:09:29Z"
+          },
+          {
             "sha": "ddd47a755fdd48241a7cd4da3988f4b5fb8afc51",
             "title": "Create compute previews from tested PR commits using a Vercel key",
             "url": "https://github.com/UTMIST/Rain/commit/ddd47a755fdd48241a7cd4da3988f4b5fb8afc51",
@@ -164,33 +170,45 @@
             "title": "Reserve automatic Vercel deployments for main",
             "url": "https://github.com/UTMIST/Rain/commit/bb8fbc6cbbe7f51f0098b3a0b41b5e45c3ac3af1",
             "date": "2026-12-04T05:00:00Z"
-          },
-          {
-            "sha": "b14de1d19aa4a081448da5f5981b147490a7ef0d",
-            "title": "Attach the built public guide to pull request checks",
-            "url": "https://github.com/UTMIST/Rain/commit/b14de1d19aa4a081448da5f5981b147490a7ef0d",
-            "date": "2026-12-04T04:57:07Z"
           }
         ]
       }
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-14T17:55:03.508Z",
-      "lastActivity": "2026-12-13T17:48:04Z",
-      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/4d115b661f7a1733378b40affc9de263b2404e6f",
+      "checkedAt": "2026-12-15T08:33:28.116Z",
+      "lastActivity": "2026-12-15T02:20:43Z",
+      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/d55473d1d673c4093e1902e9935524cc7869b87f",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
           {
+            "number": 548,
+            "title": "feat: add candidate and posting access with Misty staff permissions",
+            "url": "https://github.com/UTMIST/UTMIST/pull/548",
+            "state": "open",
+            "draft": true,
+            "updatedAt": "2026-12-15T01:07:23Z",
+            "mergedAt": null
+          },
+          {
+            "number": 555,
+            "title": "docs: refresh the website READMEs and contributor guides",
+            "url": "https://github.com/UTMIST/UTMIST/pull/555",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-15T00:19:02Z",
+            "mergedAt": "2026-12-15T00:19:02Z"
+          },
+          {
             "number": 550,
             "title": "fix: enable Misty account linking for CMS editors",
             "url": "https://github.com/UTMIST/UTMIST/pull/550",
-            "state": "open",
+            "state": "merged",
             "draft": false,
-            "updatedAt": "2026-12-14T05:54:02Z",
-            "mergedAt": null
+            "updatedAt": "2026-12-14T23:23:52Z",
+            "mergedAt": "2026-12-14T23:23:52Z"
           },
           {
             "number": 503,
@@ -199,15 +217,6 @@
             "state": "open",
             "draft": false,
             "updatedAt": "2026-12-13T22:40:53Z",
-            "mergedAt": null
-          },
-          {
-            "number": 548,
-            "title": "feat: add candidate profile and recruitment posting access",
-            "url": "https://github.com/UTMIST/UTMIST/pull/548",
-            "state": "open",
-            "draft": true,
-            "updatedAt": "2026-12-13T22:40:47Z",
             "mergedAt": null
           },
           {
@@ -227,42 +236,33 @@
             "draft": false,
             "updatedAt": "2026-12-07T05:00:35Z",
             "mergedAt": "2026-09-30T21:16:05Z"
-          },
-          {
-            "number": 258,
-            "title": "fix: fall back for the Maps key too, so dependabot builds pass",
-            "url": "https://github.com/UTMIST/UTMIST/pull/258",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-12-07T04:58:55Z",
-            "mergedAt": "2026-08-16T23:45:31Z"
           }
         ],
         "commits": [
+          {
+            "sha": "7871286a6def7ba935c833d7260d7006f9c82663",
+            "title": "docs: refresh the website READMEs and contributor guides (#555)",
+            "url": "https://github.com/UTMIST/UTMIST/commit/7871286a6def7ba935c833d7260d7006f9c82663",
+            "date": "2026-12-15T00:15:14Z"
+          },
+          {
+            "sha": "33fe139468b72f6a49d788160aab2f4714910890",
+            "title": "fix: enable Misty account linking for CMS editors (#550)",
+            "url": "https://github.com/UTMIST/UTMIST/commit/33fe139468b72f6a49d788160aab2f4714910890",
+            "date": "2026-12-14T23:19:54Z"
+          },
           {
             "sha": "30845538f98644d097eb4397b33058f34a540d2f",
             "title": "docs: define the CMS content structure (#519)",
             "url": "https://github.com/UTMIST/UTMIST/commit/30845538f98644d097eb4397b33058f34a540d2f",
             "date": "2026-11-12T17:23:06Z"
-          },
-          {
-            "sha": "820e8828237fa55df4b1df5fe87ceb670e2c2941",
-            "title": "feat: connect Payload CMS to the existing Supabase database (#507)",
-            "url": "https://github.com/UTMIST/UTMIST/commit/820e8828237fa55df4b1df5fe87ceb670e2c2941",
-            "date": "2026-11-07T01:33:55Z"
-          },
-          {
-            "sha": "0b27c388483c960cdfb8e78ec79de2c2a3b220e9",
-            "title": "feat: redesign the homepage and navigation behind Web-Redesign (#505)",
-            "url": "https://github.com/UTMIST/UTMIST/commit/0b27c388483c960cdfb8e78ec79de2c2a3b220e9",
-            "date": "2026-11-06T05:57:21Z"
           }
         ]
       }
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-14T17:55:03.508Z",
+      "checkedAt": "2026-12-15T08:33:28.116Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
