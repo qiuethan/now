@@ -4,20 +4,58 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-14T23:09:25.768Z",
+  "updated": "2026-12-15T00:24:37.306Z",
   "data": {
     "projects": [
+      {
+        "private": false,
+        "name": "UTMIST",
+        "full_name": "UTMIST/UTMIST",
+        "description": "UTMIST Website",
+        "language": "TypeScript",
+        "url": "https://github.com/UTMIST/UTMIST",
+        "homepage": "https://www.utmist.ca",
+        "stars": 4,
+        "topics": [
+          "website"
+        ],
+        "pushed_at": "2026-12-15T00:19:03Z",
+        "last_activity_at": "2026-12-15T00:19:02Z",
+        "recently_active": true
+      },
+      {
+        "private": true,
+        "id": 1496926833,
+        "summary": "Private software project",
+        "recently_active": true,
+        "pushed_at": "2026-12-15",
+        "last_activity_at": "2026-12-15"
+      },
       {
         "private": true,
         "id": 1465185069,
         "summary": "Private software project",
         "recently_active": true,
-        "pushed_at": "2026-12-14",
-        "last_activity_at": "2026-12-14"
+        "pushed_at": "2026-12-15",
+        "last_activity_at": "2026-12-15"
+      },
+      {
+        "private": false,
+        "name": "Misty",
+        "full_name": "UTMIST/Misty",
+        "description": "UTMIST AI Internal Operations Platform",
+        "language": "Python",
+        "url": "https://github.com/UTMIST/Misty",
+        "homepage": "",
+        "stars": 4,
+        "topics": [],
+        "pushed_at": "2026-12-14T23:24:35Z",
+        "last_activity_at": "2026-12-14T23:24:34Z",
+        "recently_active": true
       },
       {
         "private": true,
-        "id": 1496926833,
+        "id": 1496964957,
         "summary": "Private software project",
         "recently_active": true,
         "pushed_at": "2026-12-14",
@@ -36,53 +74,9 @@
         "pushed_at": "2026-12-14T21:43:18Z",
         "last_activity_at": "2026-12-14T21:16:20Z",
         "recently_active": true
-      },
-      {
-        "private": false,
-        "name": "Misty",
-        "full_name": "UTMIST/Misty",
-        "description": "UTMIST AI Internal Operations Platform",
-        "language": "Python",
-        "url": "https://github.com/UTMIST/Misty",
-        "homepage": "",
-        "stars": 4,
-        "topics": [],
-        "pushed_at": "2026-12-14T05:49:06Z",
-        "last_activity_at": "2026-12-14T08:00:00Z",
-        "recently_active": true
-      },
-      {
-        "private": false,
-        "name": "UTMIST",
-        "full_name": "UTMIST/UTMIST",
-        "description": "UTMIST Website",
-        "language": "TypeScript",
-        "url": "https://github.com/UTMIST/UTMIST",
-        "homepage": "https://www.utmist.ca",
-        "stars": 4,
-        "topics": [
-          "website"
-        ],
-        "pushed_at": "2026-12-14T14:11:53Z",
-        "last_activity_at": "2026-12-14T05:49:43Z",
-        "recently_active": true
-      },
-      {
-        "private": false,
-        "name": "Lighthouse",
-        "full_name": "UTMIST/Lighthouse",
-        "description": "",
-        "language": "Python",
-        "url": "https://github.com/UTMIST/Lighthouse",
-        "homepage": "",
-        "stars": 0,
-        "topics": [],
-        "pushed_at": "2026-12-12T00:11:42Z",
-        "last_activity_at": "2026-12-12T00:11:43Z",
-        "recently_active": true
       }
     ],
-    "fetched_at": "2026-12-14T23:09:25.768Z",
+    "fetched_at": "2026-12-15T00:24:37.306Z",
     "stale": false
   }
 }
