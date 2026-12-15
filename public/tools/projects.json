@@ -4,12 +4,28 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-15T02:51:13.320Z",
+  "updated": "2026-12-15T03:51:22.299Z",
   "data": {
     "projects": [
       {
         "private": true,
+        "id": 1424065623,
+        "summary": "Private software project",
+        "recently_active": true,
+        "pushed_at": "2026-12-15",
+        "last_activity_at": "2026-12-15"
+      },
+      {
+        "private": true,
         "id": 1496926833,
+        "summary": "Private software project",
+        "recently_active": true,
+        "pushed_at": "2026-12-15",
+        "last_activity_at": "2026-12-15"
+      },
+      {
+        "private": true,
+        "id": 1465185069,
         "summary": "Private software project",
         "recently_active": true,
         "pushed_at": "2026-12-15",
@@ -41,17 +57,9 @@
         "topics": [
           "website"
         ],
-        "pushed_at": "2026-12-15T02:25:42Z",
+        "pushed_at": "2026-12-15T03:26:07Z",
         "last_activity_at": "2026-12-15T00:19:02Z",
         "recently_active": true
-      },
-      {
-        "private": true,
-        "id": 1465185069,
-        "summary": "Private software project",
-        "recently_active": true,
-        "pushed_at": "2026-12-15",
-        "last_activity_at": "2026-12-15"
       },
       {
         "private": true,
@@ -60,23 +68,9 @@
         "recently_active": true,
         "pushed_at": "2026-12-14",
         "last_activity_at": "2026-12-14"
-      },
-      {
-        "private": false,
-        "name": "Rain",
-        "full_name": "UTMIST/Rain",
-        "description": "",
-        "language": "Python",
-        "url": "https://github.com/UTMIST/Rain",
-        "homepage": "https://compute.utmist.ca",
-        "stars": 0,
-        "topics": [],
-        "pushed_at": "2026-12-14T21:43:18Z",
-        "last_activity_at": "2026-12-14T21:16:20Z",
-        "recently_active": true
       }
     ],
-    "fetched_at": "2026-12-15T02:51:13.320Z",
+    "fetched_at": "2026-12-15T03:51:22.299Z",
     "stale": false
   }
 }
