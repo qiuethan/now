@@ -4,36 +4,12 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-15T00:24:37.306Z",
+  "updated": "2026-12-15T02:51:13.320Z",
   "data": {
     "projects": [
       {
-        "private": false,
-        "name": "UTMIST",
-        "full_name": "UTMIST/UTMIST",
-        "description": "UTMIST Website",
-        "language": "TypeScript",
-        "url": "https://github.com/UTMIST/UTMIST",
-        "homepage": "https://www.utmist.ca",
-        "stars": 4,
-        "topics": [
-          "website"
-        ],
-        "pushed_at": "2026-12-15T00:19:03Z",
-        "last_activity_at": "2026-12-15T00:19:02Z",
-        "recently_active": true
-      },
-      {
         "private": true,
         "id": 1496926833,
-        "summary": "Private software project",
-        "recently_active": true,
-        "pushed_at": "2026-12-15",
-        "last_activity_at": "2026-12-15"
-      },
-      {
-        "private": true,
-        "id": 1465185069,
         "summary": "Private software project",
         "recently_active": true,
         "pushed_at": "2026-12-15",
@@ -49,9 +25,33 @@
         "homepage": "",
         "stars": 4,
         "topics": [],
-        "pushed_at": "2026-12-14T23:24:35Z",
-        "last_activity_at": "2026-12-14T23:24:34Z",
+        "pushed_at": "2026-12-15T02:02:47Z",
+        "last_activity_at": "2026-12-15T01:03:07Z",
         "recently_active": true
+      },
+      {
+        "private": false,
+        "name": "UTMIST",
+        "full_name": "UTMIST/UTMIST",
+        "description": "UTMIST Website",
+        "language": "TypeScript",
+        "url": "https://github.com/UTMIST/UTMIST",
+        "homepage": "https://www.utmist.ca",
+        "stars": 5,
+        "topics": [
+          "website"
+        ],
+        "pushed_at": "2026-12-15T02:25:42Z",
+        "last_activity_at": "2026-12-15T00:19:02Z",
+        "recently_active": true
+      },
+      {
+        "private": true,
+        "id": 1465185069,
+        "summary": "Private software project",
+        "recently_active": true,
+        "pushed_at": "2026-12-15",
+        "last_activity_at": "2026-12-15"
       },
       {
         "private": true,
@@ -76,7 +76,7 @@
         "recently_active": true
       }
     ],
-    "fetched_at": "2026-12-15T00:24:37.306Z",
+    "fetched_at": "2026-12-15T02:51:13.320Z",
     "stale": false
   }
 }
