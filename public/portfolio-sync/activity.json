@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T07:07:52.840Z",
+  "checkedAt": "2026-12-16T18:16:40.157Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-16T07:07:52.840Z",
+      "checkedAt": "2026-12-16T18:16:40.157Z",
       "lastActivity": "2026-12-14T23:20:07Z",
       "commitUrl": "https://github.com/UTMIST/Misty/commit/f576502cea0f0c929dce33edbaada8fbaba2a6cf",
       "release": null,
@@ -90,7 +90,7 @@
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-16T07:07:52.840Z",
+      "checkedAt": "2026-12-16T18:16:40.157Z",
       "lastActivity": "2026-12-14T21:43:17Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/ed15fc4f204cc4f7dd43cdbd98749d4fd8428660",
       "release": null,
@@ -176,13 +176,31 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-16T07:07:52.840Z",
-      "lastActivity": "2026-12-16T04:36:30Z",
-      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/e73855e20aaccf9da8fcb37a6ac6bc5cedb00f53",
+      "checkedAt": "2026-12-16T18:16:40.157Z",
+      "lastActivity": "2026-12-16T16:12:16Z",
+      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/fdf9da3a47228f3a9ee88f25d0564a343514d62f",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 548,
+            "title": "feat: add candidate and posting access with Misty staff permissions",
+            "url": "https://github.com/UTMIST/UTMIST/pull/548",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-16T18:16:03Z",
+            "mergedAt": null
+          },
+          {
+            "number": 510,
+            "title": "feat: build Academics redesign with local CMS editing",
+            "url": "https://github.com/UTMIST/UTMIST/pull/510",
+            "state": "closed",
+            "draft": true,
+            "updatedAt": "2026-12-16T16:03:42Z",
+            "mergedAt": null
+          },
           {
             "number": 565,
             "title": "fix: prevent vertical overscroll on pages and nested panels",
@@ -218,24 +236,6 @@
             "draft": false,
             "updatedAt": "2026-12-15T18:05:21Z",
             "mergedAt": "2026-12-15T18:05:20Z"
-          },
-          {
-            "number": 510,
-            "title": "feat: build Academics redesign with local CMS editing",
-            "url": "https://github.com/UTMIST/UTMIST/pull/510",
-            "state": "open",
-            "draft": true,
-            "updatedAt": "2026-12-15T18:04:16Z",
-            "mergedAt": null
-          },
-          {
-            "number": 548,
-            "title": "feat: add candidate and posting access with Misty staff permissions",
-            "url": "https://github.com/UTMIST/UTMIST/pull/548",
-            "state": "open",
-            "draft": true,
-            "updatedAt": "2026-12-15T16:50:57Z",
-            "mergedAt": null
           }
         ],
         "commits": [
@@ -262,7 +262,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-16T07:07:52.840Z",
+      "checkedAt": "2026-12-16T18:16:40.157Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
