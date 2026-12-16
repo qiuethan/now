@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-16T00:32:31.369Z",
+  "updated": "2026-12-16T01:13:29.022Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-16T00:32:31.369Z",
+    "generated_at": "2026-12-16T01:13:29.022Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 17,
@@ -81,7 +81,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-16T00:32:31.369Z",
+      "fetched_at": "2026-12-16T01:13:29.022Z",
       "stale": false
     },
     "coding": {
@@ -91,11 +91,11 @@
       "window": "last_7_days",
       "window_start": "2026-12-10",
       "window_end": "2026-12-16",
-      "total_seconds": 31665,
+      "total_seconds": 31967,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 30048
+          "seconds": 30350
         },
         {
           "name": "VS Code",
@@ -135,14 +135,14 @@
         },
         {
           "date": "2026-12-16",
-          "orca_seconds": 11,
+          "orca_seconds": 313,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-16T00:31:27.167Z",
+      "fetched_at": "2026-12-16T01:01:29.528Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 17 GitHub contributions across UTMIST/UTMIST, UTMIST/Misty, and UTMIST/Lighthouse, with 12 counted commits in UTMIST/UTMIST, 4 in UTMIST/Misty, and 1 in UTMIST/Lighthouse. He opened pull requests in UTMIST/Misty (#508, #509) and UTMIST/UTMIST (#548, #550, #555, #560, #562, #563, #565), and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, and UTMIST/UTMIST. He also opened issues in UTMIST/UTMIST (#559, #561, #564).",
+    "summary": "This week Ethan Qiu made 17 GitHub contribution-count commits across UTMIST/UTMIST, UTMIST/Misty, and UTMIST/Lighthouse, with 12 in UTMIST/UTMIST, 4 in UTMIST/Misty, and 1 in UTMIST/Lighthouse. He opened pull requests in UTMIST/Misty (#508, #509) and UTMIST/UTMIST (#548, #550, #555, #560, #562, #563, #565), and opened issues in UTMIST/UTMIST (#559, #561, #564). He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain, and UTMIST/UTMIST.",
     "summary_stale": false
   }
 }
