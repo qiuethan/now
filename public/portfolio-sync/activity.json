@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-15T14:20:37.144Z",
+  "checkedAt": "2026-12-16T04:59:59.067Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-15T14:20:37.144Z",
+      "checkedAt": "2026-12-16T04:59:59.067Z",
       "lastActivity": "2026-12-14T23:20:07Z",
       "commitUrl": "https://github.com/UTMIST/Misty/commit/f576502cea0f0c929dce33edbaada8fbaba2a6cf",
       "release": null,
@@ -90,7 +90,7 @@
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-15T14:20:37.144Z",
+      "checkedAt": "2026-12-16T04:59:59.067Z",
       "lastActivity": "2026-12-14T21:43:17Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/ed15fc4f204cc4f7dd43cdbd98749d4fd8428660",
       "release": null,
@@ -176,48 +176,48 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-15T14:20:37.144Z",
-      "lastActivity": "2026-12-15T02:20:43Z",
-      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/d55473d1d673c4093e1902e9935524cc7869b87f",
+      "checkedAt": "2026-12-16T04:59:59.067Z",
+      "lastActivity": "2026-12-16T04:36:30Z",
+      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/e73855e20aaccf9da8fcb37a6ac6bc5cedb00f53",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
           {
-            "number": 548,
-            "title": "feat: add candidate and posting access with Misty staff permissions",
-            "url": "https://github.com/UTMIST/UTMIST/pull/548",
-            "state": "open",
-            "draft": true,
-            "updatedAt": "2026-12-15T01:07:23Z",
-            "mergedAt": null
-          },
-          {
-            "number": 555,
-            "title": "docs: refresh the website READMEs and contributor guides",
-            "url": "https://github.com/UTMIST/UTMIST/pull/555",
+            "number": 565,
+            "title": "fix: prevent vertical overscroll on pages and nested panels",
+            "url": "https://github.com/UTMIST/UTMIST/pull/565",
             "state": "merged",
             "draft": false,
-            "updatedAt": "2026-12-15T00:19:02Z",
-            "mergedAt": "2026-12-15T00:19:02Z"
+            "updatedAt": "2026-12-16T03:05:57Z",
+            "mergedAt": "2026-12-16T03:05:57Z"
           },
           {
-            "number": 550,
-            "title": "fix: enable Misty account linking for CMS editors",
-            "url": "https://github.com/UTMIST/UTMIST/pull/550",
+            "number": 562,
+            "title": "fix: inset highlights in the redesigned navbar",
+            "url": "https://github.com/UTMIST/UTMIST/pull/562",
             "state": "merged",
             "draft": false,
-            "updatedAt": "2026-12-14T23:23:52Z",
-            "mergedAt": "2026-12-14T23:23:52Z"
+            "updatedAt": "2026-12-16T03:04:03Z",
+            "mergedAt": "2026-12-16T03:04:03Z"
           },
           {
-            "number": 503,
-            "title": "feat: port Misty board and operational automations to web",
-            "url": "https://github.com/UTMIST/UTMIST/pull/503",
-            "state": "open",
+            "number": 560,
+            "title": "fix: restore automatic PR size and zone labels",
+            "url": "https://github.com/UTMIST/UTMIST/pull/560",
+            "state": "merged",
             "draft": false,
-            "updatedAt": "2026-12-13T22:40:53Z",
-            "mergedAt": null
+            "updatedAt": "2026-12-15T18:16:39Z",
+            "mergedAt": "2026-12-15T18:16:39Z"
+          },
+          {
+            "number": 563,
+            "title": "feat: standardize public page heroes and keep Home immersive",
+            "url": "https://github.com/UTMIST/UTMIST/pull/563",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-15T18:05:21Z",
+            "mergedAt": "2026-12-15T18:05:20Z"
           },
           {
             "number": 510,
@@ -225,44 +225,44 @@
             "url": "https://github.com/UTMIST/UTMIST/pull/510",
             "state": "open",
             "draft": true,
-            "updatedAt": "2026-12-12T02:24:21Z",
+            "updatedAt": "2026-12-15T18:04:16Z",
             "mergedAt": null
           },
           {
-            "number": 473,
-            "title": "feat: add EigenAI metadata, glass outline, and mobile orbs",
-            "url": "https://github.com/UTMIST/UTMIST/pull/473",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-12-07T05:00:35Z",
-            "mergedAt": "2026-09-30T21:16:05Z"
+            "number": 548,
+            "title": "feat: add candidate and posting access with Misty staff permissions",
+            "url": "https://github.com/UTMIST/UTMIST/pull/548",
+            "state": "open",
+            "draft": true,
+            "updatedAt": "2026-12-15T16:50:57Z",
+            "mergedAt": null
           }
         ],
         "commits": [
           {
-            "sha": "7871286a6def7ba935c833d7260d7006f9c82663",
-            "title": "docs: refresh the website READMEs and contributor guides (#555)",
-            "url": "https://github.com/UTMIST/UTMIST/commit/7871286a6def7ba935c833d7260d7006f9c82663",
-            "date": "2026-12-15T00:15:14Z"
+            "sha": "ccea75ab5578584afbd8464690dace76c8f7971c",
+            "title": "fix: prevent vertical overscroll on pages and nested panels (#565)",
+            "url": "https://github.com/UTMIST/UTMIST/commit/ccea75ab5578584afbd8464690dace76c8f7971c",
+            "date": "2026-12-16T03:01:45Z"
           },
           {
-            "sha": "33fe139468b72f6a49d788160aab2f4714910890",
-            "title": "fix: enable Misty account linking for CMS editors (#550)",
-            "url": "https://github.com/UTMIST/UTMIST/commit/33fe139468b72f6a49d788160aab2f4714910890",
-            "date": "2026-12-14T23:19:54Z"
+            "sha": "fd42d00c03c528273e3a4bb931d8c5452d968843",
+            "title": "fix: inset highlights in the redesigned navbar (#562)",
+            "url": "https://github.com/UTMIST/UTMIST/commit/fd42d00c03c528273e3a4bb931d8c5452d968843",
+            "date": "2026-12-16T03:01:17Z"
           },
           {
-            "sha": "30845538f98644d097eb4397b33058f34a540d2f",
-            "title": "docs: define the CMS content structure (#519)",
-            "url": "https://github.com/UTMIST/UTMIST/commit/30845538f98644d097eb4397b33058f34a540d2f",
-            "date": "2026-11-12T17:23:06Z"
+            "sha": "bed2488dcfb5541f720ab243ed9f8ae206540a8f",
+            "title": "fix: restore automatic PR size and zone labels (#560)",
+            "url": "https://github.com/UTMIST/UTMIST/commit/bed2488dcfb5541f720ab243ed9f8ae206540a8f",
+            "date": "2026-12-15T18:13:39Z"
           }
         ]
       }
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-15T14:20:37.144Z",
+      "checkedAt": "2026-12-16T04:59:59.067Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
