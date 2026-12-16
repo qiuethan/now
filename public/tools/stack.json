@@ -4,7 +4,7 @@
   "tool": "get_stack",
   "description": "Languages in use across personal and contributed public GitHub repositories.",
   "freshness": "hourly",
-  "updated": "2026-12-16T19:01:16.436Z",
+  "updated": "2026-12-16T20:01:29.934Z",
   "data": {
     "languages": [
       {
@@ -13,7 +13,7 @@
       },
       {
         "name": "TypeScript",
-        "repos": 7
+        "repos": 6
       },
       {
         "name": "JavaScript",
@@ -32,7 +32,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-16T19:01:16.436Z",
+    "fetched_at": "2026-12-16T20:01:29.934Z",
     "stale": false
   }
 }
