@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T18:16:40.157Z",
+  "checkedAt": "2026-12-16T20:14:45.681Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-16T18:16:40.157Z",
+      "checkedAt": "2026-12-16T20:14:45.681Z",
       "lastActivity": "2026-12-14T23:20:07Z",
       "commitUrl": "https://github.com/UTMIST/Misty/commit/f576502cea0f0c929dce33edbaada8fbaba2a6cf",
       "release": null,
@@ -16,8 +16,44 @@
             "title": "feat: manage website recruitment and analytics access in Misty",
             "url": "https://github.com/UTMIST/Misty/pull/509",
             "state": "open",
-            "draft": true,
-            "updatedAt": "2026-12-15T01:03:38Z",
+            "draft": false,
+            "updatedAt": "2026-12-16T20:01:58Z",
+            "mergedAt": null
+          },
+          {
+            "number": 513,
+            "title": "feat: manage CMS and recruitment access through the Misty helper",
+            "url": "https://github.com/UTMIST/Misty/pull/513",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-16T19:57:26Z",
+            "mergedAt": null
+          },
+          {
+            "number": 512,
+            "title": "[Security] Pin release actions and uv with weekly Dependabot updates",
+            "url": "https://github.com/UTMIST/Misty/pull/512",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-16T19:11:47Z",
+            "mergedAt": null
+          },
+          {
+            "number": 511,
+            "title": "[Security] Move the Discord bot and Node 20 workflows to Node 24 LTS",
+            "url": "https://github.com/UTMIST/Misty/pull/511",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-16T19:00:36Z",
+            "mergedAt": null
+          },
+          {
+            "number": 510,
+            "title": "[Security] Mask database credentials in service settings",
+            "url": "https://github.com/UTMIST/Misty/pull/510",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-16T18:58:24Z",
             "mergedAt": null
           },
           {
@@ -28,42 +64,6 @@
             "draft": false,
             "updatedAt": "2026-12-14T23:29:12Z",
             "mergedAt": "2026-12-14T23:24:34Z"
-          },
-          {
-            "number": 488,
-            "title": "Verify the gateway ingress before trusting forwarded client IPs",
-            "url": "https://github.com/UTMIST/Misty/pull/488",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-08T00:13:19Z",
-            "mergedAt": null
-          },
-          {
-            "number": 487,
-            "title": "Prevent trailing-slash redirects on gateway API routes",
-            "url": "https://github.com/UTMIST/Misty/pull/487",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-05T22:52:34Z",
-            "mergedAt": null
-          },
-          {
-            "number": 386,
-            "title": "docs: fix setup, testing, and documentation drift",
-            "url": "https://github.com/UTMIST/Misty/pull/386",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-12-04T20:27:05Z",
-            "mergedAt": "2026-12-04T16:19:46Z"
-          },
-          {
-            "number": 403,
-            "title": "Preserve individual document access when Google rejects a teammate",
-            "url": "https://github.com/UTMIST/Misty/pull/403",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-12-04T16:23:43Z",
-            "mergedAt": "2026-12-03T02:54:29Z"
           }
         ],
         "commits": [
@@ -90,7 +90,7 @@
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-16T18:16:40.157Z",
+      "checkedAt": "2026-12-16T20:14:45.681Z",
       "lastActivity": "2026-12-14T21:43:17Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/ed15fc4f204cc4f7dd43cdbd98749d4fd8428660",
       "release": null,
@@ -176,20 +176,29 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-16T18:16:40.157Z",
-      "lastActivity": "2026-12-16T16:12:16Z",
-      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/fdf9da3a47228f3a9ee88f25d0564a343514d62f",
+      "checkedAt": "2026-12-16T20:14:45.681Z",
+      "lastActivity": "2026-12-16T19:52:43Z",
+      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/a5f956b7257254762982eb7a229f364badb91143",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 567,
+            "title": "refactor: remove unused EigenAI assets and styles",
+            "url": "https://github.com/UTMIST/UTMIST/pull/567",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-16T19:55:46Z",
+            "mergedAt": "2026-12-16T19:55:46Z"
+          },
           {
             "number": 548,
             "title": "feat: add candidate and posting access with Misty staff permissions",
             "url": "https://github.com/UTMIST/UTMIST/pull/548",
             "state": "open",
             "draft": false,
-            "updatedAt": "2026-12-16T18:16:03Z",
+            "updatedAt": "2026-12-16T18:58:30Z",
             "mergedAt": null
           },
           {
@@ -227,18 +236,15 @@
             "draft": false,
             "updatedAt": "2026-12-15T18:16:39Z",
             "mergedAt": "2026-12-15T18:16:39Z"
-          },
-          {
-            "number": 563,
-            "title": "feat: standardize public page heroes and keep Home immersive",
-            "url": "https://github.com/UTMIST/UTMIST/pull/563",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-12-15T18:05:21Z",
-            "mergedAt": "2026-12-15T18:05:20Z"
           }
         ],
         "commits": [
+          {
+            "sha": "a5f956b7257254762982eb7a229f364badb91143",
+            "title": "refactor: remove unused EigenAI assets and styles (#567)",
+            "url": "https://github.com/UTMIST/UTMIST/commit/a5f956b7257254762982eb7a229f364badb91143",
+            "date": "2026-12-16T19:52:43Z"
+          },
           {
             "sha": "ccea75ab5578584afbd8464690dace76c8f7971c",
             "title": "fix: prevent vertical overscroll on pages and nested panels (#565)",
@@ -250,19 +256,13 @@
             "title": "fix: inset highlights in the redesigned navbar (#562)",
             "url": "https://github.com/UTMIST/UTMIST/commit/fd42d00c03c528273e3a4bb931d8c5452d968843",
             "date": "2026-12-16T03:01:17Z"
-          },
-          {
-            "sha": "bed2488dcfb5541f720ab243ed9f8ae206540a8f",
-            "title": "fix: restore automatic PR size and zone labels (#560)",
-            "url": "https://github.com/UTMIST/UTMIST/commit/bed2488dcfb5541f720ab243ed9f8ae206540a8f",
-            "date": "2026-12-15T18:13:39Z"
           }
         ]
       }
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-16T18:16:40.157Z",
+      "checkedAt": "2026-12-16T20:14:45.681Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
