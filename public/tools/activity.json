@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-17T01:37:00.784Z",
+  "updated": "2026-12-17T02:26:59.553Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-17T01:37:00.784Z",
+    "generated_at": "2026-12-17T02:26:59.553Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 27,
@@ -86,7 +86,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-17T01:37:00.784Z",
+      "fetched_at": "2026-12-17T02:26:59.553Z",
       "stale": false
     },
     "coding": {
@@ -96,11 +96,11 @@
       "window": "last_7_days",
       "window_start": "2026-12-11",
       "window_end": "2026-12-17",
-      "total_seconds": 42726,
+      "total_seconds": 43728,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 41108
+          "seconds": 42110
         },
         {
           "name": "VS Code",
@@ -140,14 +140,14 @@
         },
         {
           "date": "2026-12-17",
-          "orca_seconds": 741,
+          "orca_seconds": 1743,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-17T01:34:34.889Z",
+      "fetched_at": "2026-12-17T02:19:39.036Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 27 GitHub contributions across UTMIST/UTMIST, UTMIST/Misty, and UTMIST/Lighthouse, with 17 contributions in UTMIST/UTMIST, 9 in UTMIST/Misty, and 1 in UTMIST/Lighthouse. He opened pull requests in UTMIST/Misty (#508–#513) and UTMIST/UTMIST (#548, #550, #555, #560, #562, #563, #565, #567). He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain, and UTMIST/UTMIST, and opened issues in UTMIST/UTMIST (#559, #561, #564).",
+    "summary": "This week, Ethan Qiu made 27 GitHub contributions across UTMIST/UTMIST, UTMIST/Misty, and UTMIST/Lighthouse. He opened 14 pull requests, all in UTMIST/Misty or UTMIST/UTMIST, and reviewed 27 pull requests across UTMIST/Misty, UTMIST/Rain, and UTMIST/UTMIST. He also opened three issues in UTMIST/UTMIST.",
     "summary_stale": false
   }
 }
