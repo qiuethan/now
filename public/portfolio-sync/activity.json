@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T20:14:45.681Z",
+  "checkedAt": "2026-12-17T00:32:40.155Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-16T20:14:45.681Z",
-      "lastActivity": "2026-12-14T23:20:07Z",
-      "commitUrl": "https://github.com/UTMIST/Misty/commit/f576502cea0f0c929dce33edbaada8fbaba2a6cf",
+      "checkedAt": "2026-12-17T00:32:40.155Z",
+      "lastActivity": "2026-12-16T22:24:37Z",
+      "commitUrl": "https://github.com/UTMIST/Misty/commit/1c5be4ff3a9c4713c93434d2b46f7f8d0bb060be",
       "release": null,
       "work": {
         "author": "qiuethan",
@@ -15,10 +15,10 @@
             "number": 509,
             "title": "feat: manage website recruitment and analytics access in Misty",
             "url": "https://github.com/UTMIST/Misty/pull/509",
-            "state": "open",
+            "state": "merged",
             "draft": false,
-            "updatedAt": "2026-12-16T20:01:58Z",
-            "mergedAt": null
+            "updatedAt": "2026-12-16T22:35:44Z",
+            "mergedAt": "2026-12-16T22:28:51Z"
           },
           {
             "number": 513,
@@ -26,7 +26,7 @@
             "url": "https://github.com/UTMIST/Misty/pull/513",
             "state": "open",
             "draft": false,
-            "updatedAt": "2026-12-16T19:57:26Z",
+            "updatedAt": "2026-12-16T22:28:53Z",
             "mergedAt": null
           },
           {
@@ -68,29 +68,29 @@
         ],
         "commits": [
           {
-            "sha": "f774dfe8b8c69c86adf3de4f24aa85403f6f225d",
-            "title": "fix: allow superusers to manage CMS grants across teams",
-            "url": "https://github.com/UTMIST/Misty/commit/f774dfe8b8c69c86adf3de4f24aa85403f6f225d",
-            "date": "2026-12-14T05:48:57Z"
+            "sha": "1c5be4ff3a9c4713c93434d2b46f7f8d0bb060be",
+            "title": "feat: manage website recruitment and analytics access in Misty (#509)",
+            "url": "https://github.com/UTMIST/Misty/commit/1c5be4ff3a9c4713c93434d2b46f7f8d0bb060be",
+            "date": "2026-12-16T22:24:37Z"
           },
           {
-            "sha": "479db299e432198fb70d07396881ebdab86e5690",
-            "title": "fix: manage CMS role ownership through Discord (#507)",
-            "url": "https://github.com/UTMIST/Misty/commit/479db299e432198fb70d07396881ebdab86e5690",
-            "date": "2026-12-14T04:22:00Z"
+            "sha": "0dd36fe66d091da5d9642859440e2d47c9f42386",
+            "title": "fix: check recruitment ownership authority before taking locks",
+            "url": "https://github.com/UTMIST/Misty/commit/0dd36fe66d091da5d9642859440e2d47c9f42386",
+            "date": "2026-12-16T19:59:43Z"
           },
           {
-            "sha": "3edd8564d85571dbc04fbe6aab1d7842a6214464",
-            "title": "fix: use the UTC date for new team memberships",
-            "url": "https://github.com/UTMIST/Misty/commit/3edd8564d85571dbc04fbe6aab1d7842a6214464",
-            "date": "2026-12-14T04:07:37Z"
+            "sha": "84bebb5d8a284a21df7cf09d32fb36b2a3b4e674",
+            "title": "fix: revoke recruitment access by the original Misty identity",
+            "url": "https://github.com/UTMIST/Misty/commit/84bebb5d8a284a21df7cf09d32fb36b2a3b4e674",
+            "date": "2026-12-16T19:52:56Z"
           }
         ]
       }
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-16T20:14:45.681Z",
+      "checkedAt": "2026-12-17T00:32:40.155Z",
       "lastActivity": "2026-12-14T21:43:17Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/ed15fc4f204cc4f7dd43cdbd98749d4fd8428660",
       "release": null,
@@ -176,13 +176,22 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-16T20:14:45.681Z",
+      "checkedAt": "2026-12-17T00:32:40.155Z",
       "lastActivity": "2026-12-16T19:52:43Z",
       "commitUrl": "https://github.com/UTMIST/UTMIST/commit/a5f956b7257254762982eb7a229f364badb91143",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 548,
+            "title": "feat: add candidate and posting access with Misty staff permissions",
+            "url": "https://github.com/UTMIST/UTMIST/pull/548",
+            "state": "open",
+            "draft": false,
+            "updatedAt": "2026-12-16T22:40:10Z",
+            "mergedAt": null
+          },
           {
             "number": 567,
             "title": "refactor: remove unused EigenAI assets and styles",
@@ -191,15 +200,6 @@
             "draft": false,
             "updatedAt": "2026-12-16T19:55:46Z",
             "mergedAt": "2026-12-16T19:55:46Z"
-          },
-          {
-            "number": 548,
-            "title": "feat: add candidate and posting access with Misty staff permissions",
-            "url": "https://github.com/UTMIST/UTMIST/pull/548",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-16T18:58:30Z",
-            "mergedAt": null
           },
           {
             "number": 510,
@@ -262,7 +262,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-16T20:14:45.681Z",
+      "checkedAt": "2026-12-17T00:32:40.155Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
