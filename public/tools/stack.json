@@ -4,7 +4,7 @@
   "tool": "get_stack",
   "description": "Languages in use across personal and contributed public GitHub repositories.",
   "freshness": "hourly",
-  "updated": "2026-12-18T10:53:23.427Z",
+  "updated": "2026-12-18T13:54:36.879Z",
   "data": {
     "languages": [
       {
@@ -32,7 +32,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-18T10:53:23.427Z",
+    "fetched_at": "2026-12-18T13:54:36.879Z",
     "stale": false
   }
 }
