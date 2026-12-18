@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T22:59:32.353Z",
+  "checkedAt": "2026-12-18T02:38:37.959Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-17T22:59:32.353Z",
+      "checkedAt": "2026-12-18T02:38:37.959Z",
       "lastActivity": "2026-12-17T22:51:01Z",
       "commitUrl": "https://github.com/UTMIST/Misty/commit/68debc74b6c4e3a3c47e21272059e841e7c8d93a",
       "release": null,
@@ -90,7 +90,7 @@
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-17T22:59:32.353Z",
+      "checkedAt": "2026-12-18T02:38:37.959Z",
       "lastActivity": "2026-12-14T21:43:17Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/ed15fc4f204cc4f7dd43cdbd98749d4fd8428660",
       "release": null,
@@ -176,30 +176,30 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-17T22:59:32.353Z",
-      "lastActivity": "2026-12-16T19:52:43Z",
-      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/a5f956b7257254762982eb7a229f364badb91143",
+      "checkedAt": "2026-12-18T02:38:37.959Z",
+      "lastActivity": "2026-12-17T22:58:03Z",
+      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/3b7f34e08552e40d24f7e459bd07c84130e8a3b3",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
-          {
-            "number": 548,
-            "title": "feat: add candidate and posting access with Misty staff permissions",
-            "url": "https://github.com/UTMIST/UTMIST/pull/548",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-17T22:57:43Z",
-            "mergedAt": null
-          },
           {
             "number": 569,
             "title": "feat: submit and review department applications on UTMIST",
             "url": "https://github.com/UTMIST/UTMIST/pull/569",
             "state": "open",
             "draft": false,
-            "updatedAt": "2026-12-17T22:46:57Z",
+            "updatedAt": "2026-12-17T23:23:28Z",
             "mergedAt": null
+          },
+          {
+            "number": 548,
+            "title": "feat: add candidate and posting access with Misty staff permissions",
+            "url": "https://github.com/UTMIST/UTMIST/pull/548",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-17T23:01:15Z",
+            "mergedAt": "2026-12-17T23:01:15Z"
           },
           {
             "number": 567,
@@ -240,6 +240,12 @@
         ],
         "commits": [
           {
+            "sha": "3b7f34e08552e40d24f7e459bd07c84130e8a3b3",
+            "title": "feat: add candidate and posting access with Misty staff permissions (#548)",
+            "url": "https://github.com/UTMIST/UTMIST/commit/3b7f34e08552e40d24f7e459bd07c84130e8a3b3",
+            "date": "2026-12-17T22:58:03Z"
+          },
+          {
             "sha": "a5f956b7257254762982eb7a229f364badb91143",
             "title": "refactor: remove unused EigenAI assets and styles (#567)",
             "url": "https://github.com/UTMIST/UTMIST/commit/a5f956b7257254762982eb7a229f364badb91143",
@@ -250,19 +256,13 @@
             "title": "fix: prevent vertical overscroll on pages and nested panels (#565)",
             "url": "https://github.com/UTMIST/UTMIST/commit/ccea75ab5578584afbd8464690dace76c8f7971c",
             "date": "2026-12-16T03:01:45Z"
-          },
-          {
-            "sha": "fd42d00c03c528273e3a4bb931d8c5452d968843",
-            "title": "fix: inset highlights in the redesigned navbar (#562)",
-            "url": "https://github.com/UTMIST/UTMIST/commit/fd42d00c03c528273e3a4bb931d8c5452d968843",
-            "date": "2026-12-16T03:01:17Z"
           }
         ]
       }
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-17T22:59:32.353Z",
+      "checkedAt": "2026-12-18T02:38:37.959Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
