@@ -4,23 +4,9 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-19T07:57:11.124Z",
+  "updated": "2026-12-19T08:54:05.478Z",
   "data": {
     "projects": [
-      {
-        "private": false,
-        "name": "Misty",
-        "full_name": "UTMIST/Misty",
-        "description": "UTMIST AI Internal Operations Platform",
-        "language": "Python",
-        "url": "https://github.com/UTMIST/Misty",
-        "homepage": "",
-        "stars": 4,
-        "topics": [],
-        "pushed_at": "2026-12-19T05:50:34Z",
-        "last_activity_at": "2026-12-19T05:25:14Z",
-        "recently_active": true
-      },
       {
         "private": false,
         "name": "UTMIST",
@@ -34,7 +20,21 @@
           "website"
         ],
         "pushed_at": "2026-12-19T05:20:39Z",
-        "last_activity_at": "2026-12-19T04:54:16Z",
+        "last_activity_at": "2026-12-19T08:00:00Z",
+        "recently_active": true
+      },
+      {
+        "private": false,
+        "name": "Misty",
+        "full_name": "UTMIST/Misty",
+        "description": "UTMIST AI Internal Operations Platform",
+        "language": "Python",
+        "url": "https://github.com/UTMIST/Misty",
+        "homepage": "",
+        "stars": 4,
+        "topics": [],
+        "pushed_at": "2026-12-19T05:50:34Z",
+        "last_activity_at": "2026-12-19T05:25:14Z",
         "recently_active": true
       },
       {
@@ -76,7 +76,7 @@
         "last_activity_at": "2026-12-15"
       }
     ],
-    "fetched_at": "2026-12-19T07:57:11.124Z",
+    "fetched_at": "2026-12-19T08:54:05.478Z",
     "stale": false
   }
 }
