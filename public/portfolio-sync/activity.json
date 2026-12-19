@@ -1,16 +1,34 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T00:51:06.875Z",
+  "checkedAt": "2026-12-19T06:52:24.484Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-19T00:51:06.875Z",
-      "lastActivity": "2026-12-17T22:51:01Z",
-      "commitUrl": "https://github.com/UTMIST/Misty/commit/68debc74b6c4e3a3c47e21272059e841e7c8d93a",
+      "checkedAt": "2026-12-19T06:52:24.484Z",
+      "lastActivity": "2026-12-19T02:37:03Z",
+      "commitUrl": "https://github.com/UTMIST/Misty/commit/1364eef7ab2d6da67ae31ebb9113d511f93a4092",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 512,
+            "title": "[Security] Pin release actions and uv with weekly Dependabot updates",
+            "url": "https://github.com/UTMIST/Misty/pull/512",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-19T02:50:54Z",
+            "mergedAt": "2026-12-19T02:41:39Z"
+          },
+          {
+            "number": 510,
+            "title": "[Security] Mask database credentials in service settings",
+            "url": "https://github.com/UTMIST/Misty/pull/510",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-19T02:50:47Z",
+            "mergedAt": "2026-12-19T02:46:01Z"
+          },
           {
             "number": 509,
             "title": "feat: manage website recruitment and analytics access in Misty",
@@ -30,30 +48,12 @@
             "mergedAt": "2026-12-17T22:18:00Z"
           },
           {
-            "number": 512,
-            "title": "[Security] Pin release actions and uv with weekly Dependabot updates",
-            "url": "https://github.com/UTMIST/Misty/pull/512",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-16T19:11:47Z",
-            "mergedAt": null
-          },
-          {
             "number": 511,
             "title": "[Security] Move the Discord bot and Node 20 workflows to Node 24 LTS",
             "url": "https://github.com/UTMIST/Misty/pull/511",
             "state": "open",
             "draft": false,
             "updatedAt": "2026-12-16T19:00:36Z",
-            "mergedAt": null
-          },
-          {
-            "number": 510,
-            "title": "[Security] Mask database credentials in service settings",
-            "url": "https://github.com/UTMIST/Misty/pull/510",
-            "state": "open",
-            "draft": false,
-            "updatedAt": "2026-12-16T18:58:24Z",
             "mergedAt": null
           },
           {
@@ -90,7 +90,7 @@
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-19T00:51:06.875Z",
+      "checkedAt": "2026-12-19T06:52:24.484Z",
       "lastActivity": "2026-12-14T21:43:17Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/ed15fc4f204cc4f7dd43cdbd98749d4fd8428660",
       "release": null,
@@ -176,9 +176,9 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-19T00:51:06.875Z",
-      "lastActivity": "2026-12-17T22:58:03Z",
-      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/3b7f34e08552e40d24f7e459bd07c84130e8a3b3",
+      "checkedAt": "2026-12-19T06:52:24.484Z",
+      "lastActivity": "2026-12-19T04:51:02Z",
+      "commitUrl": "https://github.com/UTMIST/UTMIST/commit/bf10719343a9c6a44fbdb57bf676bb677fe84030",
       "release": null,
       "work": {
         "author": "qiuethan",
@@ -187,10 +187,10 @@
             "number": 569,
             "title": "feat: submit and review department applications on UTMIST",
             "url": "https://github.com/UTMIST/UTMIST/pull/569",
-            "state": "open",
+            "state": "merged",
             "draft": false,
-            "updatedAt": "2026-12-18T19:11:30Z",
-            "mergedAt": null
+            "updatedAt": "2026-12-19T04:54:16Z",
+            "mergedAt": "2026-12-19T04:54:16Z"
           },
           {
             "number": 548,
@@ -240,6 +240,12 @@
         ],
         "commits": [
           {
+            "sha": "bf10719343a9c6a44fbdb57bf676bb677fe84030",
+            "title": "feat: submit and review department applications on UTMIST (#569)",
+            "url": "https://github.com/UTMIST/UTMIST/commit/bf10719343a9c6a44fbdb57bf676bb677fe84030",
+            "date": "2026-12-19T04:51:02Z"
+          },
+          {
             "sha": "3b7f34e08552e40d24f7e459bd07c84130e8a3b3",
             "title": "feat: add candidate and posting access with Misty staff permissions (#548)",
             "url": "https://github.com/UTMIST/UTMIST/commit/3b7f34e08552e40d24f7e459bd07c84130e8a3b3",
@@ -250,19 +256,13 @@
             "title": "refactor: remove unused EigenAI assets and styles (#567)",
             "url": "https://github.com/UTMIST/UTMIST/commit/a5f956b7257254762982eb7a229f364badb91143",
             "date": "2026-12-16T19:52:43Z"
-          },
-          {
-            "sha": "ccea75ab5578584afbd8464690dace76c8f7971c",
-            "title": "fix: prevent vertical overscroll on pages and nested panels (#565)",
-            "url": "https://github.com/UTMIST/UTMIST/commit/ccea75ab5578584afbd8464690dace76c8f7971c",
-            "date": "2026-12-16T03:01:45Z"
           }
         ]
       }
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-19T00:51:06.875Z",
+      "checkedAt": "2026-12-19T06:52:24.484Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
