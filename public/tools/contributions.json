@@ -4,11 +4,11 @@
   "tool": "get_contributions",
   "description": "Tracked GitHub commit, PR, review, and issue contributions after repository exclusions — daily counts for the past year, totals, and streaks. Unattributed contributions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-19T23:13:17.511Z",
+  "updated": "2026-12-20T00:20:46.702Z",
   "data": {
-    "total_past_year": 2219,
-    "last_7_days": 78,
-    "last_30_days": 307,
+    "total_past_year": 2218,
+    "last_7_days": 67,
+    "last_30_days": 305,
     "current_streak": 1,
     "longest_streak": 16,
     "busiest_day": {
@@ -16,10 +16,6 @@
       "count": 127
     },
     "calendar": [
-      {
-        "date": "2025-12-20",
-        "count": 0
-      },
       {
         "date": "2025-12-21",
         "count": 0
@@ -1474,10 +1470,14 @@
       },
       {
         "date": "2026-12-19",
-        "count": 4
+        "count": 3
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0
       }
     ],
-    "fetched_at": "2026-12-19T23:13:17.511Z",
+    "fetched_at": "2026-12-20T00:20:46.702Z",
     "stale": false
   }
 }

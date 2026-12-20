@@ -4,23 +4,23 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-19T23:13:17.511Z",
+  "updated": "2026-12-20T00:20:46.702Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-19T23:13:17.511Z",
+    "generated_at": "2026-12-20T00:20:46.702Z",
     "github": {
       "source": "github_contributions_and_public_events",
-      "totalCommits": 34,
+      "totalCommits": 31,
       "totalPushes": 13,
       "repos": [
         {
           "name": "UTMIST/UTMIST",
-          "commits": 17,
+          "commits": 16,
           "pushes": 8
         },
         {
           "name": "UTMIST/Misty",
-          "commits": 17,
+          "commits": 15,
           "pushes": 5
         },
         {
@@ -36,7 +36,6 @@
         "UTMIST/Misty#511",
         "UTMIST/Misty#512",
         "UTMIST/Misty#513",
-        "UTMIST/UTMIST#548",
         "UTMIST/UTMIST#550",
         "UTMIST/UTMIST#555",
         "UTMIST/UTMIST#560",
@@ -48,20 +47,14 @@
       ],
       "prsReviewed": [
         "UTMIST/Misty#347",
-        "UTMIST/Misty#497",
-        "UTMIST/Misty#499",
-        "UTMIST/Misty#500",
         "UTMIST/Misty#504",
-        "UTMIST/Misty#506",
         "UTMIST/Misty#507",
         "UTMIST/Misty#514",
         "UTMIST/Rain#21",
         "UTMIST/UTMIST#492",
-        "UTMIST/UTMIST#503",
         "UTMIST/UTMIST#510",
         "UTMIST/UTMIST#523",
         "UTMIST/UTMIST#545",
-        "UTMIST/UTMIST#546",
         "UTMIST/UTMIST#548",
         "UTMIST/UTMIST#549",
         "UTMIST/UTMIST#551",
@@ -80,7 +73,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-19T23:13:17.511Z",
+      "fetched_at": "2026-12-20T00:20:46.702Z",
       "stale": false
     },
     "coding": {
@@ -88,25 +81,20 @@
       "scope": "orca-vscode",
       "timezone": "UTC",
       "window": "last_7_days",
-      "window_start": "2026-12-13",
-      "window_end": "2026-12-19",
-      "total_seconds": 52620,
+      "window_start": "2026-12-14",
+      "window_end": "2026-12-20",
+      "total_seconds": 46833,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 52618
+          "seconds": 46785
         },
         {
           "name": "VS Code",
-          "seconds": 2
+          "seconds": 48
         }
       ],
       "days": [
-        {
-          "date": "2026-12-13",
-          "orca_seconds": 6521,
-          "vscode_seconds": 0
-        },
         {
           "date": "2026-12-14",
           "orca_seconds": 9868,
@@ -134,14 +122,19 @@
         },
         {
           "date": "2026-12-19",
-          "orca_seconds": 5115,
+          "orca_seconds": 5315,
           "vscode_seconds": 0
+        },
+        {
+          "date": "2026-12-20",
+          "orca_seconds": 488,
+          "vscode_seconds": 46
         }
       ],
-      "fetched_at": "2026-12-19T23:08:45.577Z",
+      "fetched_at": "2026-12-20T00:16:35.103Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu had 34 GitHub contribution counts across UTMIST/UTMIST and UTMIST/Misty, with 17 counted contributions in each repository. He opened pull requests in UTMIST/Misty (#508–#513) and UTMIST/UTMIST (#548, #550, #555, #560, #562, #563, #565, #567, #569), and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, and UTMIST/UTMIST. He also opened issues in UTMIST/Rain and UTMIST/UTMIST.",
+    "summary": "This week Ethan Qiu made 31 GitHub contributions across UTMIST/UTMIST and UTMIST/Misty, with 16 commits in UTMIST/UTMIST and 15 in UTMIST/Misty. He opened pull requests in UTMIST/Misty (#508, #509, #510, #511, #512, #513) and UTMIST/UTMIST (#550, #555, #560, #562, #563, #565, #567, #569), and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, and UTMIST/UTMIST. He also opened issues in UTMIST/Rain (#28) and UTMIST/UTMIST (#559, #561, #564).",
     "summary_stale": false
   }
 }
