@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-20T13:21:19.559Z",
+  "updated": "2026-12-20T14:20:20.398Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-20T13:21:19.559Z",
+    "generated_at": "2026-12-20T14:20:20.398Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 31,
@@ -73,7 +73,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-20T13:21:19.559Z",
+      "fetched_at": "2026-12-20T14:20:20.398Z",
       "stale": false
     },
     "coding": {
@@ -131,10 +131,10 @@
           "vscode_seconds": 46
         }
       ],
-      "fetched_at": "2026-12-20T09:54:48.752Z",
-      "stale": true
+      "fetched_at": "2026-12-20T14:07:09.450Z",
+      "stale": false
     },
-    "summary": "This week, Ethan Qiu made 31 GitHub contributions across UTMIST/UTMIST and UTMIST/Misty, with 16 commits in UTMIST/UTMIST and 15 in UTMIST/Misty. He opened pull requests in UTMIST/Misty (#508, #509, #510, #511, #512, #513) and UTMIST/UTMIST (#550, #555, #560, #562, #563, #565, #567, #569), and reviewed pull requests in UTMIST/Misty, UTMIST/Rain, and UTMIST/UTMIST. He also opened issues in UTMIST/Rain (#28) and UTMIST/UTMIST (#559, #561, #564).",
+    "summary": "This week, Ethan Qiu made 31 GitHub contributions across UTMIST/UTMIST and UTMIST/Misty, with 16 commits on UTMIST/UTMIST and 15 on UTMIST/Misty. He opened pull requests in UTMIST/Misty (#508, #509, #510, #511, #512, #513) and UTMIST/UTMIST (#550, #555, #560, #562, #563, #565, #567, #569). He also reviewed pull requests in UTMIST/Misty, UTMIST/Rain, and UTMIST/UTMIST, including UTMIST/Misty#347 and UTMIST/UTMIST#573.",
     "summary_stale": false
   }
 }
