@@ -4,7 +4,7 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-21T06:52:47.349Z",
+  "updated": "2026-12-21T08:56:55.442Z",
   "data": {
     "projects": [
       {
@@ -33,7 +33,7 @@
         "homepage": "",
         "stars": 4,
         "topics": [],
-        "pushed_at": "2026-12-21T06:13:18Z",
+        "pushed_at": "2026-12-21T08:45:24Z",
         "last_activity_at": "2026-12-19T05:25:14Z",
         "recently_active": true
       },
@@ -47,7 +47,7 @@
         "homepage": "https://compute.utmist.ca",
         "stars": 0,
         "topics": [],
-        "pushed_at": "2026-12-21T05:52:25Z",
+        "pushed_at": "2026-12-21T08:34:29Z",
         "last_activity_at": "2026-12-17T06:03:01Z",
         "recently_active": true
       },
@@ -76,7 +76,7 @@
         "last_activity_at": "2026-12-15"
       }
     ],
-    "fetched_at": "2026-12-21T06:52:47.349Z",
+    "fetched_at": "2026-12-21T08:56:55.442Z",
     "stale": false
   }
 }
