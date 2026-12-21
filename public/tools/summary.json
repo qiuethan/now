@@ -4,12 +4,12 @@
   "tool": "get_summary",
   "description": "A short prose summary of Ethan's public GitHub contributions over the last 7 days. Plain third-person paragraph — quote it directly when summarizing what he's currently working on.",
   "freshness": "hourly",
-  "updated": "2026-12-21T04:52:26.789Z",
+  "updated": "2026-12-21T05:52:36.643Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-21T04:52:26.789Z",
-    "fetched_at": "2026-12-21T04:52:26.789Z",
-    "summary": "This week, Ethan Qiu made 27 GitHub contribution-count commits across UTMIST/UTMIST and UTMIST/Misty, with 15 counted commits in UTMIST/UTMIST and 12 in UTMIST/Misty. He opened pull requests in UTMIST/Misty (#509, #510, #511, #512, #513) and UTMIST/UTMIST (#560, #562, #563, #565, #567, #569), and reviewed pull requests in both repos, including UTMIST/Misty#347, #504, #514 and UTMIST/UTMIST#492, #510, #523. He also opened issues in UTMIST/Rain#28 and multiple issues in UTMIST/UTMIST (#559, #561, #564, #574, #575, #576, #577, #578).",
+    "generated_at": "2026-12-21T05:52:36.643Z",
+    "fetched_at": "2026-12-21T05:52:36.643Z",
+    "summary": "This week Ethan Qiu contributed 27 GitHub commits across UTMIST/UTMIST and UTMIST/Misty, with 15 commits in UTMIST/UTMIST and 12 in UTMIST/Misty. He opened pull requests in UTMIST/Misty (#509, #510, #511, #512, #513) and UTMIST/UTMIST (#560, #562, #563, #565, #567, #569), and reviewed pull requests in both repositories, including UTMIST/Misty #347 and UTMIST/UTMIST #573. He also opened issues in UTMIST/Rain and UTMIST/UTMIST.",
     "stale": false
   }
 }
