@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-22T02:24:32.830Z",
+  "updated": "2026-12-22T03:24:26.191Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-22T02:24:32.830Z",
+    "generated_at": "2026-12-22T03:24:26.191Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 19,
@@ -53,7 +53,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-22T02:24:32.830Z",
+      "fetched_at": "2026-12-22T03:24:26.191Z",
       "stale": false
     },
     "coding": {
@@ -63,11 +63,11 @@
       "window": "last_7_days",
       "window_start": "2026-12-16",
       "window_end": "2026-12-22",
-      "total_seconds": 34389,
+      "total_seconds": 34780,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 34342
+          "seconds": 34733
         },
         {
           "name": "VS Code",
@@ -104,12 +104,17 @@
           "date": "2026-12-21",
           "orca_seconds": 4385,
           "vscode_seconds": 0
+        },
+        {
+          "date": "2026-12-22",
+          "orca_seconds": 391,
+          "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-22T02:17:30.486Z",
+      "fetched_at": "2026-12-22T03:17:35.188Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 19 GitHub contributions across UTMIST/Misty, UTMIST/UTMIST, and UTMIST/Rain, with 12 commits in Misty and 7 in UTMIST. He opened pull requests UTMIST/Misty#510, #511, #512, and #513, and UTMIST/UTMIST#567 and #569. He also reviewed UTMIST/Misty#504 and #514, and UTMIST/UTMIST#566 and #573.",
+    "summary": "This week, Ethan Qiu made 19 GitHub contribution counts across UTMIST/Misty and UTMIST/UTMIST, with 12 in UTMIST/Misty and 7 in UTMIST/UTMIST. He opened pull requests UTMIST/Misty#510, #511, #512, and #513, and UTMIST/UTMIST#567 and #569. He also reviewed UTMIST/Misty#504 and #514, and UTMIST/UTMIST#566 and #573.",
     "summary_stale": false
   }
 }
