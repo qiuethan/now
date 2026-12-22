@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-22T17:57:43.003Z",
+  "updated": "2026-12-22T18:57:03.816Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-22T17:57:43.003Z",
+    "generated_at": "2026-12-22T18:57:03.816Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 19,
@@ -53,7 +53,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-22T17:57:43.003Z",
+      "fetched_at": "2026-12-22T18:57:03.816Z",
       "stale": false
     },
     "coding": {
@@ -63,11 +63,11 @@
       "window": "last_7_days",
       "window_start": "2026-12-16",
       "window_end": "2026-12-22",
-      "total_seconds": 37394,
+      "total_seconds": 38888,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 37347
+          "seconds": 38841
         },
         {
           "name": "VS Code",
@@ -107,14 +107,14 @@
         },
         {
           "date": "2026-12-22",
-          "orca_seconds": 3005,
+          "orca_seconds": 4499,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-22T17:48:51.289Z",
+      "fetched_at": "2026-12-22T18:48:56.460Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 19 GitHub contribution-count commits across UTMIST/Misty and UTMIST/UTMIST, with 12 in Misty and 7 in UTMIST. He opened pull requests UTMIST/Misty#510, #511, #512, #513 and UTMIST/UTMIST#567, #569, and reviewed UTMIST/Misty#504, #514 and UTMIST/UTMIST#566, #573. He also opened issues in UTMIST/Rain#28 and UTMIST/UTMIST#574 through #578.",
+    "summary": "This week, Ethan Qiu made 19 GitHub contributions across UTMIST/Misty and UTMIST/UTMIST, with 12 contributions to Misty and 7 to UTMIST. He opened pull requests UTMIST/Misty#510, #511, #512, and #513, plus UTMIST/UTMIST#567 and #569, and reviewed UTMIST/Misty#504 and #514 as well as UTMIST/UTMIST#566 and #573. He also opened issues in UTMIST/Rain#28 and UTMIST/UTMIST#574 through #578.",
     "summary_stale": false
   }
 }
