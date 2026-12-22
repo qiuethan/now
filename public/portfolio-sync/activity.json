@@ -1,16 +1,25 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T09:26:34.721Z",
+  "checkedAt": "2026-12-22T17:07:44.738Z",
   "projects": {
     "misty": {
       "repo": "UTMIST/Misty",
-      "checkedAt": "2026-12-22T09:26:34.721Z",
+      "checkedAt": "2026-12-22T17:07:44.738Z",
       "lastActivity": "2026-12-19T02:37:03Z",
       "commitUrl": "https://github.com/UTMIST/Misty/commit/1364eef7ab2d6da67ae31ebb9113d511f93a4092",
       "release": null,
       "work": {
         "author": "qiuethan",
         "pullRequests": [
+          {
+            "number": 510,
+            "title": "[Security] Mask database credentials in service settings",
+            "url": "https://github.com/UTMIST/Misty/pull/510",
+            "state": "merged",
+            "draft": false,
+            "updatedAt": "2026-12-22T16:02:15Z",
+            "mergedAt": "2026-12-19T02:46:01Z"
+          },
           {
             "number": 512,
             "title": "[Security] Pin release actions and uv with weekly Dependabot updates",
@@ -19,15 +28,6 @@
             "draft": false,
             "updatedAt": "2026-12-19T02:50:54Z",
             "mergedAt": "2026-12-19T02:41:39Z"
-          },
-          {
-            "number": 510,
-            "title": "[Security] Mask database credentials in service settings",
-            "url": "https://github.com/UTMIST/Misty/pull/510",
-            "state": "merged",
-            "draft": false,
-            "updatedAt": "2026-12-19T02:50:47Z",
-            "mergedAt": "2026-12-19T02:46:01Z"
           },
           {
             "number": 509,
@@ -90,7 +90,7 @@
     },
     "rain": {
       "repo": "UTMIST/Rain",
-      "checkedAt": "2026-12-22T09:26:34.721Z",
+      "checkedAt": "2026-12-22T17:07:44.738Z",
       "lastActivity": "2026-12-21T20:04:42Z",
       "commitUrl": "https://github.com/UTMIST/Rain/commit/3dadf1381ebf4fd8ab624096a4b8b631d74afd5c",
       "release": null,
@@ -176,7 +176,7 @@
     },
     "utmist": {
       "repo": "UTMIST/UTMIST",
-      "checkedAt": "2026-12-22T09:26:34.721Z",
+      "checkedAt": "2026-12-22T17:07:44.738Z",
       "lastActivity": "2026-12-19T23:07:52Z",
       "commitUrl": "https://github.com/UTMIST/UTMIST/commit/4b9cdc0db47b2454e8fc622ad7af0d771c8a5755",
       "release": null,
@@ -262,7 +262,7 @@
     },
     "mist": {
       "repo": "UTMIST/Mist",
-      "checkedAt": "2026-12-22T09:26:34.721Z",
+      "checkedAt": "2026-12-22T17:07:44.738Z",
       "lastActivity": "2026-10-28T23:36:53Z",
       "commitUrl": "https://github.com/UTMIST/Mist/commit/49ce02ae64b4543ae08d479f1c79be2ba1c3d130",
       "release": null,
