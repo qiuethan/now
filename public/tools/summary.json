@@ -4,12 +4,12 @@
   "tool": "get_summary",
   "description": "A short prose summary of Ethan's public GitHub contributions over the last 7 days. Plain third-person paragraph — quote it directly when summarizing what he's currently working on.",
   "freshness": "hourly",
-  "updated": "2026-12-23T13:15:02.120Z",
+  "updated": "2026-12-23T14:15:12.653Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-23T13:15:02.120Z",
-    "fetched_at": "2026-12-23T13:15:02.120Z",
-    "summary": "This week, Ethan Qiu made 2 contributions in UTMIST/UTMIST. He opened pull request UTMIST/UTMIST#569 and reviewed UTMIST/Misty#504, UTMIST/Misty#514, and UTMIST/UTMIST#573. He also opened issues in UTMIST/Rain and UTMIST/UTMIST (#574–#578).",
+    "generated_at": "2026-12-23T14:15:12.653Z",
+    "fetched_at": "2026-12-23T14:15:12.653Z",
+    "summary": "This week, Ethan Qiu made 2 GitHub contributions in UTMIST/UTMIST, with 2 pushes to that repository. He also opened pull request UTMIST/UTMIST#569 and reviewed UTMIST/Misty#504, UTMIST/Misty#514, and UTMIST/UTMIST#573.",
     "stale": false
   }
 }
