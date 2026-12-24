@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-24T05:18:10.574Z",
+  "last_updated": "2026-12-24T06:18:13.672Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -113,7 +113,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-24T05:18:10.574Z",
+    "fetched_at": "2026-12-24T06:18:13.672Z",
     "stale": false
   },
   "contributions": {
@@ -126,13 +126,13 @@
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-24T05:18:10.574Z",
+    "fetched_at": "2026-12-24T06:18:13.672Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu made 1 commit to UTMIST/UTMIST. He also reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573. He opened issues UTMIST/UTMIST#574 through UTMIST/UTMIST#578.",
+  "summary": "This week, Ethan Qiu made 1 GitHub contribution on UTMIST/UTMIST and none on UTMIST/Misty. He reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573. He also opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-24T05:18:10.574Z",
+    "generated_at": "2026-12-24T06:18:13.672Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 1,
@@ -163,7 +163,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-24T05:18:10.574Z",
+      "fetched_at": "2026-12-24T06:18:13.672Z",
       "stale": false
     },
     "coding": {
@@ -173,11 +173,11 @@
       "window": "last_7_days",
       "window_start": "2026-12-18",
       "window_end": "2026-12-24",
-      "total_seconds": 28823,
+      "total_seconds": 30531,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 28777
+          "seconds": 30485
         },
         {
           "name": "VS Code",
@@ -217,14 +217,14 @@
         },
         {
           "date": "2026-12-24",
-          "orca_seconds": 4989,
+          "orca_seconds": 6697,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-24T05:07:08.744Z",
+      "fetched_at": "2026-12-24T06:07:13.457Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 1 commit to UTMIST/UTMIST. He also reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573. He opened issues UTMIST/UTMIST#574 through UTMIST/UTMIST#578.",
+    "summary": "This week, Ethan Qiu made 1 GitHub contribution on UTMIST/UTMIST and none on UTMIST/Misty. He reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573. He also opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578.",
     "summary_stale": false
   },
   "writing": [
