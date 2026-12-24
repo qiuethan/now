@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-24T20:47:00.035Z",
+  "updated": "2026-12-24T21:47:13.483Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-24T20:47:00.035Z",
+    "generated_at": "2026-12-24T21:47:13.483Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 1,
@@ -38,7 +38,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-24T20:47:00.035Z",
+      "fetched_at": "2026-12-24T21:47:13.483Z",
       "stale": false
     },
     "coding": {
@@ -48,11 +48,11 @@
       "window": "last_7_days",
       "window_start": "2026-12-18",
       "window_end": "2026-12-24",
-      "total_seconds": 35222,
+      "total_seconds": 35848,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 35176
+          "seconds": 35802
         },
         {
           "name": "VS Code",
@@ -92,14 +92,14 @@
         },
         {
           "date": "2026-12-24",
-          "orca_seconds": 11388,
+          "orca_seconds": 12014,
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-24T20:35:33.505Z",
+      "fetched_at": "2026-12-24T21:35:39.810Z",
       "stale": false
     },
-    "summary": "This week, Ethan Qiu made 1 GitHub contribution, with activity in UTMIST/UTMIST. He reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573. He also opened issues UTMIST/UTMIST#574 through UTMIST/UTMIST#578.",
+    "summary": "This week, Ethan Qiu made 1 GitHub contribution commit in UTMIST/UTMIST. He reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573. He also opened issues UTMIST/UTMIST#574 through UTMIST/UTMIST#578.",
     "summary_stale": false
   }
 }
