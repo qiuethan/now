@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-25T17:47:41.508Z",
+  "updated": "2026-12-25T19:22:13.106Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-25T17:47:41.508Z",
+    "generated_at": "2026-12-25T19:22:13.106Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 1,
@@ -38,7 +38,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-25T17:47:41.508Z",
+      "fetched_at": "2026-12-25T19:22:13.106Z",
       "stale": false
     },
     "coding": {
@@ -92,9 +92,9 @@
         }
       ],
       "fetched_at": "2026-12-25T16:31:53.238Z",
-      "stale": false
+      "stale": true
     },
-    "summary": "This week, Ethan Qiu made 1 commit in UTMIST/UTMIST. He also reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573. Additionally, he opened issues UTMIST/UTMIST#574 through UTMIST/UTMIST#578.",
+    "summary": "This week Ethan Qiu made 1 contribution to UTMIST/UTMIST. He also reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573.",
     "summary_stale": false
   }
 }
