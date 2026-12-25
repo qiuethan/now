@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-25T10:36:17.560Z",
+  "last_updated": "2026-12-25T11:41:30.528Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -113,7 +113,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-25T10:36:17.560Z",
+    "fetched_at": "2026-12-25T11:41:30.528Z",
     "stale": false
   },
   "contributions": {
@@ -126,13 +126,13 @@
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-25T10:36:17.560Z",
+    "fetched_at": "2026-12-25T11:41:30.528Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu made 1 GitHub contribution across public repositories, with 1 commit in UTMIST/UTMIST. He reviewed pull requests in UTMIST/Misty#504 and UTMIST/UTMIST#573. He also opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578.",
+  "summary": "This week, Ethan Qiu recorded 1 GitHub contribution count in UTMIST/UTMIST and none in UTMIST/Misty. He reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573, and opened issues UTMIST/UTMIST#574 through UTMIST/UTMIST#578.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-25T10:36:17.560Z",
+    "generated_at": "2026-12-25T11:41:30.528Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 1,
@@ -163,7 +163,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-25T10:36:17.560Z",
+      "fetched_at": "2026-12-25T11:41:30.528Z",
       "stale": false
     },
     "coding": {
@@ -219,7 +219,7 @@
       "fetched_at": "2026-12-25T07:25:57.710Z",
       "stale": true
     },
-    "summary": "This week, Ethan Qiu made 1 GitHub contribution across public repositories, with 1 commit in UTMIST/UTMIST. He reviewed pull requests in UTMIST/Misty#504 and UTMIST/UTMIST#573. He also opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578.",
+    "summary": "This week, Ethan Qiu recorded 1 GitHub contribution count in UTMIST/UTMIST and none in UTMIST/Misty. He reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573, and opened issues UTMIST/UTMIST#574 through UTMIST/UTMIST#578.",
     "summary_stale": false
   },
   "writing": [
