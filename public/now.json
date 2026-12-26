@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-26T02:26:13.827Z",
+  "last_updated": "2026-12-26T03:02:39.282Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -113,7 +113,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-26T02:26:13.827Z",
+    "fetched_at": "2026-12-26T03:02:39.282Z",
     "stale": false
   },
   "contributions": {
@@ -126,13 +126,13 @@
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-26T02:26:13.827Z",
+    "fetched_at": "2026-12-26T03:02:39.282Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578. No commits, pushes, pull requests opened, or pull request reviews are listed in the data.",
+  "summary": "This week, Ethan Qiu opened issues in UTMIST/UTMIST, including #574, #575, #576, #577, and #578. No commits, pushes, pull requests opened, or pull request reviews are listed in the data for this period.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-26T02:26:13.827Z",
+    "generated_at": "2026-12-26T03:02:39.282Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 0,
@@ -155,7 +155,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-26T02:26:13.827Z",
+      "fetched_at": "2026-12-26T03:02:39.282Z",
       "stale": false
     },
     "coding": {
@@ -204,9 +204,9 @@
         }
       ],
       "fetched_at": "2026-12-26T00:32:02.986Z",
-      "stale": false
+      "stale": true
     },
-    "summary": "This week, Ethan Qiu opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578. No commits, pushes, pull requests opened, or pull request reviews are listed in the data.",
+    "summary": "This week, Ethan Qiu opened issues in UTMIST/UTMIST, including #574, #575, #576, #577, and #578. No commits, pushes, pull requests opened, or pull request reviews are listed in the data for this period.",
     "summary_stale": false
   },
   "writing": [
