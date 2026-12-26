@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-25T22:57:20.401Z",
+  "last_updated": "2026-12-26T02:26:13.827Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -43,7 +43,7 @@
       "homepage": "",
       "stars": 4,
       "topics": [],
-      "pushed_at": "2026-12-22T22:00:32Z",
+      "pushed_at": "2026-12-25T23:24:24Z",
       "last_activity_at": "2026-12-19T05:25:14Z",
       "recently_active": true
     },
@@ -90,7 +90,7 @@
     "languages": [
       {
         "name": "Python",
-        "repos": 11
+        "repos": 10
       },
       {
         "name": "TypeScript",
@@ -113,47 +113,39 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-25T22:57:20.401Z",
+    "fetched_at": "2026-12-26T02:26:13.827Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2224,
-    "last_7_days": 8,
-    "last_30_days": 292,
+    "total_past_year": 2223,
+    "last_7_days": 5,
+    "last_30_days": 260,
     "current_streak": 0,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-25T22:57:20.401Z",
+    "fetched_at": "2026-12-26T02:26:13.827Z",
     "stale": false
   },
-  "summary": "This week, Ethan Qiu recorded 1 GitHub contribution in UTMIST/UTMIST. He also reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573. He opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578.",
+  "summary": "This week, Ethan Qiu opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578. No commits, pushes, pull requests opened, or pull request reviews are listed in the data.",
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-25T22:57:20.401Z",
+    "generated_at": "2026-12-26T02:26:13.827Z",
     "github": {
       "source": "github_contributions_and_public_events",
-      "totalCommits": 1,
+      "totalCommits": 0,
       "totalPushes": 0,
       "repos": [
         {
           "name": "UTMIST/UTMIST",
-          "commits": 1,
-          "pushes": 0
-        },
-        {
-          "name": "UTMIST/Misty",
           "commits": 0,
           "pushes": 0
         }
       ],
       "prsOpened": [],
-      "prsReviewed": [
-        "UTMIST/Misty#504",
-        "UTMIST/UTMIST#573"
-      ],
+      "prsReviewed": [],
       "issuesOpened": [
         "UTMIST/UTMIST#574",
         "UTMIST/UTMIST#575",
@@ -163,7 +155,7 @@
       ],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-25T22:57:20.401Z",
+      "fetched_at": "2026-12-26T02:26:13.827Z",
       "stale": false
     },
     "coding": {
@@ -171,13 +163,13 @@
       "scope": "orca-vscode",
       "timezone": "UTC",
       "window": "last_7_days",
-      "window_start": "2026-12-19",
-      "window_end": "2026-12-25",
-      "total_seconds": 35059,
+      "window_start": "2026-12-20",
+      "window_end": "2026-12-26",
+      "total_seconds": 29744,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 35013
+          "seconds": 29698
         },
         {
           "name": "VS Code",
@@ -185,11 +177,6 @@
         }
       ],
       "days": [
-        {
-          "date": "2026-12-19",
-          "orca_seconds": 5315,
-          "vscode_seconds": 0
-        },
         {
           "date": "2026-12-20",
           "orca_seconds": 3343,
@@ -216,10 +203,10 @@
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-25T20:18:19.843Z",
-      "stale": true
+      "fetched_at": "2026-12-26T00:32:02.986Z",
+      "stale": false
     },
-    "summary": "This week, Ethan Qiu recorded 1 GitHub contribution in UTMIST/UTMIST. He also reviewed pull requests UTMIST/Misty#504 and UTMIST/UTMIST#573. He opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578.",
+    "summary": "This week, Ethan Qiu opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578. No commits, pushes, pull requests opened, or pull request reviews are listed in the data.",
     "summary_stale": false
   },
   "writing": [
