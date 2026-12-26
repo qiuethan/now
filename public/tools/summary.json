@@ -4,12 +4,12 @@
   "tool": "get_summary",
   "description": "A short prose summary of Ethan's public GitHub contributions over the last 7 days. Plain third-person paragraph — quote it directly when summarizing what he's currently working on.",
   "freshness": "hourly",
-  "updated": "2026-12-26T15:10:02.206Z",
+  "updated": "2026-12-26T16:26:47.530Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-26T15:10:02.206Z",
-    "fetched_at": "2026-12-26T15:10:02.206Z",
-    "summary": "This week, Ethan Qiu opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578. No commits, pushes, pull requests opened, or pull request reviews are listed for this period.",
+    "generated_at": "2026-12-26T16:26:47.530Z",
+    "fetched_at": "2026-12-26T16:26:47.530Z",
+    "summary": "This week, Ethan Qiu opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578. No pull requests were opened or reviewed, and the activity data shows no commits or pushes for UTMIST/UTMIST.",
     "stale": false
   }
 }
