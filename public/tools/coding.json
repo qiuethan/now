@@ -4,31 +4,26 @@
   "tool": "get_coding",
   "description": "Active time in Orca and VS Code over the last 7 UTC days, split by app and date. Anonymous app totals only; no project names, file paths, or window titles. fetched_at is the last successful Mac sync.",
   "freshness": "hourly",
-  "updated": "2026-12-26T20:55:18.794Z",
+  "updated": "2026-12-27T00:51:00.549Z",
   "data": {
     "source": "activitywatch",
     "scope": "orca-vscode",
     "timezone": "UTC",
     "window": "last_7_days",
-    "window_start": "2026-12-20",
-    "window_end": "2026-12-26",
-    "total_seconds": 29744,
+    "window_start": "2026-12-21",
+    "window_end": "2026-12-27",
+    "total_seconds": 26355,
     "apps": [
       {
         "name": "Orca",
-        "seconds": 29698
+        "seconds": 26355
       },
       {
         "name": "VS Code",
-        "seconds": 46
+        "seconds": 0
       }
     ],
     "days": [
-      {
-        "date": "2026-12-20",
-        "orca_seconds": 3343,
-        "vscode_seconds": 46
-      },
       {
         "date": "2026-12-21",
         "orca_seconds": 4385,
@@ -50,7 +45,7 @@
         "vscode_seconds": 0
       }
     ],
-    "fetched_at": "2026-12-26T17:51:23.383Z",
+    "fetched_at": "2026-12-26T21:00:04.839Z",
     "stale": true
   }
 }

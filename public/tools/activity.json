@@ -4,33 +4,21 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-26T20:55:18.794Z",
+  "updated": "2026-12-27T00:51:00.549Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-26T20:55:18.794Z",
+    "generated_at": "2026-12-27T00:51:00.549Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 0,
       "totalPushes": 0,
-      "repos": [
-        {
-          "name": "UTMIST/UTMIST",
-          "commits": 0,
-          "pushes": 0
-        }
-      ],
+      "repos": [],
       "prsOpened": [],
       "prsReviewed": [],
-      "issuesOpened": [
-        "UTMIST/UTMIST#574",
-        "UTMIST/UTMIST#575",
-        "UTMIST/UTMIST#576",
-        "UTMIST/UTMIST#577",
-        "UTMIST/UTMIST#578"
-      ],
+      "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-26T20:55:18.794Z",
+      "fetched_at": "2026-12-27T00:51:00.549Z",
       "stale": false
     },
     "coding": {
@@ -38,25 +26,20 @@
       "scope": "orca-vscode",
       "timezone": "UTC",
       "window": "last_7_days",
-      "window_start": "2026-12-20",
-      "window_end": "2026-12-26",
-      "total_seconds": 29744,
+      "window_start": "2026-12-21",
+      "window_end": "2026-12-27",
+      "total_seconds": 26355,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 29698
+          "seconds": 26355
         },
         {
           "name": "VS Code",
-          "seconds": 46
+          "seconds": 0
         }
       ],
       "days": [
-        {
-          "date": "2026-12-20",
-          "orca_seconds": 3343,
-          "vscode_seconds": 46
-        },
         {
           "date": "2026-12-21",
           "orca_seconds": 4385,
@@ -78,10 +61,10 @@
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-26T17:51:23.383Z",
+      "fetched_at": "2026-12-26T21:00:04.839Z",
       "stale": true
     },
-    "summary": "This week, Ethan Qiu opened five issues in UTMIST/UTMIST: #574, #575, #576, #577, and #578. The activity data shows no commits, pushes, pull requests opened, or pull request reviews in the reported period.",
+    "summary": null,
     "summary_stale": false
   }
 }
