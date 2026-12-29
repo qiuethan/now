@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-29T03:00:53.692Z",
+  "last_updated": "2026-12-29T09:38:58.241Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -113,7 +113,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-29T03:00:53.692Z",
+    "fetched_at": "2026-12-29T09:38:58.241Z",
     "stale": false
   },
   "contributions": {
@@ -126,13 +126,13 @@
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-29T03:00:53.692Z",
+    "fetched_at": "2026-12-29T09:38:58.241Z",
     "stale": false
   },
   "summary": null,
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-29T03:00:53.692Z",
+    "generated_at": "2026-12-29T09:38:58.241Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 0,
@@ -143,7 +143,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-29T03:00:53.692Z",
+      "fetched_at": "2026-12-29T09:38:58.241Z",
       "stale": false
     },
     "coding": {
