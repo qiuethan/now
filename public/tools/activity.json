@@ -4,10 +4,10 @@
   "tool": "get_activity",
   "description": "Public GitHub contributions and anonymous ActivityWatch time in Orca and VS Code over the last 7 UTC days.",
   "freshness": "hourly",
-  "updated": "2026-12-29T18:03:02.654Z",
+  "updated": "2026-12-29T19:14:34.135Z",
   "data": {
     "window": "last_7_days",
-    "generated_at": "2026-12-29T18:03:02.654Z",
+    "generated_at": "2026-12-29T19:14:34.135Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 0,
@@ -18,7 +18,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-29T18:03:02.654Z",
+      "fetched_at": "2026-12-29T19:14:34.135Z",
       "stale": false
     },
     "coding": {
@@ -52,7 +52,7 @@
         }
       ],
       "fetched_at": "2026-12-29T17:04:38.103Z",
-      "stale": false
+      "stale": true
     },
     "summary": null,
     "summary_stale": false
