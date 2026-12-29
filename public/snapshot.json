@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-28T20:28:44.992Z",
+  "last_updated": "2026-12-29T01:55:39.891Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -113,26 +113,26 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-28T20:28:44.992Z",
+    "fetched_at": "2026-12-29T01:55:39.891Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2226,
+    "total_past_year": 2229,
     "last_7_days": 0,
-    "last_30_days": 253,
+    "last_30_days": 245,
     "current_streak": 0,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-28T20:28:44.992Z",
+    "fetched_at": "2026-12-29T01:55:39.891Z",
     "stale": false
   },
   "summary": null,
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-28T20:28:44.992Z",
+    "generated_at": "2026-12-29T01:55:39.891Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 0,
@@ -143,7 +143,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-28T20:28:44.992Z",
+      "fetched_at": "2026-12-29T01:55:39.891Z",
       "stale": false
     },
     "coding": {
@@ -151,13 +151,13 @@
       "scope": "orca-vscode",
       "timezone": "UTC",
       "window": "last_7_days",
-      "window_start": "2026-12-22",
-      "window_end": "2026-12-28",
-      "total_seconds": 21970,
+      "window_start": "2026-12-23",
+      "window_end": "2026-12-29",
+      "total_seconds": 16959,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 21970
+          "seconds": 16959
         },
         {
           "name": "VS Code",
@@ -165,11 +165,6 @@
         }
       ],
       "days": [
-        {
-          "date": "2026-12-22",
-          "orca_seconds": 5011,
-          "vscode_seconds": 0
-        },
         {
           "date": "2026-12-23",
           "orca_seconds": 4450,
@@ -181,8 +176,8 @@
           "vscode_seconds": 0
         }
       ],
-      "fetched_at": "2026-12-28T18:06:17.047Z",
-      "stale": true
+      "fetched_at": "2026-12-29T00:58:58.010Z",
+      "stale": false
     },
     "summary": null,
     "summary_stale": false
