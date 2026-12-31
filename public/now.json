@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-30T21:26:10.603Z",
+  "last_updated": "2026-12-31T01:36:44.529Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -113,26 +113,26 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-30T21:26:10.603Z",
+    "fetched_at": "2026-12-31T01:36:44.529Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2228,
+    "total_past_year": 2225,
     "last_7_days": 0,
-    "last_30_days": 224,
+    "last_30_days": 216,
     "current_streak": 0,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-30T21:26:10.603Z",
+    "fetched_at": "2026-12-31T01:36:44.529Z",
     "stale": false
   },
   "summary": null,
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-30T21:26:10.603Z",
+    "generated_at": "2026-12-31T01:36:44.529Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 0,
@@ -143,7 +143,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-30T21:26:10.603Z",
+      "fetched_at": "2026-12-31T01:36:44.529Z",
       "stale": false
     },
     "coding": {
@@ -151,28 +151,22 @@
       "scope": "orca-vscode",
       "timezone": "UTC",
       "window": "last_7_days",
-      "window_start": "2026-12-24",
-      "window_end": "2026-12-30",
-      "total_seconds": 12509,
+      "window_start": "2026-12-25",
+      "window_end": "2026-12-31",
+      "total_seconds": 0,
       "apps": [
         {
           "name": "Orca",
-          "seconds": 12509
+          "seconds": 0
         },
         {
           "name": "VS Code",
           "seconds": 0
         }
       ],
-      "days": [
-        {
-          "date": "2026-12-24",
-          "orca_seconds": 12509,
-          "vscode_seconds": 0
-        }
-      ],
+      "days": [],
       "fetched_at": "2026-12-30T20:36:56.068Z",
-      "stale": false
+      "stale": true
     },
     "summary": null,
     "summary_stale": false
