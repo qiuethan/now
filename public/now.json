@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-31T02:43:59.676Z",
+  "last_updated": "2026-12-31T07:19:36.508Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -48,20 +48,6 @@
       "recently_active": true
     },
     {
-      "private": false,
-      "name": "Rain",
-      "full_name": "UTMIST/Rain",
-      "description": "",
-      "language": "Python",
-      "url": "https://github.com/UTMIST/Rain",
-      "homepage": "https://compute.utmist.ca",
-      "stars": 0,
-      "topics": [],
-      "pushed_at": "2026-12-23T04:45:05Z",
-      "last_activity_at": "2026-12-17T06:03:01Z",
-      "recently_active": true
-    },
-    {
       "private": true,
       "id": 1465185069,
       "summary": "Private software project",
@@ -84,13 +70,21 @@
       "recently_active": false,
       "pushed_at": "2026-12-15",
       "last_activity_at": "2026-12-15"
+    },
+    {
+      "private": true,
+      "id": 1496964957,
+      "summary": "Private software project",
+      "recently_active": false,
+      "pushed_at": "2026-12-14",
+      "last_activity_at": "2026-12-14"
     }
   ],
   "stack": {
     "languages": [
       {
         "name": "Python",
-        "repos": 10
+        "repos": 9
       },
       {
         "name": "TypeScript",
@@ -113,7 +107,7 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-31T02:43:59.676Z",
+    "fetched_at": "2026-12-31T07:19:36.508Z",
     "stale": false
   },
   "contributions": {
@@ -126,13 +120,13 @@
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-31T02:43:59.676Z",
+    "fetched_at": "2026-12-31T07:19:36.508Z",
     "stale": false
   },
   "summary": null,
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-31T02:43:59.676Z",
+    "generated_at": "2026-12-31T07:19:36.508Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 0,
@@ -143,7 +137,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-31T02:43:59.676Z",
+      "fetched_at": "2026-12-31T07:19:36.508Z",
       "stale": false
     },
     "coding": {
@@ -166,7 +160,7 @@
       ],
       "days": [],
       "fetched_at": "2026-12-31T02:37:23.621Z",
-      "stale": false
+      "stale": true
     },
     "summary": null,
     "summary_stale": false

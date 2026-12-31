@@ -4,7 +4,7 @@
   "tool": "get_projects",
   "description": "Personal repositories and repositories recently contributed to, including organization work. Private repos appear as anonymized summaries; configured exclusions are omitted.",
   "freshness": "hourly",
-  "updated": "2026-12-31T02:43:59.676Z",
+  "updated": "2026-12-31T07:19:36.508Z",
   "data": {
     "projects": [
       {
@@ -38,20 +38,6 @@
         "recently_active": true
       },
       {
-        "private": false,
-        "name": "Rain",
-        "full_name": "UTMIST/Rain",
-        "description": "",
-        "language": "Python",
-        "url": "https://github.com/UTMIST/Rain",
-        "homepage": "https://compute.utmist.ca",
-        "stars": 0,
-        "topics": [],
-        "pushed_at": "2026-12-23T04:45:05Z",
-        "last_activity_at": "2026-12-17T06:03:01Z",
-        "recently_active": true
-      },
-      {
         "private": true,
         "id": 1465185069,
         "summary": "Private software project",
@@ -74,9 +60,17 @@
         "recently_active": false,
         "pushed_at": "2026-12-15",
         "last_activity_at": "2026-12-15"
+      },
+      {
+        "private": true,
+        "id": 1496964957,
+        "summary": "Private software project",
+        "recently_active": false,
+        "pushed_at": "2026-12-14",
+        "last_activity_at": "2026-12-14"
       }
     ],
-    "fetched_at": "2026-12-31T02:43:59.676Z",
+    "fetched_at": "2026-12-31T07:19:36.508Z",
     "stale": false
   }
 }
