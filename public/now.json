@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "Ethan Qiu",
-  "last_updated": "2026-12-31T23:45:30.934Z",
+  "last_updated": "2027-01-01T00:38:26.509Z",
   "identity": {
     "name": "Ethan Qiu",
     "headline": "Software engineer · Toronto",
@@ -107,26 +107,26 @@
         "repos": 1
       }
     ],
-    "fetched_at": "2026-12-31T23:45:30.934Z",
+    "fetched_at": "2027-01-01T00:38:26.509Z",
     "stale": false
   },
   "contributions": {
-    "total_past_year": 2225,
+    "total_past_year": 2230,
     "last_7_days": 0,
-    "last_30_days": 216,
+    "last_30_days": 145,
     "current_streak": 0,
     "longest_streak": 16,
     "busiest_day": {
       "date": "2026-07-03",
       "count": 127
     },
-    "fetched_at": "2026-12-31T23:45:30.934Z",
+    "fetched_at": "2027-01-01T00:38:26.509Z",
     "stale": false
   },
   "summary": null,
   "activity": {
     "window": "last_7_days",
-    "generated_at": "2026-12-31T23:45:30.934Z",
+    "generated_at": "2027-01-01T00:38:26.509Z",
     "github": {
       "source": "github_contributions_and_public_events",
       "totalCommits": 0,
@@ -137,7 +137,7 @@
       "issuesOpened": [],
       "newRepos": [],
       "partial": false,
-      "fetched_at": "2026-12-31T23:45:30.934Z",
+      "fetched_at": "2027-01-01T00:38:26.509Z",
       "stale": false
     },
     "coding": {
@@ -145,8 +145,8 @@
       "scope": "orca-vscode",
       "timezone": "UTC",
       "window": "last_7_days",
-      "window_start": "2026-12-25",
-      "window_end": "2026-12-31",
+      "window_start": "2026-12-26",
+      "window_end": "2027-01-01",
       "total_seconds": 0,
       "apps": [
         {

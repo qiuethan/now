@@ -4,7 +4,7 @@
   "tool": "get_writing",
   "description": "Recent essays from Ethan's Substack, newest first, each with title, url, publish date, and a plain-text excerpt.",
   "freshness": "daily",
-  "updated": "2026-12-31T23:45:30.934Z",
+  "updated": "2027-01-01T00:38:26.509Z",
   "data": {
     "feed_url": "https://coherentboi.substack.com/feed",
     "posts": [
